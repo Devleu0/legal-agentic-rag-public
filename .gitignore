@@ -1,0 +1,38 @@
+# Large upstream legal-document corpora; see docs/guide/data.md
+/data/raw_markdown/
+
+# Generated data and local indexes
+/data/knowledge_graph.json
+/data/knowledge_graph.sqlite3*
+/data/article_dates.sqlite3*
+/data/precedent_citations.sqlite3*
+/data/processed/
+/data/vector_db/
+/data/vector_db_partial_backup
+/data/audit.sqlite3*
+/.env
+/.venv/
+__pycache__/
+.pytest_cache/
+
+# Local Qdrant binary and storage
+/tools/
+/data/qdrant/
+/.qdrant-initialized
+*.egg-info/
+/data/eval/klac/share/*.zip
+
+# KLAC raw files (공공누리 제4유형): downloaded locally, not redistributed
+/data/eval/klac/raw/
+
+# Grading output holds KLAC questions and answers (D-54)
+/data/eval/klac/grades/
+
+# heldout_v2 parts that hold KLAC text (D-54)
+/data/eval/heldout_v2.jsonl
+/data/eval/heldout_v2_81_100.jsonl
+/data/eval/klac/heldout_v2_candidates.jsonl
+/data/eval/klac/reports/
+
+# Local video files
+/videos/

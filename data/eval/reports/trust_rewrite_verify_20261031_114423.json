@@ -1,0 +1,5831 @@
+{
+ "summary": {
+  "threshold": 0.45,
+  "answerable_cases": 37,
+  "found_rate": 0.6757,
+  "answered_when_found": 0.76,
+  "answered_when_missed": 0.4167,
+  "unanswerable_withheld": null,
+  "by_category": {
+   "ordinance": {
+    "cases": 37,
+    "found": 0.6757,
+    "withheld": 0.3514
+   }
+  },
+  "gate0": {
+   "everyday_found": "25/37",
+   "statute_found": "0/0",
+   "found_and_answered": "19/37",
+   "answered_when_missed": "5/12",
+   "unanswerable_withheld": "0/0",
+   "article_lookup_withheld": "0/0"
+  },
+  "labels": {
+   "sufficient": 3,
+   "moderate": 21,
+   "insufficient": 13,
+   "on_confirmed_floor": 18
+  },
+  "cost_krw": 18,
+  "model_calls": 37
+ },
+ "rewrite": true,
+ "verify": true,
+ "answer": false,
+ "cases": [
+  {
+   "id": "S-OR-001",
+   "category": "ordinance",
+   "question": "대전 대덕구에서 가축사육제한구역을 변경하거나 해제할 때 주민 의견은 어떻게 반영되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8919,
+   "assessment": {
+    "trust_score": 0.8919,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.7595,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "02ab6f7814c5d0a1f8c05a8515330141768f4ca1912a829de1da214240e87365"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6399,
+     "authority": "ordinance",
+     "title": "대전광역시 대덕구 오수·분뇨 및 가축분뇨의 관리에 관한 조례",
+     "article": "제9조의2"
+    },
+    {
+     "similarity": 0.5287,
+     "authority": "ordinance",
+     "title": "대전광역시 대덕구 결산검사위원 선임 및 운영에 관한 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5243,
+     "authority": "ordinance",
+     "title": "대전광역시 대덕구 통·반 설치 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5227,
+     "authority": "ordinance",
+     "title": "대전광역시 대덕구 명예구청장협의회 운영 규칙",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5167,
+     "authority": "ordinance",
+     "title": "대전광역시 대덕구 규칙의 제정과 개정ㆍ폐지 의견 제출 등에 관한 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.476,
+     "authority": "precedent",
+     "title": "건축불허가처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4737,
+     "authority": "precedent",
+     "title": "위헌심판제청",
+     "article": ""
+    },
+    {
+     "similarity": 0.4722,
+     "authority": "precedent",
+     "title": "도시공원점용허가신청반려처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4663,
+     "authority": "statute",
+     "title": "가축분뇨의 관리 및 이용에 관한 법률 시행규칙",
+     "article": "제3조의5"
+    },
+    {
+     "similarity": 0.4658,
+     "authority": "statute",
+     "title": "가축분뇨의 관리 및 이용에 관한 법률",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.4595,
+     "authority": "statute",
+     "title": "가축전염병 예방법 시행령",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4545,
+     "authority": "administrative_rule",
+     "title": "병역처분변경 업무 규정",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4442,
+     "authority": "administrative_rule",
+     "title": "소독설비의 운영 및 소독요령",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4401,
+     "authority": "statute",
+     "title": "평화경제특별구역의 지정 및 운영에 관한 법률 시행령",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.438,
+     "authority": "statute",
+     "title": "광업법 시행규칙",
+     "article": "제12조"
+    }
+   ],
+   "graph_count": 26,
+   "interpretation": {
+    "query": "대전 대덕구에서 가축사육제한구역의 변경 또는 해제 시 주민 의견 반영 절차",
+    "articles": [
+     "가축분뇨의 관리 및 이용에 관한 법률 제8조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "02ab6f7814c5d0a1f8c05a8515330141768f4ca1912a829de1da214240e87365"
+    ],
+    "checked": [
+     "12cba31dea5ce6963de2b45c90cdaeda1a9b71abf218cae43e7ed5184d3274cd",
+     "68f75cc8581e4f44247a89c973489058e4ae5e777e7ea8342233f110f61132d3",
+     "a608c5235ab9c59c68cbee3d927461e3b5469120c5f9c9a3de7b57ddee005bcd",
+     "02ab6f7814c5d0a1f8c05a8515330141768f4ca1912a829de1da214240e87365",
+     "411d81030ddd1bb47a58dcb7ac51f5549d36062781e1b2792c6aaa48fd3a8960",
+     "3e526045e250b9ae383fc6614e2c2c99c7926e5e1b73348f46e2690042a8f770",
+     "e47e70cd4fc74f7715cb21a3e4012ff12cb272cc1bc361cdf21d4b56b45c52a3",
+     "802cfefb01ededfd773e131ef0dd7413ece214ee71d158feb3c959f553aaf98a"
+    ],
+    "quotes": {
+     "02ab6f7814c5d0a1f8c05a8515330141768f4ca1912a829de1da214240e87365": "구청장은 「가축분뇨의 관리 및 이용에 관한 법률」제8조제5항에 따라 가축사육제한구역을 변경 또는 해제 할 경우에는 해당 지역 주민의 의견을 수렴하고, 다음 각 호의 사항을 「행정절차법」제46조에 따라 행정예고를 한 후 대전광역시 대덕구 공보 및 홈페이지에 고시한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "가축분뇨의 관리 및 이용에 관한 법률 제8조 (0.466)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-002",
+   "category": "ordinance",
+   "question": "문경시 (구)쌍용양회 문경공장 부지의 사용허가가 취소될 수 있는 경우는 어떤 것들이 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5316,
+    "distinctiveness": 0.4992,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.2726,
+    "supporting": [
+     "7f9e0c75106b58fdb327763648d62557074650dad36217f9ae1d810b7ff7d980",
+     "67de1ebea5bdfc1afd6ab453b34a283925e15d6427ce5b4c1c3fe64b773a8336"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5829,
+     "authority": "ordinance",
+     "title": "문경시 체육시설 관리 및 운영 조례",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.5757,
+     "authority": "administrative_rule",
+     "title": "국립중앙극장 시설물의 사용 및 관리 규정",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5646,
+     "authority": "administrative_rule",
+     "title": "국립환경인재개발원 시설 개방 규정",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.559,
+     "authority": "ordinance",
+     "title": "문경시 (구)쌍용양회 문경공장 부지 관리 및 사용료 징수 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5571,
+     "authority": "precedent",
+     "title": "양곡매매업허가취소처분청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.5519,
+     "authority": "ordinance",
+     "title": "문경시 문화예술회관 사용조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5419,
+     "authority": "ordinance",
+     "title": "문경시 문경새재유스호스텔 설치 및 운영 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5395,
+     "authority": "statute",
+     "title": "국유재산법",
+     "article": "제37조"
+    },
+    {
+     "similarity": 0.533,
+     "authority": "ordinance",
+     "title": "문경시 마성 오픈세트장 관리 및 운영 조례",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.5319,
+     "authority": "precedent",
+     "title": "민간특례사업제안수용결정취소처분등취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5297,
+     "authority": "statute",
+     "title": "경륜ㆍ경정법",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5258,
+     "authority": "precedent",
+     "title": "제분업허가처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5218,
+     "authority": "statute",
+     "title": "해양생태계의 보전 및 관리에 관한 법률",
+     "article": "제59조"
+    },
+    {
+     "similarity": 0.5191,
+     "authority": "statute",
+     "title": "양식산업발전법",
+     "article": "제51조"
+    },
+    {
+     "similarity": 0.5059,
+     "authority": "statute",
+     "title": "어촌ㆍ어항법",
+     "article": "제41조"
+    }
+   ],
+   "graph_count": 23,
+   "interpretation": {
+    "query": "문경시 (구)쌍용양회 문경공장 부지의 사용허가 취소 사유",
+    "articles": [
+     "건축법 제79조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "7f9e0c75106b58fdb327763648d62557074650dad36217f9ae1d810b7ff7d980",
+     "67de1ebea5bdfc1afd6ab453b34a283925e15d6427ce5b4c1c3fe64b773a8336"
+    ],
+    "checked": [
+     "7f9e0c75106b58fdb327763648d62557074650dad36217f9ae1d810b7ff7d980",
+     "8b8bb4de50aa390b60b982a4ccc81202e2d931fa251821c21ce7e2c0d1a21bd1",
+     "7f857707d8fa198373cc67916e4608cce4dd5d8ef65b8426c2ed316a42bfb359",
+     "67de1ebea5bdfc1afd6ab453b34a283925e15d6427ce5b4c1c3fe64b773a8336",
+     "266f7bc4b5a2c29fe268cfd33071055c5c4c4f3e2dcecb306fae292ca5e8354e",
+     "4c843113382227a4007cfa2eaa67c100d094009a0f6e959349fd4617bdbf3977",
+     "34d1d01b2fd075f9bcdee1dbe4afec37208deeb7072722592f4183c9496a5f48",
+     "fa6da7487a77a462584942bb68cc21c7147f4ef947e0422041afbc0834e1314f"
+    ],
+    "quotes": {
+     "7f9e0c75106b58fdb327763648d62557074650dad36217f9ae1d810b7ff7d980": "허가권자는 이 법 또는 이 법에 따른 명령이나 처분에 위반되는 대지나 건축물에 대하여 이 법에 따른 허가 또는 승인을 취소하거나 그 건축물의 건축주ㆍ공사시공자ㆍ현장관리인ㆍ소유자ㆍ관리자 또는 점유자(이하 \"건축주등\"이라 한다)에게 공사의 중지를 명하거나 상당한 기간을 정하여 그 건축물의 해체ㆍ개축ㆍ증축ㆍ수선ㆍ용도변경ㆍ사용금지ㆍ사용제한, 그 밖에 필요한 조치를 명할 수 있다.",
+     "67de1ebea5bdfc1afd6ab453b34a283925e15d6427ce5b4c1c3fe64b773a8336": "시장은 다음 각 호의 어느 하나에 해당하는 때에는 사용허가를 취소 또는 정지할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "건축법 제79조 (0.341)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-003",
+   "category": "ordinance",
+   "question": "대구광역시 동구의 체육시설에서 어떤 경우에 입장이 제한될 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.6161,
+    "distinctiveness": 0.7016,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "71dd9baa54ac1a07f9862d1b2a05144cc68f01de9d4a1006b5d7eea92bb59926"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.604,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 체육시설 관리 및 운영 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5777,
+     "authority": "ordinance",
+     "title": "대구광역시 체육시설 관리ㆍ운영 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5476,
+     "authority": "ordinance",
+     "title": "대구광역시 파크골프장 관리 및 운영 조례",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.543,
+     "authority": "administrative_rule",
+     "title": "마산지방해양수산청 등대해양문화공간 운영규정",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5424,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 체육꿈나무 육성 및 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5393,
+     "authority": "ordinance",
+     "title": "대구공공시설관리공단 설치 조례",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.5339,
+     "authority": "administrative_rule",
+     "title": "등대해양문화공간 운영 규정",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.523,
+     "authority": "statute",
+     "title": "자연공원법 시행령",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.5172,
+     "authority": "precedent",
+     "title": "사해행위취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5162,
+     "authority": "statute",
+     "title": "개발제한구역의 지정 및 관리에 관한 특별조치법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5139,
+     "authority": "precedent",
+     "title": "체육시설의설치·이용에관한법률위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.5138,
+     "authority": "statute",
+     "title": "해양생태계의 보전 및 관리에 관한 법률 시행령",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.5115,
+     "authority": "statute",
+     "title": "국토의 계획 및 이용에 관한 법률",
+     "article": "제38조의2"
+    },
+    {
+     "similarity": 0.5091,
+     "authority": "statute",
+     "title": "국토의 계획 및 이용에 관한 법률",
+     "article": "제80조의2"
+    },
+    {
+     "similarity": 0.5056,
+     "authority": "precedent",
+     "title": "소유권이전등록",
+     "article": ""
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "대구광역시 동구의 체육시설 입장 제한 사유",
+    "articles": [
+     "대구광역시 동구 체육시설 관리 조례 제10조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "71dd9baa54ac1a07f9862d1b2a05144cc68f01de9d4a1006b5d7eea92bb59926"
+    ],
+    "checked": [
+     "71dd9baa54ac1a07f9862d1b2a05144cc68f01de9d4a1006b5d7eea92bb59926",
+     "11e5e2a6724efe51192e6476cc9650b3b3f6eac5e2c8fe50dfa873ea9de60074",
+     "92f6fa8c68d5646b03e79d8f1dea16f82ac4185f055044548cecccfa141822b4",
+     "9f724518b77575ed2c652346b5bb1a75b4d7f99a4cfcb98c1c4df29088ff0340",
+     "77000759740626e12553c7ba8f15c3885bf7b617f957a87f0cda0d737045e8a3",
+     "9539b7ea92a58d38d615e95a70cec8539cb545d04a346e78b39b650e5760e3a5",
+     "8cf6a9f25d15eec26587c5132f9a74a50a0c6f9829b1ea48ca74100991356000",
+     "89457cb43ff22d86b5a5f2c58e712d5cade98aeb6d88fa85650f52d67a640e55"
+    ],
+    "quotes": {
+     "71dd9baa54ac1a07f9862d1b2a05144cc68f01de9d4a1006b5d7eea92bb59926": "다음 각 호의 어느 하나에 해당할 때에는 체육시설 사용을 허가하지 아니할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-004",
+   "category": "ordinance",
+   "question": "화순군에서는 어떤 방식으로 일자리 창출을 지원하고 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3625,
+    "distinctiveness": 0.9381,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "44514fdb303ed672432115c8a1128e9f2e58455bffb041f17ec5a20f8b0b2928",
+     "5bb87c8e85b8c47dfdc181c2e5765f103ad84dbb4a41f2e876dde0228baf51e0",
+     "c399e7b41c5ca9e45dba2dc262daf350e91a8769293c8deabe7196f9cb28f502"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5406,
+     "authority": "ordinance",
+     "title": "화순군 지방공무원 정원 규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5256,
+     "authority": "ordinance",
+     "title": "화순군 일자리 창출 촉진 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4868,
+     "authority": "ordinance",
+     "title": "화순군 기록물 관리에 관한 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4838,
+     "authority": "ordinance",
+     "title": "화순팜 운영에 관한 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4764,
+     "authority": "ordinance",
+     "title": "화순군 일자리 창출 촉진 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4491,
+     "authority": "administrative_rule",
+     "title": "(방위사업청) 보직관리규정",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4468,
+     "authority": "administrative_rule",
+     "title": "우주항공청 인사관리규정",
+     "article": "제15조"
+    },
+    {
+     "similarity": 0.4462,
+     "authority": "statute",
+     "title": "합동군사대학교령",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4355,
+     "authority": "statute",
+     "title": "여성의 경제활동 촉진과 경력단절 예방법",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.4332,
+     "authority": "statute",
+     "title": "농촌공간 재구조화 및 재생지원에 관한 법률",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4202,
+     "authority": "statute",
+     "title": "국방개혁에 관한 법률",
+     "article": "제30조"
+    },
+    {
+     "similarity": 0.4198,
+     "authority": "statute",
+     "title": "선거관리위원회 공무원 규칙",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.3832,
+     "authority": "precedent",
+     "title": "부당해고구제재심판정취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.3815,
+     "authority": "precedent",
+     "title": "직무유기등피고사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.3764,
+     "authority": "precedent",
+     "title": "파면처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 6,
+   "interpretation": {
+    "query": "화순군의 일자리 창출 지원 방식",
+    "articles": []
+   },
+   "verification": {
+    "supporting": [
+     "44514fdb303ed672432115c8a1128e9f2e58455bffb041f17ec5a20f8b0b2928",
+     "5bb87c8e85b8c47dfdc181c2e5765f103ad84dbb4a41f2e876dde0228baf51e0",
+     "c399e7b41c5ca9e45dba2dc262daf350e91a8769293c8deabe7196f9cb28f502"
+    ],
+    "checked": [
+     "44514fdb303ed672432115c8a1128e9f2e58455bffb041f17ec5a20f8b0b2928",
+     "7d13133f1aafb119b565e0bfb3bdb084f0a88ae45bab83fa019aa9239fbf2316",
+     "083f24b69fe0ab8122a43c6375bab69d077e12205936a505d134e24c7883913f",
+     "5bb87c8e85b8c47dfdc181c2e5765f103ad84dbb4a41f2e876dde0228baf51e0",
+     "d011a2fb50212d491b83de727dee8ad4514c382a9b6bc549c16dfe14ff366d49",
+     "35496150264caaeac4714aefdc05462899ad47e4e52af4f0bc3951a2ca4a75d9",
+     "c399e7b41c5ca9e45dba2dc262daf350e91a8769293c8deabe7196f9cb28f502",
+     "af331ceb59689428104c17094dbdc4dcdbf66ca3e6f2fa43949a19b8b05256b1"
+    ],
+    "quotes": {
+     "44514fdb303ed672432115c8a1128e9f2e58455bffb041f17ec5a20f8b0b2928": "군수는 제4조의 일자리 창출사업을 수행하는 기관ㆍ단체에 행정적 지원과 예산의 범위 내에서 재정적 지원을 할 수 있다.",
+     "5bb87c8e85b8c47dfdc181c2e5765f103ad84dbb4a41f2e876dde0228baf51e0": "군수는 일자리 창출을 위하여 다음 각 호의 사업을 추진하거나 지원할 수 있다.",
+     "c399e7b41c5ca9e45dba2dc262daf350e91a8769293c8deabe7196f9cb28f502": "군수는 일자리 창출을 위한 종합적인 지원을 위하여 일자리 지원센터(이하 ‘지원센터’ 라 한다)를 설치ㆍ운영할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-005",
+   "category": "ordinance",
+   "question": "울진군의 연호문화센터에서 어떤 경우에 입장이 제한될 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3395,
+    "distinctiveness": 0.4497,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "999981f23d5801a7e6cb183345567877d02d9a6cc1d460a8c19b3fd98e98eead"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5349,
+     "authority": "ordinance",
+     "title": "울진군 연호문화센터 운영 및 관리 조례",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.5345,
+     "authority": "ordinance",
+     "title": "울진군 연호문화센터 운영 및 관리 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5226,
+     "authority": "ordinance",
+     "title": "울진군 연호문화센터 운영 및 관리 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5223,
+     "authority": "ordinance",
+     "title": "울진군 금강송에코리움 운영 및 관리 조례",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.5206,
+     "authority": "administrative_rule",
+     "title": "천연기념물센터 관람 규정",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5195,
+     "authority": "administrative_rule",
+     "title": "국가지정문화재(사적) 공개 제한",
+     "article": ""
+    },
+    {
+     "similarity": 0.5082,
+     "authority": "statute",
+     "title": "공연법",
+     "article": "제12조의6"
+    },
+    {
+     "similarity": 0.5049,
+     "authority": "statute",
+     "title": "공연법 시행규칙",
+     "article": "제6조의9"
+    },
+    {
+     "similarity": 0.5044,
+     "authority": "statute",
+     "title": "국어기본법",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.5017,
+     "authority": "statute",
+     "title": "문화예술교육 지원법",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4933,
+     "authority": "statute",
+     "title": "국민체육진흥법",
+     "article": "제45조"
+    },
+    {
+     "similarity": 0.4899,
+     "authority": "ordinance",
+     "title": "울진군 청소년수련관 설치 및 운영조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4769,
+     "authority": "precedent",
+     "title": "영업정지처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4473,
+     "authority": "precedent",
+     "title": "현상 변경 불허 처분 취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4469,
+     "authority": "precedent",
+     "title": "문화예술진흥기금부과처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 27,
+   "interpretation": {
+    "query": "울진군의 연호문화센터 입장 제한 사유",
+    "articles": [
+     "울진군 연호문화센터 운영 조례 제X조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "999981f23d5801a7e6cb183345567877d02d9a6cc1d460a8c19b3fd98e98eead"
+    ],
+    "checked": [
+     "f003d8ef2aa7949b1fd9d26ba4a1474a31484ccf8578b07f5f7aaf8f9e641a90",
+     "6e950f13c6cc98ad623294cdf845209b77fbb1034d825f626bf303d56ce22d82",
+     "999981f23d5801a7e6cb183345567877d02d9a6cc1d460a8c19b3fd98e98eead",
+     "2b08b3623eeccf8c64ebce69264c88688fe07a4528b77e0f66502878728699ac",
+     "1035077e8bbbae47bbd638fd18ffe417407440ae62ca2d64057ea0b5a6560a51",
+     "67105f798b0a53e5c6f090f502b03eb232ad8a650a1f7d75401f9f0afae51511",
+     "ef5e61ef4a106460c05f2206732c2fe420dce82331a9e029bca2648488afc266",
+     "a0acd1965d5bdd5f7d8ba5cf9b70591a11775420d74ce03cfb287dc0ba91caf0"
+    ],
+    "quotes": {
+     "999981f23d5801a7e6cb183345567877d02d9a6cc1d460a8c19b3fd98e98eead": "군수는 다음 각 호의 어느 하나에 해당하는 경우 입장 등 시설의 이용을 제한할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-006",
+   "category": "ordinance",
+   "question": "서울특별시에서는 슬레이트가 사용된 건물에 대해 어떤 조사를 할 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.4967,
+   "assessment": {
+    "trust_score": 0.4967,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.4834,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 1.0,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "2f97d9cd861c05f459aff731756d3ecede230f90ee80924052e8c04acc03e119"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5709,
+     "authority": "statute",
+     "title": "석면안전관리법 시행규칙",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.5666,
+     "authority": "ordinance",
+     "title": "서울특별시 석면안전관리 및 지원에 관한 조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5112,
+     "authority": "ordinance",
+     "title": "서울특별시 석면안전관리 및 지원에 관한 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5066,
+     "authority": "precedent",
+     "title": "취득세부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5007,
+     "authority": "precedent",
+     "title": "징계처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4871,
+     "authority": "precedent",
+     "title": "조례안재의결무효확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.4871,
+     "authority": "statute",
+     "title": "석면안전관리법",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.4868,
+     "authority": "ordinance",
+     "title": "서울특별시 친환경 간행물 발간기준에 관한 규정",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4856,
+     "authority": "ordinance",
+     "title": "서울특별시 친환경 건축 기준",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.4851,
+     "authority": "administrative_rule",
+     "title": "사적 「서울 효창공원」, 「논산 노성산성」 역사문화환경 보존지역 내 건축행위 등에 관한 허용기준 조정 고시",
+     "article": ""
+    },
+    {
+     "similarity": 0.4825,
+     "authority": "administrative_rule",
+     "title": "「서울 의릉」 역사문화환경보존지역 내 건축행위 등에 관한 허용기준 조정 고시",
+     "article": ""
+    },
+    {
+     "similarity": 0.4783,
+     "authority": "ordinance",
+     "title": "서울특별시 친환경 건축 기준",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.4658,
+     "authority": "statute",
+     "title": "석면안전관리법 시행령",
+     "article": "제37조"
+    },
+    {
+     "similarity": 0.4586,
+     "authority": "statute",
+     "title": "석면안전관리법",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.4338,
+     "authority": "statute",
+     "title": "건축물관리법",
+     "article": "제15조"
+    }
+   ],
+   "graph_count": 58,
+   "interpretation": {
+    "query": "서울특별시에서 슬레이트가 사용된 건물에 대한 조사 및 관리에 관한 법령",
+    "articles": [
+     "건축법 제11조",
+     "환경보건법 제15조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "2f97d9cd861c05f459aff731756d3ecede230f90ee80924052e8c04acc03e119"
+    ],
+    "checked": [
+     "3e91d92593733ca8f126af2890dc3c303bc976480d840ecff96031a861423105",
+     "4d67564523ff1f770da5e07388701e7f4a83c422acf58457dff1194c9e6ed1aa",
+     "500d6501c190782ba038c49fb337184c592fb8d3afa6ff8babaf9115219ac2e4",
+     "2f97d9cd861c05f459aff731756d3ecede230f90ee80924052e8c04acc03e119",
+     "3abe02a2d4dc44598bad22be90ba81034bd451d9ef2ead514212909e6ded30ac",
+     "f995993974556a4a16a40145ef24b518959e83823889bb01f8d08e04de2a02b0",
+     "b671ad910e0ead44f6c2a13b412a06fb9e1ea25a9da7fffa4d87f175bae97d5f",
+     "0e74951327459ca5dffcbc0f96084e84981acea5f6f096c36ca86b1616aa0244"
+    ],
+    "quotes": {
+     "2f97d9cd861c05f459aff731756d3ecede230f90ee80924052e8c04acc03e119": "시장은 법 제25조에 따라 슬레이트가 사용된 시설물 등에 대하여 다음 각 호의 사항을 조사할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "환경보건법 제15조 (0.231)",
+    "건축법 제11조 (0.226)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-007",
+   "category": "ordinance",
+   "question": "신안군에서 낚시를 할 수 있는 구역과 금지 구역은 어떻게 구분되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3246,
+    "distinctiveness": 0.5161,
+    "agreement": 0.5,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "659e93019f71d02b643194d276830f09bc7aada992732a45b4d4809e86aeb615"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5311,
+     "authority": "precedent",
+     "title": "대전도안갑천지구친수구역지정고시취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5311,
+     "authority": "precedent",
+     "title": "대전도안갑천지구친수구역지정고시취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5283,
+     "authority": "ordinance",
+     "title": "신안군 압해읍 설치 및 읍의 관할구역 변경에 관한 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5156,
+     "authority": "ordinance",
+     "title": "신안군 낚시통제구역 지정 및 운영에 관한 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5132,
+     "authority": "ordinance",
+     "title": "신안군 관광유람선 관리 및 운영에 관한 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5007,
+     "authority": "ordinance",
+     "title": "신안군 수도 급수 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4827,
+     "authority": "ordinance",
+     "title": "신안군 공중목욕장 설치 운영 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4795,
+     "authority": "precedent",
+     "title": "어업면허무효확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.4745,
+     "authority": "statute",
+     "title": "물환경보전법 시행규칙",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.4649,
+     "authority": "administrative_rule",
+     "title": "환경감시단 운영세칙",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4562,
+     "authority": "statute",
+     "title": "울산광역시설치등에관한법률",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.455,
+     "authority": "statute",
+     "title": "해군작전사령부령",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4538,
+     "authority": "statute",
+     "title": "낚시 관리 및 육성법 시행규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4528,
+     "authority": "administrative_rule",
+     "title": "무안갯벌습지보호지역 지정",
+     "article": ""
+    },
+    {
+     "similarity": 0.4486,
+     "authority": "statute",
+     "title": "하천법 시행령",
+     "article": "제51조"
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "신안군에서 낚시 구역 및 금지 구역의 구분에 관한 규정",
+    "articles": [
+     "수산업법 제29조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "659e93019f71d02b643194d276830f09bc7aada992732a45b4d4809e86aeb615"
+    ],
+    "checked": [
+     "256d04219a084c80d1d61e4778b8f09e64622a2ee957f0063cd10701609da2f0",
+     "659e93019f71d02b643194d276830f09bc7aada992732a45b4d4809e86aeb615",
+     "b9b6a993b9b337de8ac5243245c1b8eaf34644a67da6f50c46c4457abf29f39b",
+     "3656196040120ae32c2972701f213e14fd61d0c4839140d0cc8c0d4c4bf68735",
+     "019a44bd99e4e44fde35cf10cca41dadd4c411e6f7363e95aa2b24ed3740ec0b",
+     "7b8c063db16dbc3244fdf63d2b8d1d3120a6e2899321a0e1702c220b08397563",
+     "1adeb441184c27ef7ee3a87fb8abe0d7a7965b4fa3cba9f3f10cc154a61c5756",
+     "29782b893aff89125db5e787b3646bfe187bd792faf17037ebd22025a9d21831"
+    ],
+    "quotes": {
+     "659e93019f71d02b643194d276830f09bc7aada992732a45b4d4809e86aeb615": "낚시행위 금지구역 및 허용구역을 별표 1과 같이 읍ㆍ면별로 구분하여 휴식년제를 실시한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "수산업법 제29조 (0.221)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-008",
+   "category": "ordinance",
+   "question": "남동구에서는 직장 내 괴롭힘 피해자나 조사에 협력하는 직원에게 불이익을 주지 않도록 어떤 조치를 취하고 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8498,
+   "assessment": {
+    "trust_score": 0.8498,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.7128,
+    "distinctiveness": 0.836,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "a17604e3e126616f0db0630ceb0c449a10d0a5a1c52f931dfbe94496aab689c9"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6282,
+     "authority": "ordinance",
+     "title": "인천광역시의회 직장 내 괴롭힘 금지에 관한 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.6015,
+     "authority": "ordinance",
+     "title": "남동구 직장 내 괴롭힘 금지 및 피해자 보호·지원에 관한 조례",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.5942,
+     "authority": "statute",
+     "title": "공소청 인권보호사무규칙",
+     "article": "제73조"
+    },
+    {
+     "similarity": 0.5933,
+     "authority": "ordinance",
+     "title": "인천광역시 직장 내 괴롭힘 금지에 관한 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5908,
+     "authority": "ordinance",
+     "title": "남동구의회 의원과 공무원 등의 직장 내 괴롭힘 금지 및 피해자 보호ㆍ지원에 관한 조례",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.5698,
+     "authority": "administrative_rule",
+     "title": "국가유산청 공무원고충처리 운영규정",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.5665,
+     "authority": "administrative_rule",
+     "title": "인권보호관 및 인권보호담당관 운영에 관한 지침",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.5446,
+     "authority": "ordinance",
+     "title": "남동구 소송수행자 포상금 지급 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5411,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.5385,
+     "authority": "statute",
+     "title": "감사원 개방형 직위 및 공모 직위의 운영 등에 관한 규칙",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.5334,
+     "authority": "precedent",
+     "title": "손해배상(자)",
+     "article": ""
+    },
+    {
+     "similarity": 0.531,
+     "authority": "precedent",
+     "title": "손해배상(자)",
+     "article": ""
+    },
+    {
+     "similarity": 0.5299,
+     "authority": "statute",
+     "title": "근로기준법",
+     "article": "제76조의3"
+    },
+    {
+     "similarity": 0.5296,
+     "authority": "statute",
+     "title": "병역법",
+     "article": "제74조의4"
+    },
+    {
+     "similarity": 0.529,
+     "authority": "statute",
+     "title": "지방자치단체의 개방형직위 및 공모직위의 운영 등에 관한 규정",
+     "article": "제25조"
+    }
+   ],
+   "graph_count": 1,
+   "interpretation": {
+    "query": "직장 내 괴롭힘 피해자 및 조사 협력자에 대한 불이익 금지 조치",
+    "articles": [
+     "근로기준법 제76조의2"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "a17604e3e126616f0db0630ceb0c449a10d0a5a1c52f931dfbe94496aab689c9"
+    ],
+    "checked": [
+     "d6c07ff40f01e69f92c0795269365120dacc6280ef301b9e7d3274829c5357ea",
+     "aaa12878ad3de711d452bcccdcdbde6b372d2cd4eec633c0c428bfa599212f63",
+     "bdda7dd683767e48bd2869b4d3f14bccd4cd7e00ff7e8dd502403d69edf7468e",
+     "28c3868e2b86cb397af0c219253458d0160daf1a64acfe9266a1ef18e9650a0e",
+     "a17604e3e126616f0db0630ceb0c449a10d0a5a1c52f931dfbe94496aab689c9",
+     "655c4e80358996f941fa4b1e744aed3de44c8174f554ad40923c8266cd82555f",
+     "cd4805959c921e7d0716c6c2fdbd6f7784c3469b18b1c1acfd38ca5fa7e1fd68",
+     "b93348f94177ab85b299e3ee73fcef1167448bc81dc331e305ad857376b6b0a3"
+    ],
+    "quotes": {
+     "a17604e3e126616f0db0630ceb0c449a10d0a5a1c52f931dfbe94496aab689c9": "구청장 및 적용대상기관의 장은 직장 내 괴롭힘으로 인한 상담, 조사 및 협력 등을 이유로 관련 직원(피해 직원 등, 조사 등에 협력하는 직원 등을 말한다)에게 불이익한 조치를 해서는 아니 된다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "근로기준법 제76조의2 (0.461)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-009",
+   "category": "ordinance",
+   "question": "광주광역시에서 요양보호사의 전문성을 높이기 위해 매년 어떤 교육이 시행되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3008,
+   "assessment": {
+    "trust_score": 0.3008,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.3582,
+    "distinctiveness": 0.5459,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "b47c5443b7c243e1e29a778d98efffa714fda8fde10ad13e9c0a611abeae49a0"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.5395
+     },
+     {
+      "code": "low_authority",
+      "authority_type": "administrative_rule"
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3008,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.54).",
+     "가장 가까운 문서가 법률·판례가 아닌 행정규칙 또는 웹 자료입니다.",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5395,
+     "authority": "administrative_rule",
+     "title": "(경북지방우정청) 지도실장 관리 및 활동지침",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.533,
+     "authority": "ordinance",
+     "title": "광주광역시 장기요양요원의 처우 개선 및 지위 향상을 위한 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5268,
+     "authority": "administrative_rule",
+     "title": "부산지방우정청 지도실장 관리 및 활동지침",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.4955,
+     "authority": "statute",
+     "title": "노인장기요양보험법 시행령",
+     "article": "제11조의2"
+    },
+    {
+     "similarity": 0.4927,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 정보화 지원 및 역기능 예방ㆍ해소에 관한 조례",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.4912,
+     "authority": "statute",
+     "title": "국민영양관리법 시행규칙",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4901,
+     "authority": "statute",
+     "title": "노인복지법 시행규칙",
+     "article": "제29조의2"
+    },
+    {
+     "similarity": 0.4889,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 교육안전 조례",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4876,
+     "authority": "statute",
+     "title": "유선 및 도선 사업법 시행령",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.4865,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 유치원ㆍ초등학교 학생 생존수영교육 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4849,
+     "authority": "ordinance",
+     "title": "전남광주통합특별시교육청 특수교육운영위원회 운영 규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4803,
+     "authority": "statute",
+     "title": "보호소년 등의 처우에 관한 법률 시행령",
+     "article": "제86조"
+    },
+    {
+     "similarity": 0.4311,
+     "authority": "precedent",
+     "title": "해임처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4264,
+     "authority": "precedent",
+     "title": "전역처분무효확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.4256,
+     "authority": "precedent",
+     "title": "교원소청심사위원회결정취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 14,
+   "interpretation": {
+    "query": "광주광역시에서 요양보호사의 전문성을 높이기 위한 교육에 관한 법령",
+    "articles": [
+     "노인복지법 제39조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "b47c5443b7c243e1e29a778d98efffa714fda8fde10ad13e9c0a611abeae49a0"
+    ],
+    "checked": [
+     "40dc5e2d7b6c3a1dfe79f1758542d1176318b44cfcd1b7cc54f7f59fcd49587b",
+     "2473d18aaaf0e928b39cacdd3022759e9de62917631965c84dae6b8ce0803e0b",
+     "9f1ffcd36021cea4b3484ed0b97c98218dd14cd2f9ff6eacad80f5ddf89a9cd7",
+     "d8ecd5dffd8607e56289afc9182aaee8be96881983a30239400b58e6e26029c4",
+     "b47c5443b7c243e1e29a778d98efffa714fda8fde10ad13e9c0a611abeae49a0",
+     "5151b5edf1e17655237e2d903ad94205c2c7dc9b6fb0bb11e6d7d70a0e6f4f72",
+     "ee989cd62cc294ada67d8533317d2385a8550f51275322e9850b35a0c16a40b4",
+     "31d434a9b70c26526015f84177a7c6b950216df99870d53da5b75c3bc33bff85"
+    ],
+    "quotes": {
+     "b47c5443b7c243e1e29a778d98efffa714fda8fde10ad13e9c0a611abeae49a0": "시장은 장기요양기관에서 종사하는 요양보호사의 전문성 향상을 위하여 보수(補修)교육을 매년 1회 이상 실시하야야 한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "노인복지법 제39조 (0.239)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-010",
+   "category": "ordinance",
+   "question": "용인시에서는 시민들이 체육 활동을 더 쉽게 할 수 있도록 어떤 지원을 해주나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.2737,
+   "assessment": {
+    "trust_score": 0.2737,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.1757,
+    "distinctiveness": 0.4926,
+    "agreement": 0.5,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "334637030626c968b4b7fe7f2e220dae9138e1c94484b5643396005a2a2a58aa"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.4939
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.2737,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.49).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.27가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.4939,
+     "authority": "ordinance",
+     "title": "용인시 체육진흥 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4907,
+     "authority": "ordinance",
+     "title": "용인시 도시농업 활성화 지원에 관한 조례",
+     "article": "제15조"
+    },
+    {
+     "similarity": 0.4865,
+     "authority": "ordinance",
+     "title": "용인시 시민소통 활성화를 위한 포인트 운영 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4838,
+     "authority": "statute",
+     "title": "국민체육진흥법",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.4822,
+     "authority": "ordinance",
+     "title": "용인시 해병전우회 활동 지원에 관한 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4723,
+     "authority": "ordinance",
+     "title": "용인시 체육진흥 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.4639,
+     "authority": "statute",
+     "title": "생활체육진흥법",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.4572,
+     "authority": "statute",
+     "title": "체육인 복지법",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.4563,
+     "authority": "precedent",
+     "title": "체육시설의설치·이용에관한법률위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4555,
+     "authority": "statute",
+     "title": "국민체육진흥법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4524,
+     "authority": "statute",
+     "title": "국민체육진흥법 시행령",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4461,
+     "authority": "administrative_rule",
+     "title": "유역관리업무지침",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.4447,
+     "authority": "administrative_rule",
+     "title": "공인노무사 자격 취득을 위한 노동행정경력자 연수 규정",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.4379,
+     "authority": "precedent",
+     "title": "손해배상청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4358,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    }
+   ],
+   "graph_count": 6,
+   "interpretation": {
+    "query": "용인시의 체육 활동 지원에 관한 조례 및 정책",
+    "articles": []
+   },
+   "verification": {
+    "supporting": [
+     "334637030626c968b4b7fe7f2e220dae9138e1c94484b5643396005a2a2a58aa"
+    ],
+    "checked": [
+     "334637030626c968b4b7fe7f2e220dae9138e1c94484b5643396005a2a2a58aa",
+     "e5566f09ad97f1aab9cf1cf7874329d578f8fe838ee75c2a1b58aec0238efdf7",
+     "b967a1bf7c14b5358f0e8c9fa320a750467485f391ef1f1f76f0910d6b215652",
+     "66779d3d6d8fa1065244d5e8f0264e2df9d34ac33ff977dd68bf88f0711c7b55",
+     "ecbdb51d70c9d86dfc3edd9ac5777d777d42d6669de753acbc4e92d5845c1641",
+     "a83863b3e886c5223884435c8fabeddca82ab7716a9735e836dbc524e703f277",
+     "ac305b71a1428cf7404a224520cf17eeb7f0b9ad9515ca9d7efb009f54d35a62",
+     "c369de0e4b2a1c922335011408540d79187f417a3d375da8717cc5c12dfa4d03"
+    ],
+    "quotes": {
+     "334637030626c968b4b7fe7f2e220dae9138e1c94484b5643396005a2a2a58aa": "시장은 시민의 자발적인 체육동호인조직 활동과 생활체육단체 등을 지원하기 위하여 예산의 범위에서 다음 각 호의 사업에 대해 보조금을 지급할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-011",
+   "category": "ordinance",
+   "question": "함안군의 주민 공동이용시설을 효율적으로 운영하기 위해 어떤 위원회가 설치되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3978,
+    "distinctiveness": 0.2405,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "5f4c8797f049b19d36e6ae487c576ac94b0a5dcb2448be85a518c1ead1746c0d"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5494,
+     "authority": "ordinance",
+     "title": "함안군 지역자율방재단 운영 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5416,
+     "authority": "ordinance",
+     "title": "함안군 안전관리민관협력위원회 구성 및 운영 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5413,
+     "authority": "ordinance",
+     "title": "함안군 물가대책위원회 설치 및 운영에 관한 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5408,
+     "authority": "ordinance",
+     "title": "함안군 군립공원 관리 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5326,
+     "authority": "ordinance",
+     "title": "함안군 주민참여예산제 운영 조례",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.5314,
+     "authority": "administrative_rule",
+     "title": "포항지방해양수산청 직원숙소관리규정",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5254,
+     "authority": "administrative_rule",
+     "title": "지방자치단체 합동평가위원회 운영규정",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4994,
+     "authority": "statute",
+     "title": "공공폐자원관리시설의 설치ㆍ운영 및 주민지원 등에 관한 특별법",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4957,
+     "authority": "statute",
+     "title": "고준위 방사성폐기물 관리에 관한 특별법 시행령",
+     "article": "제45조"
+    },
+    {
+     "similarity": 0.4907,
+     "authority": "statute",
+     "title": "사회복지사업법",
+     "article": "제36조"
+    },
+    {
+     "similarity": 0.4903,
+     "authority": "statute",
+     "title": "발달장애인 권리보장 및 지원에 관한 법률 시행규칙",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.4866,
+     "authority": "statute",
+     "title": "폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4627,
+     "authority": "precedent",
+     "title": "토지소유권이전등기",
+     "article": ""
+    },
+    {
+     "similarity": 0.4483,
+     "authority": "precedent",
+     "title": "공유수면관리법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4466,
+     "authority": "precedent",
+     "title": "인천광역시동구주민자치센터설치및운영조례안재의결무효확인청구",
+     "article": ""
+    }
+   ],
+   "graph_count": 7,
+   "interpretation": {
+    "query": "함안군의 주민 공동이용시설 운영을 위한 위원회 설치에 관한 규정",
+    "articles": [
+     "주민 공동이용시설의 설치 및 운영에 관한 법률 제5조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "5f4c8797f049b19d36e6ae487c576ac94b0a5dcb2448be85a518c1ead1746c0d"
+    ],
+    "checked": [
+     "19549a7f3a8d9961d98b1d76ae0cf7d44d992958663d85758fcf9962623e6c03",
+     "5f4c8797f049b19d36e6ae487c576ac94b0a5dcb2448be85a518c1ead1746c0d",
+     "644c12ce96dd0bb9f5689e21ae8ca51c0397eb2c559495703f81dc8273cac081",
+     "31bd288cab930fdad11da46d7b1439155f7c580362bd1f54fbf5d665b10f12e3",
+     "32e86404aa447a4b73711ea27b1072e52d1132a5bcbb0bff710cbf9e954192e3",
+     "a95b3854b6f0316e08d154b661d82afd9ea0c345e93d9919dc46b2f97709dbc9",
+     "9fb5a63d856beeeb3222b4d760fcef677d6082b49d356cbb5a9404df1757d1bc",
+     "695a753d37274057f9735aab617fc4c382ceb80ac7a950c0eca81aaac85384af"
+    ],
+    "quotes": {
+     "5f4c8797f049b19d36e6ae487c576ac94b0a5dcb2448be85a518c1ead1746c0d": "군수는 주민 공동이용시설의 효율적인 운영을 위하여 경로당ㆍ마을회관 등 함안군운영위원회(이하 “위원회”라 한다)를 설치ㆍ운영한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-012",
+   "category": "ordinance",
+   "question": "홍성군에서는 청년농업인을 위해 스마트농업을 어떻게 지원하고 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.6261,
+    "distinctiveness": 1.0,
+    "agreement": 0.5,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "e3d0019ca4600c54dbbaaa40727d5ec1aa99ded5c9f244f07b9324e9d9da4741",
+     "64d1b1333612c74812c68eaad19a30d8c923e99e8b9d1d37ba921558952e9adf",
+     "c9704bf736660e6a063e54570320361f17a25f4f6460689a7c6009f0856521cc"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6065,
+     "authority": "ordinance",
+     "title": "홍성군 청년농업인 육성 및 지원 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5778,
+     "authority": "ordinance",
+     "title": "홍성군 스마트농업 육성 및 지원에 관한 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5666,
+     "authority": "ordinance",
+     "title": "홍성군 스마트농업 육성 및 지원에 관한 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5486,
+     "authority": "ordinance",
+     "title": "홍성군 야생동물 피해예방시설 설치비용 지원 및 피해보상 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5481,
+     "authority": "ordinance",
+     "title": "홍성군 청년농업인 육성 및 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5131,
+     "authority": "statute",
+     "title": "스마트농업 육성 및 지원에 관한 법률 시행령",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.499,
+     "authority": "statute",
+     "title": "스마트농업 육성 및 지원에 관한 법률 시행령",
+     "article": "제10조의3"
+    },
+    {
+     "similarity": 0.4876,
+     "authority": "administrative_rule",
+     "title": "스마트농업 우수기업 선정에 관한 고시",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4857,
+     "authority": "statute",
+     "title": "스마트농업 육성 및 지원에 관한 법률",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.4852,
+     "authority": "statute",
+     "title": "석유화학산업의 경쟁력 강화 및 지원에 관한 특별법",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4811,
+     "authority": "statute",
+     "title": "스마트도시 조성 및 산업진흥 등에 관한 법률",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.4561,
+     "authority": "administrative_rule",
+     "title": "스마트농업 분야 종사자 경력 인정에 관한 고시",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.4187,
+     "authority": "precedent",
+     "title": "행정처분취소청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4028,
+     "authority": "precedent",
+     "title": "식품접객업소행정처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.391,
+     "authority": "precedent",
+     "title": "영업정지처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 4,
+   "interpretation": {
+    "query": "홍성군의 청년농업인에 대한 스마트농업 지원 방안",
+    "articles": []
+   },
+   "verification": {
+    "supporting": [
+     "e3d0019ca4600c54dbbaaa40727d5ec1aa99ded5c9f244f07b9324e9d9da4741",
+     "64d1b1333612c74812c68eaad19a30d8c923e99e8b9d1d37ba921558952e9adf",
+     "c9704bf736660e6a063e54570320361f17a25f4f6460689a7c6009f0856521cc"
+    ],
+    "checked": [
+     "e3d0019ca4600c54dbbaaa40727d5ec1aa99ded5c9f244f07b9324e9d9da4741",
+     "64d1b1333612c74812c68eaad19a30d8c923e99e8b9d1d37ba921558952e9adf",
+     "756885b28d52ca81ca8dabf693f05c12eeb157ee93868aee998a48bb4bf53f7a",
+     "c9704bf736660e6a063e54570320361f17a25f4f6460689a7c6009f0856521cc",
+     "9a59e4a11214632a2ee0c2459f18ca9f8c61531c0b3246f2df8942e4fbc69691",
+     "e2295c0a6ecd6e828fb763f67a2c5c517211a9ff308c127d582d78bb732eb437",
+     "a4cac1b358adedcf651a76b419b1840bf0bb75ba8e520d8df0e18c0f2427b088",
+     "ddc78b3b037d44eea6df64c78774ccad06d16bc50fd95d1f66f545751590e93d"
+    ],
+    "quotes": {
+     "e3d0019ca4600c54dbbaaa40727d5ec1aa99ded5c9f244f07b9324e9d9da4741": "군수는 청년농업인에게 스마트농업 경영을 위한 실습 기회를 제공하기 위해 임대형 청년스마트팜을 조성할 수 있다.",
+     "64d1b1333612c74812c68eaad19a30d8c923e99e8b9d1d37ba921558952e9adf": "군수는 스마트농업의 육성을 위해 다음 각 호의 사업을 지원할 수 있다.",
+     "c9704bf736660e6a063e54570320361f17a25f4f6460689a7c6009f0856521cc": "군수는 스마트팜 기술 교육 및 영농 정착 도모를 위하여 창업보육센터를 설치ㆍ운영 할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-013",
+   "category": "ordinance",
+   "question": "태안군에서 해양치유상품의 검사를 맡길 수 있는 기관은 어떻게 지정되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.6064,
+    "distinctiveness": 0.5872,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "a40c59f4e2fc03285b10a9f91606bcb42680e1a050687b275ea2eb294dd7d9dd"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6016,
+     "authority": "administrative_rule",
+     "title": "농산물 지정검사기관 지정 및 업무범위",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5924,
+     "authority": "statute",
+     "title": "해양심층수의 개발 및 관리에 관한 법률",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.5793,
+     "authority": "administrative_rule",
+     "title": "동물용의약품등 검사기관 지정 등에 관한 규정",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.575,
+     "authority": "statute",
+     "title": "농어촌정비법 시행규칙",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5727,
+     "authority": "statute",
+     "title": "소금산업 진흥법",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.5713,
+     "authority": "statute",
+     "title": "수도법 시행규칙",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.5653,
+     "authority": "ordinance",
+     "title": "태안군 농특산물 증명표장의 사용 및 운영에 관한 시행규칙",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5621,
+     "authority": "statute",
+     "title": "식물방역법",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.5571,
+     "authority": "ordinance",
+     "title": "충청남도 행정기구 및 정원 운영에 관한 조례 시행규칙",
+     "article": "제38조"
+    },
+    {
+     "similarity": 0.5466,
+     "authority": "ordinance",
+     "title": "충청남도 행정기구 및 정원 운영에 관한 조례",
+     "article": "제33조"
+    },
+    {
+     "similarity": 0.545,
+     "authority": "ordinance",
+     "title": "태안군 해양치유상품 증명표장 조례 시행규칙",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5429,
+     "authority": "ordinance",
+     "title": "태안군 급식시설의 방사능 등 유해물질로부터 안전한 식재료 공급에 관한 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4922,
+     "authority": "precedent",
+     "title": "보건범죄단속에관한특별조치법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4695,
+     "authority": "precedent",
+     "title": "뇌물공여등피고사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4669,
+     "authority": "precedent",
+     "title": "수질오염물질배출부과금부과처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 10,
+   "interpretation": {
+    "query": "태안군에서 해양치유상품의 검사 기관 지정 절차",
+    "articles": [
+     "해양치유법 제10조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "a40c59f4e2fc03285b10a9f91606bcb42680e1a050687b275ea2eb294dd7d9dd"
+    ],
+    "checked": [
+     "a40c59f4e2fc03285b10a9f91606bcb42680e1a050687b275ea2eb294dd7d9dd",
+     "66ce88540d128ac5b6e4947714f3655726858ee29e7465f619ee182f1f2f22e6",
+     "a95921422467497adc22d2eb2857e012a74214b2404ff234663053e8115c5e14",
+     "d6edc15c8ce7f781a9dfcbd3a4e39d3db7ae44ea65f59b2fdf39f479c2e85965",
+     "cd72be95f1035ec113418b32bd398cfe103b8381936f107fb2afdfa063266cf8",
+     "dc831dcdad3853b1dfc93fb7acc7ba56614beb7e2547f9d763ab0b98713a3af4",
+     "0c6072147aae76d14a157d022cd5b543772ec5eee6644fb964f556c2974d06f1",
+     "71052fdac71b50b907256c9afa2d68c4924f62670a2561a6de31532b3f7c4ff7"
+    ],
+    "quotes": {
+     "a40c59f4e2fc03285b10a9f91606bcb42680e1a050687b275ea2eb294dd7d9dd": "이 규칙에 따라 증명표장 및 지리적표시 증명표장의 개발과 운영 및 관리를 위한 소관부서는 태안군 해양치유센터로 한다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-014",
+   "category": "ordinance",
+   "question": "경주시에 있는 의원이 직무와 관련해 다치거나 사망했을 때, 어떤 경우에 보상금을 받을 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5433,
+    "distinctiveness": 0.5829,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.2194,
+    "supporting": [
+     "9c3882f5496f518582b2a291e7e34643ce973df9ce192d12d282429ba0e7ef86"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5858,
+     "authority": "ordinance",
+     "title": "경상북도의회의원 상해 등 보상금 지급에 관한 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5809,
+     "authority": "ordinance",
+     "title": "경상북도의회의원 행동강령 조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5663,
+     "authority": "ordinance",
+     "title": "경주시의회의원 윤리강령 및 행동강령 조례",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.5603,
+     "authority": "statute",
+     "title": "학생군사교육실시령",
+     "article": "제11조의2"
+    },
+    {
+     "similarity": 0.5491,
+     "authority": "statute",
+     "title": "청원경찰법",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5475,
+     "authority": "administrative_rule",
+     "title": "해양경찰청 의무경찰 관리규칙",
+     "article": "제107조"
+    },
+    {
+     "similarity": 0.5456,
+     "authority": "ordinance",
+     "title": "경주시 민원조정위원회 운영 조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5447,
+     "authority": "statute",
+     "title": "식물신품종 보호법 시행규칙",
+     "article": "제38조"
+    },
+    {
+     "similarity": 0.5447,
+     "authority": "ordinance",
+     "title": "경주시의회 지방공무원 후생복지에 관한 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5374,
+     "authority": "statute",
+     "title": "의무경찰대 설치 및 운영에 관한 법률 시행령",
+     "article": "제49조"
+    },
+    {
+     "similarity": 0.5365,
+     "authority": "precedent",
+     "title": "면직처분무효확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.5322,
+     "authority": "statute",
+     "title": "수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5275,
+     "authority": "administrative_rule",
+     "title": "(경찰청) 의무경찰 관리규칙",
+     "article": "제177조"
+    },
+    {
+     "similarity": 0.5201,
+     "authority": "precedent",
+     "title": "유족보상금부지급처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5184,
+     "authority": "precedent",
+     "title": "유족보상금부지급결정취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 22,
+   "interpretation": {
+    "query": "경주시에 있는 의원이 직무와 관련하여 다치거나 사망한 경우 보상금 지급 기준",
+    "articles": [
+     "공무원재해보상법 제4조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "9c3882f5496f518582b2a291e7e34643ce973df9ce192d12d282429ba0e7ef86"
+    ],
+    "checked": [
+     "eae987485d6a53346c73d0d92cb81d267ba271e12214dfb6d00e94cd8702f501",
+     "7db37c313298fcb8088c438dddffe45b0f0aa7a21094011a1170b2dddb7049a2",
+     "9c3882f5496f518582b2a291e7e34643ce973df9ce192d12d282429ba0e7ef86",
+     "e678173946ff32bc7d40ac817ba8b383982915d5e0d05679221de9143809db40",
+     "4cf4d8b14898fa9bfb4e58d0bd64f2515269168aa54dffb327ad00ba56a1712f",
+     "82600dbdd9d095ad72d233e50c6b2c8bcc26503082a96656bee7b94d6c0c1c26",
+     "abd3e6053f920286ca1df3a302cd37e4382df9d504a8f91aaa4ffe70a9264343",
+     "2bce66bdb9dc0fa7fd641334a7319d16942d4fba4a3ea30a3abae0ab8b60d778"
+    ],
+    "quotes": {
+     "9c3882f5496f518582b2a291e7e34643ce973df9ce192d12d282429ba0e7ef86": "보상금의 지급대상은 다음 각 호와 같다. 1. 직무로 인하여 사망하였을 때 2. 직무상 상해 또는 질병으로 인하여 사망하였을 때 3. 직무상 상해로 인한 장애를 입었을 때 4. 그 밖에 직무로 인하여 상해를 입었을 때"
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "공무원 재해보상법 제4조 (0.333)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-015",
+   "category": "ordinance",
+   "question": "파주에서 통ㆍ리장으로 임명된 사람은 어떤 의무가 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3812,
+    "distinctiveness": 0.7823,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "581fd0d742da9010fa32a44bc26a8d4d93fcd2fe38e0e512a1876359a4df1e3e"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5453,
+     "authority": "ordinance",
+     "title": "파주시 통·리장 임명에 관한 규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.517,
+     "authority": "statute",
+     "title": "공증인법",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5154,
+     "authority": "ordinance",
+     "title": "파주시 통·리장 임명에 관한 규칙",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5049,
+     "authority": "precedent",
+     "title": "파면처분무효확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.5031,
+     "authority": "statute",
+     "title": "사관학교 설치법",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5002,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.4966,
+     "authority": "administrative_rule",
+     "title": "국립중앙박물관 명예관원 운영규정",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4951,
+     "authority": "statute",
+     "title": "집행관법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4939,
+     "authority": "statute",
+     "title": "공소청법",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.4938,
+     "authority": "administrative_rule",
+     "title": "고용보험심사관 및 고용보험심사위원회 운영규정",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4897,
+     "authority": "precedent",
+     "title": "소유권말소등기",
+     "article": ""
+    },
+    {
+     "similarity": 0.4824,
+     "authority": "precedent",
+     "title": "간통",
+     "article": ""
+    },
+    {
+     "similarity": 0.4785,
+     "authority": "ordinance",
+     "title": "경기도 공무원 등 직무발명 조례",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.4759,
+     "authority": "ordinance",
+     "title": "파주시 통ㆍ리ㆍ반 설치 및 운영 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4671,
+     "authority": "ordinance",
+     "title": "파주시 통·리장 임명에 관한 규칙",
+     "article": "제4조"
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "파주에서 통ㆍ리장으로 임명된 사람의 의무",
+    "articles": [
+     "지방자치법 제21조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "581fd0d742da9010fa32a44bc26a8d4d93fcd2fe38e0e512a1876359a4df1e3e"
+    ],
+    "checked": [
+     "0761889fa0d5357dc025dadcde6f593dfdbeab81a2722a5f28ffafe59ed604a7",
+     "bdb2b1ff7ef7540dbdb1b1075664ef143dc2da7814af2889552e1535824a5684",
+     "581fd0d742da9010fa32a44bc26a8d4d93fcd2fe38e0e512a1876359a4df1e3e",
+     "79ab2ea3e3ef581b57ce203b97a8ebd1aa99a34fb72b1237ab8db8d790e5ab3a",
+     "b6df83ec0ba920ab1304a35e400fba37ee5d2a7d70aa9a0d5d557df4a0b780d1",
+     "1807d43a6b0e173de80a6c77ede927b2e64fe327c32a3df422c9e73fa38e8983",
+     "24151f104f34573d646de6775d9b8d61debf27ff219d3563c794d540cf2cd905",
+     "4546bc607066f759a79f04c4d6bb40b2f82143c962a91b4fed3e60f1664378e7"
+    ],
+    "quotes": {
+     "581fd0d742da9010fa32a44bc26a8d4d93fcd2fe38e0e512a1876359a4df1e3e": "읍ㆍ면ㆍ동장은 통ㆍ리장이 다음의 각 호 중 어느 하나에 해당할 때에는 통ㆍ리장을 해임할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "지방자치법 제21조 (0.198)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-016",
+   "category": "ordinance",
+   "question": "홍성군에서 주거복지 센터를 운영하기 위해 어떤 기관에 위탁할 수 있는지 알고 싶어요.",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.4333,
+   "assessment": {
+    "trust_score": 0.4333,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.5541,
+    "distinctiveness": 0.9126,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "ccc8cbf1265f936cbce9b1fd50672fd6acb100f394808517f45f96537f454230"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.4333,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.43가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5885,
+     "authority": "ordinance",
+     "title": "홍성군 장애인가족 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5672,
+     "authority": "ordinance",
+     "title": "홍성군 건강생활지원센터 설치 및 운영 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5646,
+     "authority": "ordinance",
+     "title": "홍성군 청소년상담복지센터 설치 및 운영에 관한 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5636,
+     "authority": "ordinance",
+     "title": "홍성군 자원봉사활동 지원 조례",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.5572,
+     "authority": "ordinance",
+     "title": "홍성군 장애인편의증진기술지원센터 설치 및 운영 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5246,
+     "authority": "statute",
+     "title": "주거기본법",
+     "article": "제22조"
+    },
+    {
+     "similarity": 0.5149,
+     "authority": "statute",
+     "title": "산림문화ㆍ휴양에 관한 법률",
+     "article": "제27조의2"
+    },
+    {
+     "similarity": 0.4973,
+     "authority": "administrative_rule",
+     "title": "(기후에너지환경부) 화학재난 합동방재센터의 설치 및 운영에 관한 규정",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4973,
+     "authority": "administrative_rule",
+     "title": "(행정안전부) 화학재난 합동방재센터의 설치 및 운영에 관한 규정",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4903,
+     "authority": "statute",
+     "title": "수자원의 조사ㆍ계획 및 관리에 관한 법률",
+     "article": "제26조의2"
+    },
+    {
+     "similarity": 0.4846,
+     "authority": "statute",
+     "title": "성매매방지 및 피해자보호 등에 관한 법률",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.4825,
+     "authority": "precedent",
+     "title": "토지소유권이전등기",
+     "article": ""
+    },
+    {
+     "similarity": 0.4796,
+     "authority": "statute",
+     "title": "순환경제사회 전환 촉진법",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.4409,
+     "authority": "precedent",
+     "title": "시설장교체처분취소청구의소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4401,
+     "authority": "precedent",
+     "title": "주유소허가신청반려처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 4,
+   "interpretation": {
+    "query": "주거복지센터 운영 위탁 가능 기관에 대한 규정",
+    "articles": [
+     "주거복지법 제12조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "ccc8cbf1265f936cbce9b1fd50672fd6acb100f394808517f45f96537f454230"
+    ],
+    "checked": [
+     "68612510594d9b94694de0ab7deadc590a5419a3a3aad6a3b8fbb1696eb5488d",
+     "e4170cf37bcb8666ecb02c12c0f827a0602649f0055cf252124c2dcdaba806c0",
+     "378baca5800c45aee4ee605c7cdd2ef19955df5b6a454f16ef921e2a65666aa4",
+     "209fab6cebdefd3a3abd636bc0fc24d1f29d7f82b8b3c0f2517af0fbcbd46039",
+     "0e92a1b282acec854c9ab24288649e191d12234a6cb99673feca0f94b3eae6f1",
+     "edba131078ed2e696499c6217c550690c87c996a8e994b7a718b5dc2a35c2e72",
+     "c7724bb879dea79dc94ff5e65920a91f9a642cb4397f8c3886ce6a36ec727fbc",
+     "ccc8cbf1265f936cbce9b1fd50672fd6acb100f394808517f45f96537f454230"
+    ],
+    "quotes": {
+     "ccc8cbf1265f936cbce9b1fd50672fd6acb100f394808517f45f96537f454230": "국가 및 지방자치단체는 주거복지센터의 설치ㆍ운영을 대통령령으로 정하는 바에 따라 주거지원 업무를 수행하는 데 적합한 전문성과 조직ㆍ인력을 갖춘 기관에 위탁할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-017",
+   "category": "ordinance",
+   "question": "부산 사하구에서 옴부즈만이 고충민원을 처리하는 데 걸리는 최대 기간은 얼마인가요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.1714,
+    "distinctiveness": 0.3196,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "a39c5255032cbcc9cdd5839be3ae4a2576a0a2ad1026eb736cdefb3856a9831b"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.4929,
+     "authority": "ordinance",
+     "title": "부산광역시 납세자보호에 관한 사무처리 조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4848,
+     "authority": "ordinance",
+     "title": "부산광역시 사하구 옴부즈만 구성 및 운영에 관한 조례",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4836,
+     "authority": "administrative_rule",
+     "title": "국가유산옴부즈만 운영 지침",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4808,
+     "authority": "administrative_rule",
+     "title": "납세자보호사무처리규정",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.4781,
+     "authority": "ordinance",
+     "title": "부산광역시 사하구 옴부즈만 구성 및 운영에 관한 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.474,
+     "authority": "ordinance",
+     "title": "부산광역시 사하구 옴부즈만 구성 및 운영에 관한 조례 시행규칙",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.4609,
+     "authority": "ordinance",
+     "title": "부산광역시 사하구 납세자보호에 관한 사무처리 조례",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.4571,
+     "authority": "statute",
+     "title": "교육국제화특구의 지정ㆍ운영 및 육성에 관한 특별법 시행령",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4492,
+     "authority": "statute",
+     "title": "부패방지 및 국민권익위원회의 설치와 운영에 관한 법률 시행령",
+     "article": "제42조"
+    },
+    {
+     "similarity": 0.4292,
+     "authority": "statute",
+     "title": "연구개발특구의 육성에 관한 특별법 시행령",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.4236,
+     "authority": "statute",
+     "title": "공중방역수의사에 관한 법률",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4168,
+     "authority": "statute",
+     "title": "국방첨단과학기술사관학교 설치법 시행령",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.413,
+     "authority": "precedent",
+     "title": "하천공사시행계획취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4044,
+     "authority": "precedent",
+     "title": "요양불승인처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4004,
+     "authority": "precedent",
+     "title": "배출부과금부과처분취소청구사건",
+     "article": ""
+    }
+   ],
+   "graph_count": 13,
+   "interpretation": {
+    "query": "부산 사하구 옴부즈만의 고충민원 처리 최대 기간",
+    "articles": [
+     "부산광역시 사하구 옴부즈만 운영 조례 제8조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "a39c5255032cbcc9cdd5839be3ae4a2576a0a2ad1026eb736cdefb3856a9831b"
+    ],
+    "checked": [
+     "8cec8cdb9460f909d9bd9cadd686a4e5b5409d53b6ba69e83ef87bf913fb3afe",
+     "1198075b5709cdc0f02d62ffff8eebeefdcfb200e25cae913e77c0dab80d8f8a",
+     "020418d5ebb00231a19d3aa009d86354f86457d135d60910c1314d142925cdb3",
+     "a39c5255032cbcc9cdd5839be3ae4a2576a0a2ad1026eb736cdefb3856a9831b",
+     "9cbcd17e8d65becab56ead2e5b21d5db2d486354cfd0df9d5ae443518d404034",
+     "be877775a1271ee8ade57b41b9273612148cbf8cc14ceda9bf8059af1fcb5e59",
+     "f0bd161d7946789c67e146a8a6aa86da2d4179e6487ab0217518074a51229534",
+     "d67f93baa2f9b76c846dba669a5967f81543b9747d063e5b7dc06ad51b251158"
+    ],
+    "quotes": {
+     "a39c5255032cbcc9cdd5839be3ae4a2576a0a2ad1026eb736cdefb3856a9831b": "옴부즈만은 고충민원을 접수한 경우에는 지체 없이 조사에 착수하여 특별한 사유가 없는 한 60일 이내에 처리하여야 한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-018",
+   "category": "ordinance",
+   "question": "증평군의회에서 공무원이 징계를 받을 경우, 의장이 어떤 절차를 따라야 하는지 궁금해요.",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.6955,
+    "distinctiveness": 0.272,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.2957,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_authority",
+      "authority_type": "administrative_rule"
+     },
+     {
+      "code": "scattered",
+      "documents": 15
+     },
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서가 법률·판례가 아닌 행정규칙 또는 웹 자료입니다.",
+     "상위 문서 15건이 모두 다른 문서라 한 근거로 모이지 않습니다.",
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.6239,
+     "authority": "administrative_rule",
+     "title": "화학물질안전원 공무직근로자 등 관리규정",
+     "article": "제37조"
+    },
+    {
+     "similarity": 0.6179,
+     "authority": "precedent",
+     "title": "직위해제처분등취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.6157,
+     "authority": "administrative_rule",
+     "title": "기후에너지환경부 공무직근로자 등 운영규정",
+     "article": "제43조"
+    },
+    {
+     "similarity": 0.6144,
+     "authority": "precedent",
+     "title": "해임처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.613,
+     "authority": "ordinance",
+     "title": "증평군의회 의원 징계에 관한 규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.6065,
+     "authority": "precedent",
+     "title": "직위해제처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.6065,
+     "authority": "ordinance",
+     "title": "증평군의회 공무원 여비 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.6043,
+     "authority": "ordinance",
+     "title": "충청북도의회 직장 내 괴롭힘 금지 및 피해자 지원 조례",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.6002,
+     "authority": "statute",
+     "title": "군무원인사법",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.5979,
+     "authority": "ordinance",
+     "title": "증평군의회 사무기구 설치 및 직원 정수 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5967,
+     "authority": "ordinance",
+     "title": "증평군의회 공무원 근무 규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5932,
+     "authority": "statute",
+     "title": "별정우체국직원 인사규칙",
+     "article": "제36조의3"
+    },
+    {
+     "similarity": 0.5748,
+     "authority": "statute",
+     "title": "군무원인사법",
+     "article": "제43조"
+    },
+    {
+     "similarity": 0.5743,
+     "authority": "statute",
+     "title": "대통령 등의 경호에 관한 법률 시행령",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.5725,
+     "authority": "statute",
+     "title": "교육공무원 징계령",
+     "article": "제20조"
+    }
+   ],
+   "graph_count": 18,
+   "interpretation": {
+    "query": "증평군의회에서 공무원 징계 절차에 대한 의장의 의무",
+    "articles": [
+     "지방자치법 제33조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "ca9a7b850dbeffbf5a6cebd5dac04e829b896e4bef9beeeb746c52d4b70e0d43",
+     "dc4ba441faf004fcc079d55a902b8432225ebe5698ff6ad35a93ae135432a325",
+     "9b4d1b4b84afa38c16b1e54d6712fab08027c8e3a57b7da56db7da046620d5a4",
+     "ebdb41ff3998aafd95f6e1987b46b27c7ff79c62082df6c2f304d82e99bfc817",
+     "c8d479752becab7676e4208a4a38847a59a5665ce9f8ff1168b502f6718c0344",
+     "d1c241b897c1f64b51b495f8499c0ebfa1e6c4ccb85c5819f04968abd9c14faf",
+     "010a5dc5c56b2e8502981ea57768c9764eee58e8640b40855250ff8f3d37779f",
+     "fc2c133c6e1b815815bc575405f40a192c331b46d586c82f25d7464f23aec5d6"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [
+    "지방자치법 제33조 (0.344)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-019",
+   "category": "ordinance",
+   "question": "광주에서 농어민 기회소득 지원을 위한 위원회는 어떻게 구성되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.4078,
+    "distinctiveness": 0.4665,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5519,
+     "authority": "ordinance",
+     "title": "광주광역시 학교 밖 청소년 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.536,
+     "authority": "ordinance",
+     "title": "광주광역시 가사근로자 등의 고용개선 및 지원 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5331,
+     "authority": "ordinance",
+     "title": "광주광역시 지역아동센터 지원 조례",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.5223,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 친화도시 조성 조례",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.5215,
+     "authority": "ordinance",
+     "title": "광주광역시 공익소송비용 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5093,
+     "authority": "statute",
+     "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.5076,
+     "authority": "administrative_rule",
+     "title": "2027 서울 세계청년대회 지원단의 설치 및 운영에 관한 규정",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5053,
+     "authority": "administrative_rule",
+     "title": "새만금 배수갑문 개ㆍ폐위원회 운영 규정",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.503,
+     "authority": "statute",
+     "title": "청소년 기본법 시행령",
+     "article": "제2조의2"
+    },
+    {
+     "similarity": 0.4991,
+     "authority": "statute",
+     "title": "학교 밖 청소년 지원에 관한 법률",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4944,
+     "authority": "statute",
+     "title": "진실ㆍ화해를 위한 과거사정리 기본법 시행령",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.4916,
+     "authority": "statute",
+     "title": "2018 평창 동계올림픽대회 및 동계패럴림픽대회 지원 등에 관한 특별법",
+     "article": "제26조"
+    },
+    {
+     "similarity": 0.4638,
+     "authority": "precedent",
+     "title": "정기예금반환청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4544,
+     "authority": "precedent",
+     "title": "취득세등부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4469,
+     "authority": "precedent",
+     "title": "주택개량재개발조합원자격불부여처분취소청구사건",
+     "article": ""
+    }
+   ],
+   "graph_count": 12,
+   "interpretation": {
+    "query": "광주에서 농어민 기회소득 지원을 위한 위원회의 구성에 관한 규정",
+    "articles": [
+     "농어업경영체 육성 및 지원에 관한 법률 제10조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "6a476f0274bd916fe44ad3181aea8b546c3c89f3d4f78b3d867647404269ab77",
+     "3fc8b0eeaf5b19a6dbf624453ddb311f0aaeeb0bd66be9e8a523beeebf542e24",
+     "fe6a1c60f7b34a95b498fd6709c87e560edfe14b684ef689f23c61181cdd705a",
+     "9050cdcefc4eb13395d0d3ca874c865814a6920d15c2239b3ab0257f0cff3d0b",
+     "41112b4750a6f353215ef17bc87a2da518807969b906ccf37a086b09a7d967ac",
+     "17136fea3d2c3f2d15692e7fcbf322153aae6b93fe58f68c9653a1e9d17e0859",
+     "b06894a2f17376e0ace972e51d8c74e3a634041a278a13b7a3449f4e36aabed1",
+     "99cc0fbac9ac80c6110694d452d3c43d546492e508c474ece63a60f8faded1a1"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-020",
+   "category": "ordinance",
+   "question": "서울 강동구에서 어린이 통학로의 교통안전을 위해 어떤 단체나 법인에 지원이 가능하나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5254,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "d13d88c5b3e912e15da9af1705e33a24f8cb1c99032c61ed185ad0153619eb84"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5814,
+     "authority": "ordinance",
+     "title": "서울특별시 강동구 다문화가족 지원 조례",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.5777,
+     "authority": "ordinance",
+     "title": "서울특별시 강동구 청년 기본 조례",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.5735,
+     "authority": "ordinance",
+     "title": "서울특별시 강동구 한국수화언어 활성화 지원 조례",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.5687,
+     "authority": "ordinance",
+     "title": "서울특별시 강동구 아동의 놀 권리 증진에 관한 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5657,
+     "authority": "ordinance",
+     "title": "서울특별시 강동구 어린이 통학로 교통안전 등에 관한 조례",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.5263,
+     "authority": "statute",
+     "title": "학교안전사고 예방 및 보상에 관한 법률",
+     "article": "제10조의2"
+    },
+    {
+     "similarity": 0.5245,
+     "authority": "statute",
+     "title": "교육시설 등의 안전 및 유지관리 등에 관한 법률",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.4868,
+     "authority": "statute",
+     "title": "청소년 기본법",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.4867,
+     "authority": "statute",
+     "title": "도시형소공인 지원에 관한 특별법",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4847,
+     "authority": "statute",
+     "title": "지방소도읍 육성 지원법",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4778,
+     "authority": "administrative_rule",
+     "title": "중소기업 경영·기술 지도 지침",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4656,
+     "authority": "administrative_rule",
+     "title": "드론 우수사업자의 지정 및 지원에 관한 규정",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.4603,
+     "authority": "precedent",
+     "title": "도로수익자부담금부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4535,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.4492,
+     "authority": "precedent",
+     "title": "손해배상(산)",
+     "article": ""
+    }
+   ],
+   "graph_count": 10,
+   "interpretation": {
+    "query": "서울 강동구에서 어린이 통학로의 교통안전을 위한 지원 가능한 단체나 법인에 대한 규정",
+    "articles": [
+     "어린이 보호구역의 교통안전 및 시설 개선에 관한 법률 제5조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "d13d88c5b3e912e15da9af1705e33a24f8cb1c99032c61ed185ad0153619eb84"
+    ],
+    "checked": [
+     "97809f5b52ed8d03e1fe945c661695925938d8ff8629cbd3be29844fa42b39f0",
+     "9afbb65f58a0e6d9ef3831f34e1f209629cf1e88a5c843f570bcf99b6308b56d",
+     "59743338aaebeb198a93c3b3695de55ba950d898472b80b62484e5caaf7192c3",
+     "a3f3b657bb61146ff7eec821b28485a17822bbae68b4089fcfee3c660951a686",
+     "9e261b306c51644a51c3a4e29b8c4a28f51e8f1d456297cae43c6237c2b181c6",
+     "b8e00c74d9097ac248d2f4ed3bcb88e404b2673b8ca03dcc2aceaf2a80a1d012",
+     "d13d88c5b3e912e15da9af1705e33a24f8cb1c99032c61ed185ad0153619eb84",
+     "2e8bc9caff1902b979bf5ecfca00761108df0d8dd6aa209398af3436110cb1c0"
+    ],
+    "quotes": {
+     "d13d88c5b3e912e15da9af1705e33a24f8cb1c99032c61ed185ad0153619eb84": "구청장은 다음 각 호의 교통안전사업을 추진하는 법인ㆍ단체에 대하여는 예산의 범위에서 지원을 할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-021",
+   "category": "ordinance",
+   "question": "울릉군에서 급수설비는 어떤 종류로 나눌 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.294,
+   "assessment": {
+    "trust_score": 0.294,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.3283,
+    "distinctiveness": 0.4418,
+    "agreement": 0.5,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "5abbad02b57b221016b4632a840548c011ba5c9467c5171f60ee70fdbc98defc"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.5321
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.294,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.53).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.29가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5321,
+     "authority": "ordinance",
+     "title": "울릉군 수도급수 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5219,
+     "authority": "administrative_rule",
+     "title": "군 시설사업 관리훈령",
+     "article": "제33조"
+    },
+    {
+     "similarity": 0.516,
+     "authority": "ordinance",
+     "title": "울릉군 수도급수 조례 시행규칙",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5119,
+     "authority": "ordinance",
+     "title": "울릉군 수도급수 조례 시행규칙",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5002,
+     "authority": "ordinance",
+     "title": "울릉군 수도급수 조례",
+     "article": "제45조"
+    },
+    {
+     "similarity": 0.4946,
+     "authority": "ordinance",
+     "title": "울릉군 신청사 건립기금 설치 및 운용 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4879,
+     "authority": "administrative_rule",
+     "title": "유도탄 정비업무 훈령",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4819,
+     "authority": "statute",
+     "title": "군급식기본법",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4745,
+     "authority": "statute",
+     "title": "예비군법 시행령",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.47,
+     "authority": "precedent",
+     "title": "횡령",
+     "article": ""
+    },
+    {
+     "similarity": 0.4671,
+     "authority": "precedent",
+     "title": "전투경찰대설치법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.466,
+     "authority": "statute",
+     "title": "국토의 계획 및 이용에 관한 법률 시행령",
+     "article": "제70조의7"
+    },
+    {
+     "similarity": 0.4617,
+     "authority": "statute",
+     "title": "주택건설기준 등에 관한 규정",
+     "article": "제37조"
+    },
+    {
+     "similarity": 0.4569,
+     "authority": "statute",
+     "title": "수도법 시행규칙",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4559,
+     "authority": "precedent",
+     "title": "급수사용료추징금등부과처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "울릉군의 급수설비 종류에 대한 법적 규정",
+    "articles": [
+     "수도법 제2조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "5abbad02b57b221016b4632a840548c011ba5c9467c5171f60ee70fdbc98defc"
+    ],
+    "checked": [
+     "402e53c24fea3f80eaba63e48b0170d6be08b5811f00d4e7158b151256e901ee",
+     "26abee5f25e34ef51024dfeb03099b7fe14c8ff82865ef3d69d40934f9fbecf9",
+     "b2c2f0bdec470ef2cbf1f1f84b80a2043fb06fd6f9f291b965067d9594cc5e3a",
+     "ef821bc5bbeb26e93673da1639064062ca6fa6748671a77af823b610d58d14fb",
+     "0c15a5fe6835902ebb22ee3a5ee2b8b906af0d1b6073f029bcd86500749cfcc7",
+     "0491381de67a5da1a75cda5559f7b8283fed10d5fb47ec744dd939f74c47966c",
+     "5abbad02b57b221016b4632a840548c011ba5c9467c5171f60ee70fdbc98defc",
+     "4891728b2c267b0840f8098d3fba6684258ab9830ee8ae8d464a60038d08ffcf"
+    ],
+    "quotes": {
+     "5abbad02b57b221016b4632a840548c011ba5c9467c5171f60ee70fdbc98defc": "조례 제4조제2호의 공용 급수설비는 다음 기준에 따라 2종으로 구분한다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "수도법 제2조 (0.230)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-022",
+   "category": "ordinance",
+   "question": "세종특별자치시에서 품질관리지도원을 어떻게 구성하고 임명하나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.4946,
+   "assessment": {
+    "trust_score": 0.4946,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.773,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "89bb4c4add44b6e4781967df49c203bd1c75e0822d98efb9d96c67a66dd62648"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.6433,
+     "authority": "ordinance",
+     "title": "세종특별자치시 농특산물 공동상표 제정 및 관리 조례 시행규칙",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.5912,
+     "authority": "ordinance",
+     "title": "세종특별자치시 농특산물 공동상표 제정 및 관리 조례",
+     "article": "제15조의2"
+    },
+    {
+     "similarity": 0.5631,
+     "authority": "statute",
+     "title": "하수도법 시행규칙",
+     "article": "제60조"
+    },
+    {
+     "similarity": 0.5565,
+     "authority": "statute",
+     "title": "공공주택 특별법",
+     "article": "제6조의3"
+    },
+    {
+     "similarity": 0.5552,
+     "authority": "administrative_rule",
+     "title": "양곡관리특별회계 및 양곡증권정리기금 회계직공무원 관직지정과 임면규정",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5467,
+     "authority": "statute",
+     "title": "임업 및 산촌 진흥촉진에 관한 법률 시행규칙",
+     "article": "제25조의6"
+    },
+    {
+     "similarity": 0.5441,
+     "authority": "administrative_rule",
+     "title": "국가데이터처 회계직공무원 관직지정 규정",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.5399,
+     "authority": "statute",
+     "title": "화학물질관리법 시행령",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.5386,
+     "authority": "statute",
+     "title": "농림축산식품부와 그 소속기관 직제",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.5241,
+     "authority": "ordinance",
+     "title": "세종특별자치시 지명위원회 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5129,
+     "authority": "ordinance",
+     "title": "세종특별자치시 행정기구 및 정원 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5098,
+     "authority": "ordinance",
+     "title": "세종특별자치시 물품 관리 조례 시행규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4841,
+     "authority": "precedent",
+     "title": "토지인도등청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4726,
+     "authority": "precedent",
+     "title": "토지소유권이전등기·가등기말소등기및토지인도",
+     "article": ""
+    },
+    {
+     "similarity": 0.4714,
+     "authority": "precedent",
+     "title": "소유권이전등기",
+     "article": ""
+    }
+   ],
+   "graph_count": 19,
+   "interpretation": {
+    "query": "세종특별자치시의 품질관리지도원의 구성 및 임명 절차",
+    "articles": [
+     "세종특별자치시 품질관리조례 제5조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "89bb4c4add44b6e4781967df49c203bd1c75e0822d98efb9d96c67a66dd62648"
+    ],
+    "checked": [
+     "5cefe741238eca7c40ceb38893f3d473eea878123a67f7cb436d7fc7a2a4c5f0",
+     "a1ffbed483e345f83fee3cc2f129a75e9f8dc612b21a56ec3b55ccfef0ab6162",
+     "89bb4c4add44b6e4781967df49c203bd1c75e0822d98efb9d96c67a66dd62648",
+     "d9a9a0db0ef4bafeafdca005c2c704ad59686f0759fce793821d89902c8623cf",
+     "aa00c71a3f96233ca6d388a82b2f654f90656618c14da386f6f12fc08ee0fc7f",
+     "52c034911a0053f21ba9fb086725e1e9f7f0c1c2cb3288d415e89a58667f2777",
+     "9f47f741b1178172c7e94ce9c38558bb47a61a87281452866a968e791c601d54",
+     "607a3a1936a56fdaca7fbf93478d3517e74c927f6eb497f7d3ca7b0196855eb9"
+    ],
+    "quotes": {
+     "89bb4c4add44b6e4781967df49c203bd1c75e0822d98efb9d96c67a66dd62648": "품질관리지도원은 품목과 지역여건을 고려하여 전문가, 관계공무원, 농협임ㆍ직원, 생산자단체 구성원, 작목반원 및 농산물유통분야 전문가 또는 이에 준하는 자격이 있다고 인정되는 자 중에서 성별 균형을 고려하여 10명 이내로 구성한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-023",
+   "category": "ordinance",
+   "question": "원주에서 세무부서장이나 납세자보호관이 어떤 역할을 하는지 궁금해요.",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.4952,
+    "distinctiveness": 0.334,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.0909,
+    "supporting": [
+     "66df113ea619585cead266a720af28d5416717c34feaa55963845d10ac3c0e3e",
+     "b304700125bffed08089fd5db15d5e10fcf448baef3c4ba32d745d4e63ab3b3e",
+     "5fe9e2332ec492f21c9d92116a75a0f4f774e6c686b93aeba8150aa6e443d630"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5738,
+     "authority": "administrative_rule",
+     "title": "국립재활원 자원봉사자 관리규정",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.556,
+     "authority": "administrative_rule",
+     "title": "납세자보호사무처리규정",
+     "article": "제68조"
+    },
+    {
+     "similarity": 0.5532,
+     "authority": "statute",
+     "title": "국세청과 그 소속기관 직제 시행규칙",
+     "article": "제21조의3"
+    },
+    {
+     "similarity": 0.5503,
+     "authority": "statute",
+     "title": "지방세기본법",
+     "article": "제77조"
+    },
+    {
+     "similarity": 0.549,
+     "authority": "statute",
+     "title": "국세기본법 시행령",
+     "article": "제63조의16"
+    },
+    {
+     "similarity": 0.5478,
+     "authority": "statute",
+     "title": "국세기본법",
+     "article": "제81조의16"
+    },
+    {
+     "similarity": 0.5474,
+     "authority": "ordinance",
+     "title": "원주시 납세자보호에 관한 사무처리 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5462,
+     "authority": "ordinance",
+     "title": "강원특별자치도 납세자보호에 관한 사무처리 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5432,
+     "authority": "ordinance",
+     "title": "강원특별자치도 납세자보호에 관한 사무처리 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5432,
+     "authority": "ordinance",
+     "title": "원주시 납세자보호에 관한 사무처리 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5404,
+     "authority": "ordinance",
+     "title": "강원특별자치도 납세자보호에 관한 사무처리 조례",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.536,
+     "authority": "statute",
+     "title": "관세법",
+     "article": "제118조의2"
+    },
+    {
+     "similarity": 0.511,
+     "authority": "precedent",
+     "title": "갑종근로소득세부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5064,
+     "authority": "precedent",
+     "title": "관세부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5043,
+     "authority": "precedent",
+     "title": "전역처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 3,
+   "interpretation": {
+    "query": "원주에서 세무부서장 및 납세자보호관의 역할에 대한 법적 규정",
+    "articles": [
+     "국세기본법 제4조",
+     "국세기본법 제5조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "66df113ea619585cead266a720af28d5416717c34feaa55963845d10ac3c0e3e",
+     "b304700125bffed08089fd5db15d5e10fcf448baef3c4ba32d745d4e63ab3b3e",
+     "5fe9e2332ec492f21c9d92116a75a0f4f774e6c686b93aeba8150aa6e443d630"
+    ],
+    "checked": [
+     "857c6c5f604b88d5f77a58762200d41bc6193d5389fe9f1e164d9ea467ac5ddb",
+     "5342ec1c0b28c03240e6110713e887319dd57f4348df5f1b228969ab9096b082",
+     "66df113ea619585cead266a720af28d5416717c34feaa55963845d10ac3c0e3e",
+     "d38551f236b1146d10b9637683456ecb595add8cdae7530d67d5ab85355e37bc",
+     "327cd542e2eafa790950058db4ee88a3b81e4f263e73686efb05520b57bf8365",
+     "b304700125bffed08089fd5db15d5e10fcf448baef3c4ba32d745d4e63ab3b3e",
+     "5fe9e2332ec492f21c9d92116a75a0f4f774e6c686b93aeba8150aa6e443d630",
+     "e3097157a95dddfc3868ea30f289e6e4995ef4e97395757a5eba41155e5bc257"
+    ],
+    "quotes": {
+     "66df113ea619585cead266a720af28d5416717c34feaa55963845d10ac3c0e3e": "납세자보호관은 법ㆍ영 또는 이 조례에서 정하고 있는 납세자의 권리와 편익을 최대한 보호하여야 하며, 세무부서로부터 독립하여 공정하고 투명하게 수행하여야 한다.",
+     "b304700125bffed08089fd5db15d5e10fcf448baef3c4ba32d745d4e63ab3b3e": "납세자보호(담당)관은 권리보호요청 업무를 처리함에 있어서 법령 또는 이 규정 등에서 정하고 있는 납세자의 권리와 편익을 최대한 보호하여야 하며, 세무관서로부터 독립하여 공정하고 투명하게 직무를 수행하여야 한다.",
+     "5fe9e2332ec492f21c9d92116a75a0f4f774e6c686b93aeba8150aa6e443d630": "납세자보호담당관은 다음 사항에 관하여 지방국세청장을 보좌한다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "국세기본법 제5조 (0.314)",
+    "국세기본법 제4조 (0.202)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-024",
+   "category": "ordinance",
+   "question": "대구 동구에서는 공사장에서 발생하는 소음을 줄이기 위해 어떤 조치를 취할 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3457,
+   "assessment": {
+    "trust_score": 0.3457,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.2401,
+    "distinctiveness": 0.7884,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "7078554a6e17d28b6cd585e0c8405e5fa92af7ba171568a97a75db16a2e02a60"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.51
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3457,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.51).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.35가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.51,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 생활소음저감 실천에 관한 조례",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.4998,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4994,
+     "authority": "statute",
+     "title": "소음ㆍ진동관리법",
+     "article": "제22조의2"
+    },
+    {
+     "similarity": 0.4951,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 생활소음저감 실천에 관한 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.495,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 공동주택 층간소음 방지 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4947,
+     "authority": "precedent",
+     "title": "채무부존재확인등·손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4929,
+     "authority": "administrative_rule",
+     "title": "방음시설의 성능 및 설치기준",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.4904,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4849,
+     "authority": "administrative_rule",
+     "title": "어선원 안전ㆍ보건 및 재해예방 기준",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4548,
+     "authority": "statute",
+     "title": "소음ㆍ진동관리법",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.4535,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 생활소음저감 실천에 관한 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4534,
+     "authority": "statute",
+     "title": "소음ㆍ진동관리법 시행규칙",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.4533,
+     "authority": "statute",
+     "title": "공항소음 방지 및 소음대책지역 지원에 관한 법률 시행규칙",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4507,
+     "authority": "statute",
+     "title": "소음ㆍ진동관리법",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.4312,
+     "authority": "ordinance",
+     "title": "대구광역시 동구 생활소음저감 실천에 관한 조례",
+     "article": "제10조"
+    }
+   ],
+   "graph_count": 4,
+   "interpretation": {
+    "query": "대구 동구에서 공사장 소음 저감을 위한 조치",
+    "articles": [
+     "소음진동관리법 제6조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "7078554a6e17d28b6cd585e0c8405e5fa92af7ba171568a97a75db16a2e02a60"
+    ],
+    "checked": [
+     "2d1c656a6b7c1b67fc6c8fc446c95650d1eb6612e5aa44dda4865509e61add72",
+     "f40700d4460786761ce0d560ae5c19bbc7adf87de36bf3ed7ef69e3c4525ccda",
+     "7078554a6e17d28b6cd585e0c8405e5fa92af7ba171568a97a75db16a2e02a60",
+     "10e42611f7c9b88518dd8eb98c1991f5195cc28779a656b67b2a68b2fd4bf469",
+     "5e033e1535732e600deb0bf50a024cb77666992375b62414ba168f2b2cb70287",
+     "918e9d055da2c8730f4ff8bd6d8209ec0f0d4f6bb997c55c2174f5b5eefbbbc8",
+     "4584bcddeb6049da2ebbdddead94f31ec7b04fb718cbac14d32ea35540bcbf78",
+     "8ab60ce15a58d3a77d35b7282097ab504e217736541b29bbd74967d78b81efe9"
+    ],
+    "quotes": {
+     "7078554a6e17d28b6cd585e0c8405e5fa92af7ba171568a97a75db16a2e02a60": "구청장은 규칙 제21조의 특정 공사의 사전신고 대상 공사장에서 규칙 제20조제3항의 생활소음ㆍ진동의 규제기준 별표 8을 초과한 경우에는 작업시간의 조정, 소음진동 발생행위의 분산, 방음ㆍ방진시설의 설치, 저소음 건설기계사용 등을 명 할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "S-OR-025",
+   "category": "ordinance",
+   "question": "부안군 청소년수련원을 사용하려면 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.497,
+    "distinctiveness": 0.8807,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.7163,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5742,
+     "authority": "ordinance",
+     "title": "부안군 청소년 통행금지ㆍ제한구역 지정 및 운영에 관한 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5569,
+     "authority": "ordinance",
+     "title": "부안군 청소년문화의 집 설치 및 운영에 관한 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5428,
+     "authority": "ordinance",
+     "title": "부안군 청소년문화의 집 설치 및 운영에 관한 조례",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.5378,
+     "authority": "ordinance",
+     "title": "부안군 부안청소년수련원 운영ㆍ관리 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5335,
+     "authority": "ordinance",
+     "title": "부안군 청소년 상담복지센터 설치 및 운영에 관한 조례",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.5242,
+     "authority": "statute",
+     "title": "군에서의 형의 집행 및 군수용자의 처우에 관한 법률",
+     "article": "제40조"
+    },
+    {
+     "similarity": 0.514,
+     "authority": "statute",
+     "title": "청소년활동 진흥법 시행규칙",
+     "article": "제8조의3"
+    },
+    {
+     "similarity": 0.5078,
+     "authority": "statute",
+     "title": "보호소년 등의 처우에 관한 법률 시행규칙",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.5061,
+     "authority": "statute",
+     "title": "청소년활동 진흥법",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.5036,
+     "authority": "statute",
+     "title": "청소년 기본법",
+     "article": "제59조"
+    },
+    {
+     "similarity": 0.5013,
+     "authority": "administrative_rule",
+     "title": "청소년 범죄예방위원 운영규정",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4862,
+     "authority": "administrative_rule",
+     "title": "군 어린이집 관리·운영 훈령",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.4709,
+     "authority": "precedent",
+     "title": "아동·청소년의성보호에관한법률위반(알선영업행위등)[인정된죄명:성매매알선등행위의처벌에관한법률위반(성매매알선등)]·성매매알선등행위의처벌에관한법률위반(성매매알선등)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4629,
+     "authority": "precedent",
+     "title": "청소년보호법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4629,
+     "authority": "precedent",
+     "title": "청소년보호법위반",
+     "article": ""
+    }
+   ],
+   "graph_count": 14,
+   "interpretation": {
+    "query": "부안군 청소년수련원 사용 절차",
+    "articles": [
+     "청소년 기본법 제20조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "80fe7ac37ad1ca9addda4c987f539163b334abad7b64c8194924e776f88df485",
+     "ac1d59007d6e2eeb865350f0f1f03b3fde9a160dcce94c1cc7358baaf8310887",
+     "0f836c512f5c35378aa1b22f52f2a841be50fc54f9204357a3e7dcefbfa09730",
+     "3bbcfdf2e733bb0c64f64e2d988217d4be3f1f2c542da9a10a18ee397d251c4e",
+     "64ab0afb7dedd74444ea2a6eaa11bfcd31339a10d8f11c196ea1d4ff39158c04",
+     "36939d768141ab5246df5a4d7e5eb94ef5c36c90e356977a0f32fff477ae23d6",
+     "c3d545f2d36d3940486bcad652f7bd115750350f2aca93d6f52529b4473d6357",
+     "20d59dc8b2c4871c72d5fe6c7be60c215ae17d5cfc90c3e4b7d585eb806a15b5"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [
+    "청소년 기본법 제20조 (0.407)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-001",
+   "category": "ordinance",
+   "question": "광주에 사는 세입자인데 전세보증금 반환보증 보증료를 지원받으려면 어떤 조건이 필요한가요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.6769,
+    "distinctiveness": 0.9429,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "c72ecedf9bc93c9c7b29e0c698a9af46982789d0510fb99ac932722187d4a16b"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6192,
+     "authority": "ordinance",
+     "title": "광주광역시 주택임차인 전세보증금 반환보증 보증료 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5941,
+     "authority": "precedent",
+     "title": "전세금반환",
+     "article": ""
+    },
+    {
+     "similarity": 0.591,
+     "authority": "ordinance",
+     "title": "광주광역시 주택임차인 전세보증금 반환보증 보증료 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5796,
+     "authority": "ordinance",
+     "title": "광주광역시 주택임차인 전세보증금 반환보증 보증료 지원 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5745,
+     "authority": "ordinance",
+     "title": "광주광역시 영구임대주택 임대보증금 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5547,
+     "authority": "ordinance",
+     "title": "광주광역시 주택임차인 전세보증금 반환보증 보증료 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5446,
+     "authority": "statute",
+     "title": "기술보증기금법",
+     "article": "제30조"
+    },
+    {
+     "similarity": 0.526,
+     "authority": "administrative_rule",
+     "title": "비상대기숙소 관리지침",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.5249,
+     "authority": "administrative_rule",
+     "title": "소년소녀가정 등 전세주택 지원 업무처리지침",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5244,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제31조"
+    },
+    {
+     "similarity": 0.5227,
+     "authority": "statute",
+     "title": "근로복지기본법 시행령",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5208,
+     "authority": "statute",
+     "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 시행규칙",
+     "article": "제62조"
+    },
+    {
+     "similarity": 0.5205,
+     "authority": "statute",
+     "title": "출입국관리법 시행령",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.519,
+     "authority": "precedent",
+     "title": "전세보증금반환청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.5098,
+     "authority": "precedent",
+     "title": "지급보증금",
+     "article": ""
+    }
+   ],
+   "graph_count": 13,
+   "interpretation": {
+    "query": "광주에 거주하는 세입자가 전세보증금 반환보증 보증료 지원을 받기 위한 조건",
+    "articles": [
+     "주택도시기금법 제14조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "c72ecedf9bc93c9c7b29e0c698a9af46982789d0510fb99ac932722187d4a16b"
+    ],
+    "checked": [
+     "4e6f83b863648112ce316ab2567fd1320d6ff23936c3e21b7633191edb145cc2",
+     "ba2256b618022f50c77a64c7bb868ebb01ac91c2188eb6072fc3645990c27873",
+     "905485488766838bf6b3aaff4797bf65c24a1766ff01bae93fa6eb33e1520dca",
+     "6a47304e9d7d0b5763d6932c051cfa0a8b82cb10152630b9c2dcb9279b67fe9a",
+     "3d1eb225ec274554b9d337432ed7546d2151dcce23c188522fec7dd4fd5566b3",
+     "c72ecedf9bc93c9c7b29e0c698a9af46982789d0510fb99ac932722187d4a16b",
+     "2b41210e310c7e3455fb2b2b8af236158acddafa95f53d26a3f96f76ffc71269",
+     "9bb3d147c7f16b039e6c94d48b5ef53b418263bd7a4146370d896a5411597507"
+    ],
+    "quotes": {
+     "c72ecedf9bc93c9c7b29e0c698a9af46982789d0510fb99ac932722187d4a16b": "시장은 제3조에 따른 보증료를 다음 각 호의 조건을 모두 충족하는 임차인에게 지원한다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "주택도시기금법 제14조 (0.282)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-002",
+   "category": "ordinance",
+   "question": "광주에서 기초생활수급자가 키우는 강아지 진료비도 지원해 주나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.2871,
+    "distinctiveness": 0.6913,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "469bf196f9055b8853e3a520b18fb0345606030c04bf82337d5af1028114b1f9"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5218,
+     "authority": "ordinance",
+     "title": "광주광역시 사회적 약자 반려동물 진료비 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5138,
+     "authority": "ordinance",
+     "title": "광주광역시 장애인 이동기기 수리 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4903,
+     "authority": "statute",
+     "title": "수의사법",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.4841,
+     "authority": "statute",
+     "title": "대일항쟁기 강제동원 피해조사 및 국외강제동원 희생자 등 지원에 관한 특별법",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4732,
+     "authority": "ordinance",
+     "title": "광주광역시 장애인 이동기기 수리 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4688,
+     "authority": "statute",
+     "title": "소금산업 진흥법 시행령",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4663,
+     "authority": "ordinance",
+     "title": "광주광역시 풍수해 예방 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4662,
+     "authority": "ordinance",
+     "title": "광주광역시 영구임대주택 임대보증금 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4654,
+     "authority": "administrative_rule",
+     "title": "동해남부 단위유역 경주시 공공하수처리시설 방류수수질기준 강화 고시",
+     "article": ""
+    },
+    {
+     "similarity": 0.4559,
+     "authority": "statute",
+     "title": "수의사법",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4543,
+     "authority": "statute",
+     "title": "성폭력방지 및 피해자보호 등에 관한 법률",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.4527,
+     "authority": "administrative_rule",
+     "title": "입원 및 격리치료 명령 결핵환자 본인 또는 그 부양가족 생활보호조치에 관한 고시",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4192,
+     "authority": "precedent",
+     "title": "손해배상(의)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4154,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.4109,
+     "authority": "precedent",
+     "title": "장기요양급여비용환수처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "기초생활수급자의 반려동물 진료비 지원 여부",
+    "articles": []
+   },
+   "verification": {
+    "supporting": [
+     "469bf196f9055b8853e3a520b18fb0345606030c04bf82337d5af1028114b1f9"
+    ],
+    "checked": [
+     "a7fa59ad3e7d01763e54621d7dceb75eaa4eb1b994ccce72f34b2c93b43182f5",
+     "ba468fbbee5e2877a64e346329166339a41ba8642e57ebc0478c7d37c0efb359",
+     "469bf196f9055b8853e3a520b18fb0345606030c04bf82337d5af1028114b1f9",
+     "052b8a20eacdc3608488c172ea9118cc692ee0898b3e89f858f38447020580a9",
+     "d2a3e67866a3ba629c406da30961422ed0bc6431abd1f3dfac6b696ad7541914",
+     "b07af79287c6e3b8f6708a75e50cd4fcbc9255b65f2f204dd84f39b1190587e6",
+     "312f5e988028463a087d8e0a14aa8b4fca25ca60cab0fc5dfce9354b60bd2505",
+     "73a5597c03f8e979bda7b5a97558c7d8a71b467522808117e8a6c5db5b1fb351"
+    ],
+    "quotes": {
+     "469bf196f9055b8853e3a520b18fb0345606030c04bf82337d5af1028114b1f9": "시장은 사회적 약자에 대하여 다음 각 호의 반려동물 진료비를 예산의 범위에서 지원할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-003",
+   "category": "ordinance",
+   "question": "광주 사는 대학생인데 학자금대출 이자 지원은 누가 받을 수 있어요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.9182,
+    "distinctiveness": 1.0,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "842845201060121b9f0f1d1741a9efa16104ad62becf4a350fa8c51fd842dae9"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6796,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 학자금대출 이자 및 신용회복 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.6048,
+     "authority": "administrative_rule",
+     "title": "2026학년도 2학기 취업 후 상환 학자금대출의 자격요건 등에 관한 고시",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.6035,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.6007,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 학자금대출 이자 및 신용회복 지원 조례",
+     "article": "제1조"
+    },
+    {
+     "similarity": 0.5984,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 학자금대출 이자 및 신용회복 지원 조례",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5813,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 학교 입학준비 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5807,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제49조의5"
+    },
+    {
+     "similarity": 0.575,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제54조"
+    },
+    {
+     "similarity": 0.5733,
+     "authority": "statute",
+     "title": "한국장학재단 설립 등에 관한 법률",
+     "article": "제49조의2"
+    },
+    {
+     "similarity": 0.5712,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.5685,
+     "authority": "statute",
+     "title": "취업 후 학자금 상환 특별법",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5657,
+     "authority": "administrative_rule",
+     "title": "체육인 복지 지원사업 시행지침",
+     "article": "제38조"
+    },
+    {
+     "similarity": 0.5626,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 학자금대출 이자 및 신용회복 지원 조례",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.5393,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.5382,
+     "authority": "precedent",
+     "title": "입학허가취소처분무효확인",
+     "article": ""
+    }
+   ],
+   "graph_count": 8,
+   "interpretation": {
+    "query": "학자금대출 이자 지원 대상에 대한 질문",
+    "articles": [
+     "한국장학재단법 제2조",
+     "한국장학재단법 제10조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "842845201060121b9f0f1d1741a9efa16104ad62becf4a350fa8c51fd842dae9"
+    ],
+    "checked": [
+     "ceceb9b5295338998d9372495bf6b3f714fce0041f1c7ae030344b17ca1e362a",
+     "129a5a47dd483dd99346d13a94c9f8106585b5a31f8f0bdfe55096600a702b22",
+     "842845201060121b9f0f1d1741a9efa16104ad62becf4a350fa8c51fd842dae9",
+     "99ae49f96087707280acb45d9d2ed98a15460c511480bee6e7e81b867835d03d",
+     "b4fd94232ab855e5da3c532bf3f9283d44255f65674ee7c3e523cb0d7c8f598c",
+     "16354bf6c8ad48bb22aa2302eba0bc75ba72382a30a5d4bc1c33cd6b7ac292fc",
+     "cf7690304943446f7468e493ac4ed3ad04c82c0c490cc3cffb0f7390d4f0bc60",
+     "5afd3eb525c3aacc2713254ee026e7ba62fbc25b9c9ea61b5cd3fcb02917f4a8"
+    ],
+    "quotes": {
+     "842845201060121b9f0f1d1741a9efa16104ad62becf4a350fa8c51fd842dae9": "학자금대출 이자 지원 대상은 다음 각 호의 요건을 모두 충족한 사람으로 한다. 1. 본인 또는 직계존속이 공고일 현재 1년 이상 광주광역시에 주민등록이 되어 있는 사람 2. 광주광역시와 전라남도 소재 대학교 및 대학원에 재학 또는 휴학 중이거나 졸업 후 5년 이내의 졸업생 3. 한국장학재단에서 일반 또는 취업 후 상환 학자금대출을 받은 사람"
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-004",
+   "category": "ordinance",
+   "question": "광주에서 아이를 키우면 육아수당은 누가 받을 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.2864,
+   "assessment": {
+    "trust_score": 0.2864,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.0122,
+    "distinctiveness": 0.4482,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.1857,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.4531
+     },
+     {
+      "code": "low_authority",
+      "authority_type": "administrative_rule"
+     },
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.2864,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.45).",
+     "가장 가까운 문서가 법률·판례가 아닌 행정규칙 또는 웹 자료입니다.",
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.29가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.4531,
+     "authority": "administrative_rule",
+     "title": "(경찰청) 피의자 유치 및 호송 규칙",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4514,
+     "authority": "precedent",
+     "title": "어린이집운영정지처분취소등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4494,
+     "authority": "administrative_rule",
+     "title": "어린이집 원장·교사의 영유아 생활지도에 관한 고시",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.444,
+     "authority": "precedent",
+     "title": "영유아보육법 위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4392,
+     "authority": "statute",
+     "title": "형의 집행 및 수용자의 처우에 관한 법률 시행령",
+     "article": "제80조"
+    },
+    {
+     "similarity": 0.4375,
+     "authority": "statute",
+     "title": "유아교육법 시행규칙",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.437,
+     "authority": "precedent",
+     "title": "어린이집운영정지처분취소등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4344,
+     "authority": "ordinance",
+     "title": "광주광역시 출산 및 양육 지원 조례",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4328,
+     "authority": "statute",
+     "title": "국내입양에 관한 특별법 시행규칙",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4244,
+     "authority": "statute",
+     "title": "아동수당법",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.4243,
+     "authority": "statute",
+     "title": "장애아동 복지지원법",
+     "article": "제22조"
+    },
+    {
+     "similarity": 0.4195,
+     "authority": "ordinance",
+     "title": "광주광역시 출산 및 양육 지원 조례",
+     "article": "제44조"
+    },
+    {
+     "similarity": 0.4143,
+     "authority": "ordinance",
+     "title": "광주광역시 출산 및 양육 지원 조례",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4125,
+     "authority": "ordinance",
+     "title": "광주광역시 친환경 무상 학교급식지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4082,
+     "authority": "ordinance",
+     "title": "광주광역시 도로점용 허가 및 점용료 등 징수 조례",
+     "article": "제13조"
+    }
+   ],
+   "graph_count": 24,
+   "interpretation": {
+    "query": "광주에서 육아수당을 받을 수 있는 자격 요건은 무엇인가?",
+    "articles": [
+     "영유아보육법 제20조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "618e6d333b59789bddd07db8a724e71813eb338655c58cf2b31ec386d3e5bea3",
+     "2e30d0a9e7b4c020a76a1705efb4f0024880238b14a128c78e935c7ba418f72f",
+     "3797c37a03d362b1fca155df2ac819b0a5929a8599390fef6f0b7bfab5600faa",
+     "021d1aeee3ec951ea9cb92f57fcbba85066bce2679cb24aaafe57128d96e3a52",
+     "129067008c99cca40562e5a8d12d2e69f6aeb79773623a76ef521d5ccbae7d6c",
+     "d16757f33a6097aa19f083f041fed550fd8f885978a0338fca1fe1669438f7de",
+     "edd44d574eefe338be451c7bb5bd5a29841e0d80a14330e0f848d0ddb66308a4",
+     "097a37f7e6a95c21a159eea2056c34f7c7ac2b787a549564a78a048681edff52"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [
+    "영유아보육법 제20조 (0.328)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-005",
+   "category": "ordinance",
+   "question": "광주에서 난임 부부가 한방 난임치료 지원을 받으려면 조건이 뭐예요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.5714,
+    "distinctiveness": 0.8681,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5928,
+     "authority": "ordinance",
+     "title": "광주광역시 한방난임치료 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5601,
+     "authority": "statute",
+     "title": "감염병의 예방 및 관리에 관한 법률",
+     "article": "제70조의4"
+    },
+    {
+     "similarity": 0.5543,
+     "authority": "statute",
+     "title": "일제하 일본군위안부 피해자에 대한 보호ㆍ지원 및 기념사업 등에 관한 법률 시행령",
+     "article": "제7조의2"
+    },
+    {
+     "similarity": 0.5467,
+     "authority": "administrative_rule",
+     "title": "오송생명과학단지지원센터 공무직 및 기간제근로자(의료종사자 등) 관리규정",
+     "article": "제49조"
+    },
+    {
+     "similarity": 0.5435,
+     "authority": "administrative_rule",
+     "title": "행정안전부 공무직 등에 관한 운영규정",
+     "article": "제45조의2"
+    },
+    {
+     "similarity": 0.5408,
+     "authority": "statute",
+     "title": "모자보건법",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.5314,
+     "authority": "statute",
+     "title": "모자보건법",
+     "article": "제11조의2"
+    },
+    {
+     "similarity": 0.5306,
+     "authority": "statute",
+     "title": "민방위기본법 시행령",
+     "article": "제44조"
+    },
+    {
+     "similarity": 0.5204,
+     "authority": "precedent",
+     "title": "부양료",
+     "article": ""
+    },
+    {
+     "similarity": 0.5135,
+     "authority": "ordinance",
+     "title": "광주광역시 사회복지기금 설치·운용 등에 관한 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5105,
+     "authority": "ordinance",
+     "title": "광주광역시 안전취약계층에 대한 안전 환경 지원 조례",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5061,
+     "authority": "ordinance",
+     "title": "광주광역시 감염병의 예방 및 관리 조례",
+     "article": "제32조"
+    },
+    {
+     "similarity": 0.506,
+     "authority": "ordinance",
+     "title": "광주광역시 119시민수상구조대 설치·운영 조례",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.5035,
+     "authority": "precedent",
+     "title": "사기·사기방조",
+     "article": ""
+    },
+    {
+     "similarity": 0.5007,
+     "authority": "precedent",
+     "title": "친양자입양신청",
+     "article": ""
+    }
+   ],
+   "graph_count": 23,
+   "interpretation": {
+    "query": "광주에서 난임 부부가 한방 난임치료 지원을 받기 위한 조건",
+    "articles": [
+     "난임부부 시술비 지원에 관한 조례 제3조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "3e568f4581ab174b6dab005dd51568552fa12bbbe0352a7eaaf6343231e17d8e",
+     "79c89e98a6b658b93b2ced35ffdd047995f57b2c41f452140979b3a39d4f1231",
+     "ea810db8e52d6bbcc6fda81043e1dec926d2b6023a5469ed6a89df4bd3d1378e",
+     "e3a78c5930bf5f0993620009978695589eca72e6ad8afd84831501c522b58f61",
+     "acc521fbe93b1bdeed5d52f69f38bada38c2b03d2ad2e39787c6f7267e3bb6c8",
+     "faa40e5d15425f18bacc145f5944b40397ab1129c31967801cdae18053c9c6b1",
+     "10eadae8a2ed361be64f787d379789bf4b5a710bb66416e672189ebaff135910",
+     "f7533447e86d914177e745b5314d6a41ed2f56c408bc2f5d05a17d8f1e821e49"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-006",
+   "category": "ordinance",
+   "question": "광주 공영주차장 임산부 전용 주차구역에 임산부가 안 탄 차가 대면 어떻게 되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8456,
+   "assessment": {
+    "trust_score": 0.8456,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.6924,
+    "distinctiveness": 1.0,
+    "agreement": 1.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.9178,
+    "supporting": [
+     "da64e5f20569594406cbafe036eb87040c09dc5de3c5571ad6245b08656dfa2b"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6231,
+     "authority": "ordinance",
+     "title": "광주광역시 임산부 예우 및 임산부전용주차구역 설치ㆍ운영 조례",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.5827,
+     "authority": "ordinance",
+     "title": "광주광역시 임산부 예우 및 임산부전용주차구역 설치ㆍ운영 조례",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.5605,
+     "authority": "precedent",
+     "title": "지하 주차장을 고객과 임직원들이 사용하고 있는 경우 고유업무에 직접 사용한 재산으로 볼 수 있는지 여부",
+     "article": ""
+    },
+    {
+     "similarity": 0.5504,
+     "authority": "precedent",
+     "title": "재산세등부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5502,
+     "authority": "administrative_rule",
+     "title": "국립현대미술관 주차장 관리 규정",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5499,
+     "authority": "precedent",
+     "title": "주차장법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.5492,
+     "authority": "ordinance",
+     "title": "광주광역시 주차장 조례",
+     "article": "제10조의2"
+    },
+    {
+     "similarity": 0.5482,
+     "authority": "ordinance",
+     "title": "광주광역시 임산부 예우 및 임산부전용주차구역 설치ㆍ운영 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.545,
+     "authority": "administrative_rule",
+     "title": "무등산국립공원 원효사주차장 공중화장실 정비 공원사업시행계획 결정",
+     "article": ""
+    },
+    {
+     "similarity": 0.5336,
+     "authority": "statute",
+     "title": "주차장법 시행규칙",
+     "article": "제6조의2"
+    },
+    {
+     "similarity": 0.5194,
+     "authority": "ordinance",
+     "title": "광주광역시 주차장 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5191,
+     "authority": "statute",
+     "title": "주차장법",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.5103,
+     "authority": "statute",
+     "title": "주차장법",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.509,
+     "authority": "statute",
+     "title": "전통시장 및 상점가 육성을 위한 특별법",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.506,
+     "authority": "statute",
+     "title": "주차장법 시행령",
+     "article": "제4조"
+    }
+   ],
+   "graph_count": 30,
+   "interpretation": {
+    "query": "광주 공영주차장 임산부 전용 주차구역에 임산부가 탑승하지 않은 차량의 주차 위반에 대한 처벌 규정",
+    "articles": [
+     "주차장법 제14조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "da64e5f20569594406cbafe036eb87040c09dc5de3c5571ad6245b08656dfa2b"
+    ],
+    "checked": [
+     "e6050a0da2cd17877452b50f1116ffc837a6ab422d35fcf1cf76c5d9d7f00ef6",
+     "da64e5f20569594406cbafe036eb87040c09dc5de3c5571ad6245b08656dfa2b",
+     "995377fd968541da623097f49bef73494f2c829e1e9c9fc89140e5b14116d446",
+     "95988d77f0001b9e4561231c1d452fb00ef700b6592503044dd3d2532a69614c",
+     "e13b5d2822ab4f187a6365672be54bc45cc702ae6fc29dac9785bc1d06672acb",
+     "8b7b4c842f5db3c384650baac2edb879b3e34eaaf9099adaabb973b07b5a4308",
+     "3c3c72666ebfa0ec062de69d8cbd75b85e334b160fb7473a11222defb6aad51b",
+     "e3730d7307aa2cb85d87d68258b2a0c7bfdd3efe6301217ef18c3caa94431127"
+    ],
+    "quotes": {
+     "da64e5f20569594406cbafe036eb87040c09dc5de3c5571ad6245b08656dfa2b": "임산부자동차 표지를 부착하지 아니한 자동차 또는 임산부가 탑승하지 아니한 자동차를 임산부전용주차구역에 주차한 사람에게는 다른 장소로 이동하여 주차하도록 유도하는 등의 필요한 조치를 할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [
+    "주차장법 제14조 (0.438)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-007",
+   "category": "ordinance",
+   "question": "광주 광산구에서 끼니를 거르는 아이들 급식 지원은 누가 받을 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.2717,
+    "distinctiveness": 0.8301,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "e75383a2d81caebf985c4759a3295c3e1dc922dce3cee43c4955ef17e8eedd95"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5179,
+     "authority": "ordinance",
+     "title": "광주광역시 광산구 어린이집 안전에 관한 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5159,
+     "authority": "ordinance",
+     "title": "전남광주통합특별시 광산구 어린이집 안전에 관한 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5134,
+     "authority": "ordinance",
+     "title": "광주광역시 광산구 마을아동돌봄터 지원에 관한 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5134,
+     "authority": "ordinance",
+     "title": "전남광주통합특별시 광산구 마을아동돌봄터 지원에 관한 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5095,
+     "authority": "ordinance",
+     "title": "광주광역시 광산구 미등록 이주배경 아동 발굴 및 지원 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4392,
+     "authority": "administrative_rule",
+     "title": "국가기초학력지원센터 지정 및 운영 등에 관한 규정",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.4349,
+     "authority": "administrative_rule",
+     "title": "이산가족 교류경비 지원에 관한 지침",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4339,
+     "authority": "statute",
+     "title": "식물방역법",
+     "article": "제45조"
+    },
+    {
+     "similarity": 0.4265,
+     "authority": "statute",
+     "title": "산림교육의 활성화에 관한 법률",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.423,
+     "authority": "statute",
+     "title": "청소년복지 지원법 시행령",
+     "article": "제10조의5"
+    },
+    {
+     "similarity": 0.4212,
+     "authority": "statute",
+     "title": "임업 및 산촌 진흥촉진에 관한 법률",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.4146,
+     "authority": "statute",
+     "title": "농촌융복합산업 육성 및 지원에 관한 법률",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4048,
+     "authority": "precedent",
+     "title": "보조금반환명령등처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4046,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.3943,
+     "authority": "precedent",
+     "title": "과징금부과처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 16,
+   "interpretation": {
+    "query": "광주 광산구에서 끼니를 거르는 아동에 대한 급식 지원의 수혜 대상",
+    "articles": [
+     "학교급식법 제2조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "e75383a2d81caebf985c4759a3295c3e1dc922dce3cee43c4955ef17e8eedd95"
+    ],
+    "checked": [
+     "c36301c0c33ee3c0c57d795640b649fc964f28c90f5fe4e035c5cb9e4fe6b019",
+     "e75383a2d81caebf985c4759a3295c3e1dc922dce3cee43c4955ef17e8eedd95",
+     "021f91d21ee82e2d29650adf77d3efb8156436e31de6dfbdfd0973d08e44bd39",
+     "dbea930ce9a760e88de00f3fbbfad0a0ac19f8a5b60c2396ebf8bfee44d0c75a",
+     "e60b21000517ba0a64ff7b1a23ff0fe829b0f722b0af889c2ecc3dc6c50a35a3",
+     "ef11401db61ba1dc61553a4c9806ec5d850cafa5e98f1b0441d9e44664dea43e",
+     "a5930d7af25729ae2c3a9eba6b828668406eecb582e23b3d9beaf8226ea9b08d",
+     "b58ae37fec19ad220f793d1feadccfdd00dd2b64363d9e3bfabe6d16d97c79a7"
+    ],
+    "quotes": {
+     "e75383a2d81caebf985c4759a3295c3e1dc922dce3cee43c4955ef17e8eedd95": "구청장은 급식지원이 필요한 아동에 대한 지원 방법을 아동의 특성 및 지역여건을 고려하여 정한다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "학교급식법 제2조 (0.146)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-008",
+   "category": "ordinance",
+   "question": "광주에서 일하는 청년 프리랜서도 시의 지원을 받을 수 있나요? 대상이 어떻게 되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5343,
+    "distinctiveness": 0.7955,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "f6dee970dd83d52c133d7466d4bc098682a42ab788cb948783230ccb43e61350",
+     "690fcef5b6601a695e3f550e5a96343b2ad4299abab56948be261d4b99c7a2bf"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5836,
+     "authority": "ordinance",
+     "title": "광주광역시 청소년 항일·독립 유적지 탐방활동 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5733,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 심리지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5666,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 부모 빚 대물림 방지 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5636,
+     "authority": "ordinance",
+     "title": "광주광역시 여성 보건위생물품 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5535,
+     "authority": "ordinance",
+     "title": "광주광역시 청년기본조례",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.5436,
+     "authority": "statute",
+     "title": "청소년 기본법 시행규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.5382,
+     "authority": "statute",
+     "title": "청소년복지 지원법",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.5163,
+     "authority": "statute",
+     "title": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.5111,
+     "authority": "statute",
+     "title": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5063,
+     "authority": "administrative_rule",
+     "title": "「충청지방우정청 다사랑운동」 운영 지침",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.504,
+     "authority": "administrative_rule",
+     "title": "국립중앙박물관 청년멘토 운영규정",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4995,
+     "authority": "statute",
+     "title": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률 시행규칙",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.4388,
+     "authority": "precedent",
+     "title": "청소년보호법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.4384,
+     "authority": "precedent",
+     "title": "폭력행위등처벌에관한법률위반피고사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.437,
+     "authority": "precedent",
+     "title": "주택개량재개발조합원자격불부여처분취소청구사건",
+     "article": ""
+    }
+   ],
+   "graph_count": 12,
+   "interpretation": {
+    "query": "광주에서 일하는 청년 프리랜서의 시 지원 대상 여부 및 조건",
+    "articles": [
+     "청년 기본법 제2조",
+     "청년 정책 기본법 제4조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "f6dee970dd83d52c133d7466d4bc098682a42ab788cb948783230ccb43e61350",
+     "690fcef5b6601a695e3f550e5a96343b2ad4299abab56948be261d4b99c7a2bf"
+    ],
+    "checked": [
+     "b8bd5d4b11367a9210997623bdd5e70f1bfdee4cbc42438e9817ee66e2385004",
+     "f6dee970dd83d52c133d7466d4bc098682a42ab788cb948783230ccb43e61350",
+     "690fcef5b6601a695e3f550e5a96343b2ad4299abab56948be261d4b99c7a2bf",
+     "256a3394833979d6e8680a6146cf189b597e77eb7a10638c80c9635b76feddf9",
+     "3dd476e0c8d7cfb6e8061014e74bea7cc7bffbfc98d4830a4d57b7cc5a859a51",
+     "cf2913dd3b25f02834995558befb38c503eec66aff946b5d1e26e8d969b22a23",
+     "6438ddef60315ff7d295dcc0abaa9bf2e30e822f1483ca24b0986283180d8eaf",
+     "1e5e0c483ae623094a10365098d08c855bd889ef23b4fdece9d86d5e3e199902"
+    ],
+    "quotes": {
+     "f6dee970dd83d52c133d7466d4bc098682a42ab788cb948783230ccb43e61350": "시장은 청년프리랜서에 대한 체계적인 지원을 위하여 다음 각 호의 사항을 포함하는 광주광역시 청년프리랜서 지원계획(이하 “지원계획”이라 한다)을 5년마다 수립ㆍ시행하여야 한다.",
+     "690fcef5b6601a695e3f550e5a96343b2ad4299abab56948be261d4b99c7a2bf": "시장은 청년프리랜서의 권익을 보호하기 위하여 다음 각 호의 사업(이하 “지원사업”이라 한다)을 실시할 수 있다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "청년기본법 제2조 (0.299)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-009",
+   "category": "ordinance",
+   "question": "광주에 있는 대학교 학생들 아침밥 지원은 어떻게 하나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.4537,
+   "assessment": {
+    "trust_score": 0.4537,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5687,
+    "distinctiveness": 1.0,
+    "agreement": 0.5,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "0558265f0987acab5882e32bd26736e04442975a5931e8b0abdc0e9a15fcc00e"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "no_article"
+     }
+    ],
+    "reasons": [
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5922,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 아침식사 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5062,
+     "authority": "ordinance",
+     "title": "광주광역시 대학생 아침식사 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4862,
+     "authority": "ordinance",
+     "title": "전남광주통합특별시교육청 대학 진학 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4705,
+     "authority": "statute",
+     "title": "장애인 등에 대한 특수교육법 시행령",
+     "article": "제30조"
+    },
+    {
+     "similarity": 0.4658,
+     "authority": "precedent",
+     "title": "손해배상",
+     "article": ""
+    },
+    {
+     "similarity": 0.4495,
+     "authority": "administrative_rule",
+     "title": "세월호참사 관련 피해자 등의 교육비 지원 및 단원고등학교 교직원 휴직 등에 관한 세부지침",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4481,
+     "authority": "administrative_rule",
+     "title": "공간정보 전문인력 양성사업 운영에 관한 규정",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.4374,
+     "authority": "statute",
+     "title": "공중보건장학을 위한 특례법",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4369,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 교육복지 운영 및 지원 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4352,
+     "authority": "statute",
+     "title": "한국농수산대학교 설치법",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4342,
+     "authority": "statute",
+     "title": "국립대학법인 서울대학교 설립ㆍ운영에 관한 법률",
+     "article": "제30조"
+    },
+    {
+     "similarity": 0.4338,
+     "authority": "statute",
+     "title": "장애인 등에 대한 특수교육법",
+     "article": "제31조"
+    },
+    {
+     "similarity": 0.4331,
+     "authority": "ordinance",
+     "title": "광주광역시교육청 여학생 생리용품 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4265,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4166,
+     "authority": "precedent",
+     "title": "입학허가취소처분무효확인",
+     "article": ""
+    }
+   ],
+   "graph_count": 6,
+   "interpretation": {
+    "query": "광주 지역 대학교 학생들의 아침밥 지원에 관한 법령은 무엇인가요?",
+    "articles": []
+   },
+   "verification": {
+    "supporting": [
+     "0558265f0987acab5882e32bd26736e04442975a5931e8b0abdc0e9a15fcc00e"
+    ],
+    "checked": [
+     "90f08cabd5327791d90f140c3b17333733176481bf4da26f7690852750db55e2",
+     "e03d3ccaa1ef6cc7ab3cb412b7b86f612dbfece0e01bdd5b7d50b1c57500603c",
+     "0558265f0987acab5882e32bd26736e04442975a5931e8b0abdc0e9a15fcc00e",
+     "7e9742ca57425097955ce11d509c8baee7d2fed8b430b68acc6812ba0f37b8a7",
+     "3f9594607c0bb05f04d31071859bd1bb2c4475874d0610344a8a25b9230ca7a4",
+     "c4b7066f7209e789636f159cb43c27cb51451da7f445a1310e42c55a194d2830",
+     "30d23de9fcba6c0557538cdfedc5dfd523d28e4ef7b6751ac9c7bb40b27d6fab",
+     "7e94989e10f377e447c38aed65d94e501b41b850a66a11b48288d064282f43ff"
+    ],
+    "quotes": {
+     "0558265f0987acab5882e32bd26736e04442975a5931e8b0abdc0e9a15fcc00e": "시장은 「고등교육법」 제2조에 따른 학교(이하 “대학”이라 한다)의 학생에 대하여 아침식사에 필요한 비용을 예산의 범위에서 지원할 수 있다."
+    }
+   },
+   "verified_found": true,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-010",
+   "category": "ordinance",
+   "question": "광주에서 전세사기를 당하면 시에서 긴급 지원을 해 주나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.3393,
+   "assessment": {
+    "trust_score": 0.3393,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.3074,
+    "distinctiveness": 0.6893,
+    "agreement": 0.0,
+    "authority": 0.7,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "8821b77f2d98d9bcd8a087982f473fc009264f63139b7f73674ca21f1cd64359"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.5268
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3393,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.53).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.34가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5268,
+     "authority": "ordinance",
+     "title": "광주광역시 참전유공자 예우 및 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4942,
+     "authority": "ordinance",
+     "title": "광주광역시 문화관광해설사 운영 및 지원조례 시행규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.494,
+     "authority": "ordinance",
+     "title": "광주광역시인재교육원 시설사용료 징수 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4814,
+     "authority": "ordinance",
+     "title": "광주광역시 새마을운동조직 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4808,
+     "authority": "ordinance",
+     "title": "광주광역시 명예시민증 수여 및 명예시장 추대 조례 시행규칙",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4795,
+     "authority": "administrative_rule",
+     "title": "소년소녀가정 등 전세주택 지원 업무처리지침",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4761,
+     "authority": "statute",
+     "title": "광주과학기술원법",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.4695,
+     "authority": "statute",
+     "title": "전세사기피해자 지원 및 주거안정에 관한 특별법",
+     "article": "제14조의2"
+    },
+    {
+     "similarity": 0.4579,
+     "authority": "administrative_rule",
+     "title": "소년소녀가정 등 전세주택 지원 업무처리지침",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4502,
+     "authority": "statute",
+     "title": "아시아문화중심도시 조성에 관한 특별법 시행령",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4462,
+     "authority": "statute",
+     "title": "광주과학기술원법 시행령",
+     "article": "제30조"
+    },
+    {
+     "similarity": 0.4411,
+     "authority": "statute",
+     "title": "경륜ㆍ경정법 시행령",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.421,
+     "authority": "precedent",
+     "title": "적진에의도주",
+     "article": ""
+    },
+    {
+     "similarity": 0.4205,
+     "authority": "precedent",
+     "title": "양도소득세부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4089,
+     "authority": "precedent",
+     "title": "제2차납세의무자지정처분등취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 16,
+   "interpretation": {
+    "query": "광주에서 전세사기를 당한 경우 지방자치단체의 긴급 지원 여부",
+    "articles": [
+     "주택임대차보호법 제10조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "8821b77f2d98d9bcd8a087982f473fc009264f63139b7f73674ca21f1cd64359"
+    ],
+    "checked": [
+     "da6c7844fa834a23eb101323c13c3090b2ac2ea132342bcd830f13fd181da93d",
+     "638fd3da40ca0bf59cd03360067bab48aedc405c179c99858d3c2114f48f49d0",
+     "7294c2a3378ded4e2c2d91d711906682261c5f8d7153ccc99b99353684774464",
+     "a86011b7cd69e589fb273a6aaed5562374eadd2cf1b4d68250f22db144105d11",
+     "2591daf35f279112a61698cae38cd5232625cf711c82a2ed3c02f1de919023a7",
+     "6498eae4cc410d79aa52b6a0d0eb6c5ac63c65eee3b76ce5f9fc0f12aa253dfe",
+     "8821b77f2d98d9bcd8a087982f473fc009264f63139b7f73674ca21f1cd64359",
+     "cb5ca0f9b91680965c04157c61897befe7b97c867152b2a38fd52c101b32d013"
+    ],
+    "quotes": {
+     "8821b77f2d98d9bcd8a087982f473fc009264f63139b7f73674ca21f1cd64359": "전세주택 지원을 희망하는 자(친권자 또는 후견인을 포함한다)는 해당 시장ㆍ군수ㆍ구청장(이하 \"시장 등\"이라 한다)에게 신청하여야 한다."
+    }
+   },
+   "verified_found": false,
+   "guessed": [
+    "주택임대차보호법 제10조 (0.193)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-011",
+   "category": "ordinance",
+   "question": "광주에서 아픈 가족을 돌보는 청년은 어떤 지원을 받을 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.2921,
+   "assessment": {
+    "trust_score": 0.2921,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.2349,
+    "distinctiveness": 0.2257,
+    "agreement": 0.0,
+    "authority": 1.0,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [
+     "63d5c40e8651d9f617c5af68efe7b27aca7d4e9f5e39438cdf7148aca33e9108"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.5087
+     },
+     {
+      "code": "scattered",
+      "documents": 12
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.2921,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.51).",
+     "상위 문서 12건이 모두 다른 문서라 한 근거로 모이지 않습니다.",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "통합 신뢰도 0.29가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5087,
+     "authority": "statute",
+     "title": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5069,
+     "authority": "statute",
+     "title": "청소년복지 지원법",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.501,
+     "authority": "ordinance",
+     "title": "광주광역시 청소년 항일·독립 유적지 탐방활동 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4943,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 심리지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.4941,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 부모 빚 대물림 방지 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4912,
+     "authority": "administrative_rule",
+     "title": "남북협력기금 운용관리규정",
+     "article": "제46조"
+    },
+    {
+     "similarity": 0.4912,
+     "authority": "statute",
+     "title": "아동복지법",
+     "article": "제15조의5"
+    },
+    {
+     "similarity": 0.4866,
+     "authority": "statute",
+     "title": "청소년복지 지원법",
+     "article": "제16조"
+    },
+    {
+     "similarity": 0.4861,
+     "authority": "statute",
+     "title": "청소년복지 지원법",
+     "article": "제16조의2"
+    },
+    {
+     "similarity": 0.4824,
+     "authority": "administrative_rule",
+     "title": "소년수형자 처우 등에 관한 지침",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.4764,
+     "authority": "ordinance",
+     "title": "광주광역시 가족돌봄청소년·청년 지원 조례",
+     "article": "제15조"
+    },
+    {
+     "similarity": 0.4762,
+     "authority": "ordinance",
+     "title": "광주광역시 가족돌봄청소년·청년 지원 조례",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.4171,
+     "authority": "precedent",
+     "title": "친양자입양신청",
+     "article": ""
+    },
+    {
+     "similarity": 0.3982,
+     "authority": "precedent",
+     "title": "폭력행위등처벌에관한법률위반피고사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.3979,
+     "authority": "precedent",
+     "title": "특수절도등",
+     "article": ""
+    }
+   ],
+   "graph_count": 20,
+   "interpretation": {
+    "query": "광주에서 아픈 가족을 돌보는 청년이 받을 수 있는 지원에 대한 법적 근거",
+    "articles": [
+     "가족돌봄휴가법 제3조",
+     "가족돌봄휴가법 제5조"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "63d5c40e8651d9f617c5af68efe7b27aca7d4e9f5e39438cdf7148aca33e9108"
+    ],
+    "checked": [
+     "63d5c40e8651d9f617c5af68efe7b27aca7d4e9f5e39438cdf7148aca33e9108",
+     "10062084da54bd42f0e93f7c5854bb1cd90b01c1287b114de583202bdf3dfd18",
+     "256a3394833979d6e8680a6146cf189b597e77eb7a10638c80c9635b76feddf9",
+     "3dd476e0c8d7cfb6e8061014e74bea7cc7bffbfc98d4830a4d57b7cc5a859a51",
+     "cf2913dd3b25f02834995558befb38c503eec66aff946b5d1e26e8d969b22a23",
+     "af20914c701b1a7d8d20bce8c423705e8fbc164fb6b3ee47fd348458adc71003",
+     "6d957fa39ffe647580f73a36c0acdceee265975d62be8d65634fcf9c9429cf0d",
+     "28663117ab83c9597d5e4a6205368473a93cb99300faf1ffc2d5754e12e9768a"
+    ],
+    "quotes": {
+     "63d5c40e8651d9f617c5af68efe7b27aca7d4e9f5e39438cdf7148aca33e9108": "가족돌봄 아동ㆍ청년 가\\. 돌봄대상가족(「노인장기요양보험법」에 따른 수급자 등과 같이 고령, 장애, 질병, 중증수술, 정신질환 또는 약물 등으로 타인의 도움 없이 일상생활 유지가 어려운 친족으로서 보건복지부장관이 고시하는 사람을 말한다. 이하 같다)이 있을 것"
+    }
+   },
+   "verified_found": false,
+   "guessed": [],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "L-GJ-012",
+   "category": "ordinance",
+   "question": "광주에 사는 아들이 군대에서 다치면 시에서 들어 준 보험이 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": false,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.0,
+    "distinctiveness": 0.7618,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.4393
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "not_verified",
+      "checked": 8
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.44).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "검토한 자료 8건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.4393,
+     "authority": "precedent",
+     "title": "국가유공자등록거부처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.3834,
+     "authority": "administrative_rule",
+     "title": "국방 인사관리 훈령",
+     "article": "제198조"
+    },
+    {
+     "similarity": 0.3808,
+     "authority": "precedent",
+     "title": "특정범죄가중처벌등에관한법률위반(도주차량),도로교통법위반",
+     "article": ""
+    },
+    {
+     "similarity": 0.3797,
+     "authority": "statute",
+     "title": "작전사령부령",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.3736,
+     "authority": "statute",
+     "title": "육군학생군사학교령",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.3685,
+     "authority": "statute",
+     "title": "육군학생군사학교령",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.3671,
+     "authority": "administrative_rule",
+     "title": "국방 환자관리 훈령",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.3632,
+     "authority": "precedent",
+     "title": "소유권이전등기말소",
+     "article": ""
+    },
+    {
+     "similarity": 0.363,
+     "authority": "statute",
+     "title": "공군항공과학고등학교 설치법 시행령",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.3599,
+     "authority": "statute",
+     "title": "육군정보학교령",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.3515,
+     "authority": "ordinance",
+     "title": "광주광역시 행정기구 설치 조례 시행규칙",
+     "article": "제61조"
+    },
+    {
+     "similarity": 0.3495,
+     "authority": "ordinance",
+     "title": "광주광역시 행정기구 설치 조례 시행규칙",
+     "article": "제45조"
+    },
+    {
+     "similarity": 0.3457,
+     "authority": "ordinance",
+     "title": "광주광역시 한방난임치료 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.3391,
+     "authority": "ordinance",
+     "title": "광주광역시 아동·청소년 부모 빚 대물림 방지 지원 조례",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.332,
+     "authority": "ordinance",
+     "title": "광주광역시 행정기구 설치 조례 시행규칙",
+     "article": "제39조"
+    }
+   ],
+   "graph_count": 5,
+   "interpretation": {
+    "query": "광주에 거주하는 아들이 군 복무 중 부상 시 시에서 지원하는 보험이 있는지 여부",
+    "articles": [
+     "군인사법 제34조"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "b65b734442f414f87a5b893ce867f5ac3b2364f60d61a43c196b5070eb56821b",
+     "20b909b91e15f3036b54a88c1d2f3b7a0d7ba06d3881a461feb2e50d3a5514e5",
+     "9ca58c81235f0f03a49b0deb31b828c3f8d6784b90e9b780335634ce117f518d",
+     "9d9380bd10e859391a72b7c60ec5f36bb2cdd5236b814f6347f25e4370f26bc0",
+     "f8d183728af2e4ae08756d319c526a1323feae595750d19e30c1148e5aa28f9a",
+     "d0daf20b0f3c16dc0a1aa4534fc9553a07ff0ddf33435e0389e23333295b1954",
+     "db9a162c76a24b894fce9c563e69de4f0cd93adc90a8149a871952ef563ddaee",
+     "77b0c7a2abda0fb35187950126029a5358b7226311aefa09b64afb94d7afc8ee"
+    ],
+    "quotes": {}
+   },
+   "verified_found": false,
+   "guessed": [
+    "군인사법 제34조 (0.187)"
+   ],
+   "answer": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  }
+ ]
+}

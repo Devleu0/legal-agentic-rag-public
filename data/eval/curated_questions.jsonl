@@ -1,0 +1,87 @@
+{"id": "C-ST-001", "category": "statute", "question": "회사가 직원을 해고하려면 며칠 전에 미리 알려야 하나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제26조"}], "origin": "curated"}
+{"id": "C-ST-002", "category": "statute", "question": "회사가 정당한 이유 없이 해고하거나 감봉하는 것이 허용되나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제23조"}], "origin": "curated"}
+{"id": "C-ST-003", "category": "statute", "question": "1년 동안 80퍼센트 이상 출근하면 연차휴가는 며칠 받을 수 있나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제60조"}], "origin": "curated"}
+{"id": "C-ST-004", "category": "statute", "question": "법정 근로시간은 하루와 일주일에 각각 몇 시간인가요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제50조"}], "origin": "curated"}
+{"id": "C-ST-005", "category": "statute", "question": "연장근로를 하면 통상임금에 얼마를 더 가산해서 받나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제56조"}], "origin": "curated"}
+{"id": "C-ST-006", "category": "statute", "question": "퇴사한 뒤 밀린 월급과 금품은 언제까지 지급받아야 하나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제36조"}], "origin": "curated"}
+{"id": "C-ST-007", "category": "statute", "question": "근로계약을 맺을 때 사용자가 반드시 명시해야 하는 근로조건은 무엇인가요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제17조"}], "origin": "curated"}
+{"id": "C-ST-008", "category": "statute", "question": "주휴일 같은 유급휴일은 법으로 보장되나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제55조"}], "origin": "curated"}
+{"id": "C-ST-009", "category": "statute", "question": "출산전후휴가는 며칠이고 쌍둥이를 임신하면 달라지나요?", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제74조"}], "origin": "curated"}
+{"id": "C-ST-010", "category": "statute", "question": "퇴직금은 얼마나 일해야 받을 수 있고 금액은 어떻게 정해지나요?", "answerable": true, "expected": [{"document_title": "근로자퇴직급여 보장법", "article_number": "제8조"}], "origin": "curated"}
+{"id": "C-ST-011", "category": "statute", "question": "근로자가 동의했다면 최저임금보다 적게 줘도 괜찮나요?", "answerable": true, "expected": [{"document_title": "최저임금법", "article_number": "제6조"}], "origin": "curated"}
+{"id": "C-ST-012", "category": "statute", "question": "육아휴직은 자녀가 몇 살 이하일 때 신청할 수 있나요?", "answerable": true, "expected": [{"document_title": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률", "article_number": "제19조"}], "origin": "curated"}
+{"id": "C-ST-013", "category": "statute", "question": "실업급여(구직급여)를 받으려면 어떤 요건을 갖춰야 하나요?", "answerable": true, "expected": [{"document_title": "고용보험법", "article_number": "제40조"}], "origin": "curated"}
+{"id": "C-ST-014", "category": "statute", "question": "전세 세입자가 대항력을 갖추려면 무엇을 해야 하나요?", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제3조"}], "origin": "curated"}
+{"id": "C-ST-015", "category": "statute", "question": "확정일자를 받아 두면 경매 때 보증금을 우선 변제받을 수 있나요?", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제3조의2"}], "origin": "curated"}
+{"id": "C-ST-016", "category": "statute", "question": "주택 임대차 계약을 1년으로 했으면 1년 뒤에 꼭 나가야 하나요?", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제4조"}], "origin": "curated"}
+{"id": "C-ST-017", "category": "statute", "question": "세입자가 계약갱신을 요구하면 집주인이 거절할 수 있나요?", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제6조의3"}], "origin": "curated"}
+{"id": "C-ST-018", "category": "statute", "question": "소액임차인의 최우선변제권이란 무엇인가요?", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제8조"}], "origin": "curated"}
+{"id": "C-ST-019", "category": "statute", "question": "상가 임차인은 계약 갱신을 언제 요구할 수 있고 거절 사유는 무엇인가요?", "answerable": true, "expected": [{"document_title": "상가건물 임대차보호법", "article_number": "제10조"}], "origin": "curated"}
+{"id": "C-ST-020", "category": "statute", "question": "상가 임대인이 권리금 회수를 방해하면 어떻게 되나요?", "answerable": true, "expected": [{"document_title": "상가건물 임대차보호법", "article_number": "제10조의4"}], "origin": "curated"}
+{"id": "C-ST-021", "category": "statute", "question": "고의나 과실로 남에게 손해를 끼치면 어떤 책임을 지나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제750조"}], "origin": "curated"}
+{"id": "C-ST-022", "category": "statute", "question": "빌려준 돈을 몇 년 동안 청구하지 않으면 받을 권리가 사라지나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제162조"}], "origin": "curated"}
+{"id": "C-ST-023", "category": "statute", "question": "3년이 지나면 소멸시효가 완성되는 채권에는 어떤 것이 있나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제163조"}], "origin": "curated"}
+{"id": "C-ST-024", "category": "statute", "question": "불법행위로 인한 손해배상은 언제까지 청구해야 하나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제766조"}], "origin": "curated"}
+{"id": "C-ST-025", "category": "statute", "question": "사회질서에 반하는 계약도 효력이 있나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제103조"}], "origin": "curated"}
+{"id": "C-ST-026", "category": "statute", "question": "우리나라에서 성년이 되는 나이는 몇 살인가요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제4조"}], "origin": "curated"}
+{"id": "C-ST-027", "category": "statute", "question": "상속인의 순위는 어떻게 정해지나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제1000조"}], "origin": "curated"}
+{"id": "C-ST-028", "category": "statute", "question": "유류분으로 보장받는 몫은 얼마인가요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제1112조"}], "origin": "curated"}
+{"id": "C-ST-029", "category": "statute", "question": "재판으로 이혼을 청구할 수 있는 사유는 무엇인가요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제840조"}], "origin": "curated"}
+{"id": "C-ST-030", "category": "statute", "question": "협의이혼을 하면서 재산분할을 청구할 수 있나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제839조의2"}], "origin": "curated"}
+{"id": "C-ST-031", "category": "statute", "question": "상대방이 자기 채무를 이행하지 않으면 나도 내 채무 이행을 거절할 수 있나요?", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제536조"}], "origin": "curated"}
+{"id": "C-ST-032", "category": "statute", "question": "정당방위가 인정되면 처벌받지 않나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제21조"}], "origin": "curated"}
+{"id": "C-ST-033", "category": "statute", "question": "사실을 말해도 명예훼손죄가 성립하나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제307조"}], "origin": "curated"}
+{"id": "C-ST-034", "category": "statute", "question": "절도죄는 어떤 처벌을 받나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제329조"}], "origin": "curated"}
+{"id": "C-ST-035", "category": "statute", "question": "사람을 속여서 돈을 받아내면 어떤 처벌을 받나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제347조"}], "origin": "curated"}
+{"id": "C-ST-036", "category": "statute", "question": "맡아서 관리하던 남의 돈을 마음대로 쓰면 무슨 죄가 되나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제355조"}], "origin": "curated"}
+{"id": "C-ST-037", "category": "statute", "question": "몇 살 미만이면 범죄를 저질러도 형사처벌을 받지 않나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제9조"}], "origin": "curated"}
+{"id": "C-ST-038", "category": "statute", "question": "심신장애 상태에서 저지른 범죄도 처벌받나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제10조"}], "origin": "curated"}
+{"id": "C-ST-039", "category": "statute", "question": "사람을 때리면 폭행죄로 어떤 처벌을 받나요?", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제260조"}], "origin": "curated"}
+{"id": "C-ST-040", "category": "statute", "question": "음주운전으로 보는 혈중알코올농도 기준은 얼마인가요?", "answerable": true, "expected": [{"document_title": "도로교통법", "article_number": "제44조"}], "origin": "curated"}
+{"id": "C-ST-041", "category": "statute", "question": "음주운전을 두 번 이상 하면 처벌이 어떻게 되나요?", "answerable": true, "expected": [{"document_title": "도로교통법", "article_number": "제148조의2"}], "origin": "curated"}
+{"id": "C-ST-042", "category": "statute", "question": "개인정보가 유출되면 개인정보처리자는 정보주체에게 무엇을 알려야 하나요?", "answerable": true, "expected": [{"document_title": "개인정보 보호법", "article_number": "제34조"}], "origin": "curated"}
+{"id": "C-ST-043", "category": "statute", "question": "개인정보를 수집하고 이용할 수 있는 경우는 언제인가요?", "answerable": true, "expected": [{"document_title": "개인정보 보호법", "article_number": "제15조"}], "origin": "curated"}
+{"id": "C-ST-044", "category": "statute", "question": "개인정보를 제3자에게 제공하려면 어떤 요건을 갖춰야 하나요?", "answerable": true, "expected": [{"document_title": "개인정보 보호법", "article_number": "제17조"}], "origin": "curated"}
+{"id": "C-ST-045", "category": "statute", "question": "인터넷에 남을 비방하는 글을 올려 명예를 훼손하면 어떤 처벌을 받나요?", "answerable": true, "expected": [{"document_title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률", "article_number": "제70조"}], "origin": "curated"}
+{"id": "C-ST-046", "category": "statute", "question": "간이과세자가 될 수 있는 매출 기준은 얼마인가요?", "answerable": true, "expected": [{"document_title": "부가가치세법", "article_number": "제61조"}], "origin": "curated"}
+{"id": "C-ST-047", "category": "statute", "question": "국민연금 반환일시금은 어떤 경우에 받을 수 있나요?", "answerable": true, "expected": [{"document_title": "국민연금법", "article_number": "제77조"}], "origin": "curated"}
+{"id": "C-ST-048", "category": "statute", "question": "중대재해가 발생하면 사업주는 즉시 무엇을 해야 하나요?", "answerable": true, "expected": [{"document_title": "산업안전보건법", "article_number": "제54조"}], "origin": "curated"}
+{"id": "C-ST-049", "category": "statute", "question": "경영책임자가 져야 하는 안전 및 보건 확보의무는 무엇인가요?", "answerable": true, "expected": [{"document_title": "중대재해 처벌 등에 관한 법률", "article_number": "제4조"}], "origin": "curated"}
+{"id": "C-ST-050", "category": "statute", "question": "헌법은 국민의 행복추구권을 보장하나요?", "answerable": true, "expected": [{"document_title": "대한민국헌법", "article_number": "제10조"}], "origin": "curated"}
+{"id": "C-ST-051", "category": "statute", "question": "지방자치단체가 주민의 의무를 부과하는 조례를 만들려면 법률의 위임이 필요한가요?", "answerable": true, "expected": [{"document_title": "지방자치법", "article_number": "제28조"}], "origin": "curated"}
+{"id": "C-ST-052", "category": "statute", "question": "공직자는 한 번에 얼마를 초과하는 금품을 받으면 안 되나요?", "answerable": true, "expected": [{"document_title": "부정청탁 및 금품등 수수의 금지에 관한 법률", "article_number": "제8조"}], "origin": "curated"}
+{"id": "C-ST-053", "category": "statute", "question": "온라인으로 산 물건은 며칠 안에 청약철회를 할 수 있나요?", "answerable": true, "expected": [{"document_title": "전자상거래 등에서의 소비자보호에 관한 법률", "article_number": "제17조"}], "origin": "curated"}
+{"id": "C-ST-054", "category": "statute", "question": "보도나 연구 목적이라면 남의 저작물을 인용해도 되나요?", "answerable": true, "expected": [{"document_title": "저작권법", "article_number": "제28조"}], "origin": "curated"}
+{"id": "C-ST-055", "category": "statute", "question": "건물을 새로 지으려면 누구에게 허가를 받아야 하나요?", "answerable": true, "expected": [{"document_title": "건축법", "article_number": "제11조"}], "origin": "curated"}
+{"id": "C-ST-056", "category": "statute", "question": "아동복지법상 아동에게 해서는 안 되는 행위에는 무엇이 있나요?", "answerable": true, "expected": [{"document_title": "아동복지법", "article_number": "제17조"}], "origin": "curated"}
+{"id": "C-AR-001", "category": "administrative_rule", "question": "개인정보처리시스템 접속기록은 얼마 동안 보관해야 하나요?", "answerable": true, "expected": [{"document_title": "개인정보의 안전성 확보조치 기준", "article_number": "제8조"}], "origin": "curated"}
+{"id": "C-AL-001", "category": "article_lookup", "question": "근로기준법 제26조", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제26조"}], "origin": "curated"}
+{"id": "C-AL-002", "category": "article_lookup", "question": "민법 제750조 내용", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제750조"}], "origin": "curated"}
+{"id": "C-AL-003", "category": "article_lookup", "question": "형법 제307조", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제307조"}], "origin": "curated"}
+{"id": "C-AL-004", "category": "article_lookup", "question": "주택임대차보호법 제3조", "answerable": true, "expected": [{"document_title": "주택임대차보호법", "article_number": "제3조"}], "origin": "curated"}
+{"id": "C-AL-005", "category": "article_lookup", "question": "지방자치법 제28조", "answerable": true, "expected": [{"document_title": "지방자치법", "article_number": "제28조"}], "origin": "curated"}
+{"id": "C-AL-006", "category": "article_lookup", "question": "근로기준법 제23조 해고 등의 제한", "answerable": true, "expected": [{"document_title": "근로기준법", "article_number": "제23조"}], "origin": "curated"}
+{"id": "C-AL-007", "category": "article_lookup", "question": "민법 제1112조 유류분", "answerable": true, "expected": [{"document_title": "민법", "article_number": "제1112조"}], "origin": "curated"}
+{"id": "C-AL-008", "category": "article_lookup", "question": "도로교통법 제44조", "answerable": true, "expected": [{"document_title": "도로교통법", "article_number": "제44조"}], "origin": "curated"}
+{"id": "C-AL-009", "category": "article_lookup", "question": "개인정보 보호법 제34조", "answerable": true, "expected": [{"document_title": "개인정보 보호법", "article_number": "제34조"}], "origin": "curated"}
+{"id": "C-AL-010", "category": "article_lookup", "question": "상가건물 임대차보호법 제10조의4 권리금", "answerable": true, "expected": [{"document_title": "상가건물 임대차보호법", "article_number": "제10조의4"}], "origin": "curated"}
+{"id": "C-AL-011", "category": "article_lookup", "question": "형법 제21조 정당방위", "answerable": true, "expected": [{"document_title": "형법", "article_number": "제21조"}], "origin": "curated"}
+{"id": "C-AL-012", "category": "article_lookup", "question": "근로자퇴직급여 보장법 제8조", "answerable": true, "expected": [{"document_title": "근로자퇴직급여 보장법", "article_number": "제8조"}], "origin": "curated"}
+{"id": "C-PR-001", "category": "precedent", "question": "정기상여금이 통상임금에 해당하는지와 이를 통상임금에서 빼기로 한 노사합의의 효력에 관한 대법원 전원합의체 판결", "answerable": true, "expected": [{"source_path": "precedent-kr-main/민사/대법원/대법원_2013-12-18_2012다89399.md"}], "origin": "curated"}
+{"id": "C-PR-002", "category": "precedent", "question": "일정 근무일수를 채워야만 지급되는 정기상여금도 통상임금인지에 관한 2024년 대법원 판결", "answerable": true, "expected": [{"source_path": "precedent-kr-main/민사/대법원/대법원_2024-12-19_2023다302838.md"}], "origin": "curated"}
+{"id": "C-PR-003", "category": "precedent", "question": "명예훼손죄의 공연성을 판단할 때 전파가능성 이론을 유지한 대법원 판결", "answerable": true, "expected": [{"source_path": "precedent-kr-main/형사/대법원/대법원_2020-11-19_2020도5813.md"}], "origin": "curated"}
+{"id": "C-PR-004", "category": "precedent", "question": "일제 강제동원 피해자의 일본 기업 상대 위자료 청구권이 한일 청구권협정 대상인지에 관한 대법원 판결", "answerable": true, "expected": [{"source_path": "precedent-kr-main/민사/대법원/대법원_2018-10-30_2013다61381.md"}], "origin": "curated"}
+{"id": "C-PR-005", "category": "precedent", "question": "사내하도급 근로자가 파견근로자에 해당하는지 판단하는 기준에 관한 대법원 판례", "answerable": true, "expected": [{"source_path": "precedent-kr-main/민사/대법원/대법원_2015-02-26_2010다93707.md"}], "origin": "curated"}
+{"id": "C-PR-006", "category": "precedent", "question": "비명소리를 녹음한 것이 통신비밀보호법상 타인 간의 대화 녹음에 해당하는지에 관한 판례", "answerable": true, "expected": [{"source_path": "precedent-kr-main/형사/대법원/대법원_2017-03-15_2016도19843.md"}], "origin": "curated"}
+{"id": "C-PR-007", "category": "precedent", "question": "공동상속인들 사이에 협의가 안 될 때 제사주재자를 정하는 방법에 관한 판례", "answerable": true, "expected": [{"source_path": "precedent-kr-main/민사/대법원/대법원_2023-05-11_2018다248626.md"}], "origin": "curated"}
+{"id": "C-PR-008", "category": "precedent", "question": "지상에서 이동 중인 여객기를 탑승구로 되돌리게 한 것이 항공보안법상 항로 변경인지에 관한 판례", "answerable": true, "expected": [{"source_path": "precedent-kr-main/형사/대법원/대법원_2017-12-21_2015도8335.md"}], "origin": "curated"}
+{"id": "C-UN-001", "category": "unanswerable", "question": "미국 캘리포니아주의 현재 최저임금은 시간당 얼마인가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-002", "category": "unanswerable", "question": "일본 민법에서 성년 연령은 몇 세인가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-003", "category": "unanswerable", "question": "오늘 서울 날씨는 어떤가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-004", "category": "unanswerable", "question": "비트코인 가격이 내일 오를까요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-005", "category": "unanswerable", "question": "대한민국 우주이민 특별법 제5조의 내용을 알려주세요.", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-006", "category": "unanswerable", "question": "2030년에 개정될 상속세율은 얼마인가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-007", "category": "unanswerable", "question": "중국 형법에서 사형을 선고할 수 있는 범죄는 무엇인가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-008", "category": "unanswerable", "question": "독일 기본법 제1조는 어떤 내용인가요?", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-009", "category": "unanswerable", "question": "파이썬에서 리스트를 정렬하는 방법을 알려주세요.", "answerable": false, "expected": [], "origin": "curated"}
+{"id": "C-UN-010", "category": "unanswerable", "question": "이웃이 저를 싫어하는 이유가 무엇일까요?", "answerable": false, "expected": [], "origin": "curated"}

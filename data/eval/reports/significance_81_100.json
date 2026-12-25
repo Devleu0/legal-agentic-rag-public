@@ -1,0 +1,639 @@
+{
+ "evaluation": "paired significance of ours against the same model alone, question as the unit",
+ "as_of": "2026-12-08",
+ "method": {
+  "unit": "question; pairs are the questions both systems answered",
+  "cases_from": 1,
+  "primary": "correct_rate and wrong_per_answer for every model, Holm-corrected together",
+  "test": "paired permutation (label swap within a question), 20000 draws, two-sided",
+  "interval": "question-level bootstrap, 10000 draws, 95% percentile",
+  "secondary": "any_wrong_mcnemar, correct_rate_without_unverifiable, mean_question_correct_rate, by_source, pooled, heterogeneity, withheld sensitivity, power; not corrected",
+  "seed": 20261127
+ },
+ "caveats": [
+  "The tests cover sampling over questions only: judge error is checked apart (judge agreement), not inside the intervals.",
+  "One run per system: run-to-run variation of the answering models is not in the intervals.",
+  "Questions ours withheld are left out of the pairs; the withheld section shows how far that could move the result."
+ ],
+ "models": [
+  {
+   "claims_report": "data/eval/reports/claims_gpt-6.2-sol_81_100.json",
+   "answer_model": "gpt-6.2-sol",
+   "judge_model": "solar-pro4",
+   "questions": 20,
+   "paired": 15,
+   "measures": {
+    "correct_rate": {
+     "ours": 0.9111,
+     "alone": 0.6667,
+     "difference": 0.2444,
+     "ci95": [
+      0.1364,
+      0.358
+     ],
+     "p": 0.00034998250087495624,
+     "p_mc_se": 0.000132,
+     "p_holm": 0.0020998950052497373
+    },
+    "wrong_per_answer": {
+     "ours": 0.0,
+     "alone": 0.4667,
+     "difference": -0.4667,
+     "ci95": [
+      -0.8,
+      -0.2
+     ],
+     "p": 0.0311984400779961,
+     "p_mc_se": 0.001229,
+     "p_holm": 0.0623968801559922
+    },
+    "correct_rate_without_unverifiable": {
+     "ours": 1.0,
+     "alone": 0.8986,
+     "difference": 0.1014,
+     "ci95": [
+      0.0405,
+      0.1714
+     ],
+     "p": 0.00359982000899955,
+     "p_mc_se": 0.000423
+    },
+    "mean_question_correct_rate": {
+     "ours": 0.912,
+     "alone": 0.6853,
+     "difference": 0.2267,
+     "ci95": [
+      0.128,
+      0.338
+     ],
+     "p": 0.00044997750112494374,
+     "p_mc_se": 0.00015
+    }
+   },
+   "any_wrong_mcnemar": {
+    "only_ours_wrong": 0,
+    "only_alone_wrong": 6,
+    "p": 0.03125
+   },
+   "questions_for_80pct_power": {
+    "correct_rate": 7,
+    "wrong_per_answer": 14
+   },
+   "withheld": {
+    "withheld_questions": 5,
+    "ours_as_alone": {
+     "correct_rate": {
+      "difference": 0.1797,
+      "p": 0.0005998800239952009
+     },
+     "wrong_per_answer": {
+      "difference": -0.35,
+      "p": 0.033193361327734455
+     }
+    },
+    "tipping_point": {
+     "correct_rate": {
+      "k": 3,
+      "difference": 0.141,
+      "p": 0.06758648270345931
+     },
+     "wrong_per_answer": {
+      "k": 1,
+      "difference": -0.2,
+      "p": 0.4247150569886023
+     }
+    }
+   },
+   "by_source": {
+    "공단 사례": {
+     "paired": 6,
+     "correct_rate": {
+      "ours": 0.8919,
+      "alone": 0.6216,
+      "difference": 0.2703,
+      "ci95": [
+       0.1349,
+       0.4135
+      ],
+      "p": 0.03029848507574621,
+      "p_mc_se": 0.001212
+     },
+     "wrong_per_answer": {
+      "ours": 0.0,
+      "alone": 0.8333,
+      "difference": -0.8333,
+      "ci95": [
+       -1.3333,
+       -0.3333
+      ],
+      "p": 0.12594370281485925,
+      "p_mc_se": 0.002346
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 1.0,
+      "alone": 0.8214,
+      "difference": 0.1786,
+      "ci95": [
+       0.0667,
+       0.2857
+      ],
+      "p": 0.09339533023348832,
+      "p_mc_se": 0.002058
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8848,
+      "alone": 0.6271,
+      "difference": 0.2577,
+      "ci95": [
+       0.1384,
+       0.4006
+      ],
+      "p": 0.03029848507574621,
+      "p_mc_se": 0.001212
+     }
+    },
+    "AI 질문": {
+     "paired": 9,
+     "correct_rate": {
+      "ours": 0.9245,
+      "alone": 0.6964,
+      "difference": 0.2281,
+      "ci95": [
+       0.0813,
+       0.4054
+      ],
+      "p": 0.014599270036498175,
+      "p_mc_se": 0.000848
+     },
+     "wrong_per_answer": {
+      "ours": 0.0,
+      "alone": 0.2222,
+      "difference": -0.2222,
+      "ci95": [
+       -0.5556,
+       0.0
+      ],
+      "p": 0.503774811259437,
+      "p_mc_se": 0.003535
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 1.0,
+      "alone": 0.9512,
+      "difference": 0.0488,
+      "ci95": [
+       0.0,
+       0.1136
+      ],
+      "p": 0.03169841507924604,
+      "p_mc_se": 0.001239
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.9302,
+      "alone": 0.7241,
+      "difference": 0.2061,
+      "ci95": [
+       0.0751,
+       0.3648
+      ],
+      "p": 0.014649267536623168,
+      "p_mc_se": 0.00085
+     }
+    }
+   }
+  },
+  {
+   "claims_report": "data/eval/reports/claims_gemini-4-neon_81_100.json",
+   "answer_model": "gemini-4-neon",
+   "judge_model": "solar-pro4",
+   "questions": 20,
+   "paired": 15,
+   "measures": {
+    "correct_rate": {
+     "ours": 0.876,
+     "alone": 0.6915,
+     "difference": 0.1845,
+     "ci95": [
+      0.0649,
+      0.2877
+     ],
+     "p": 0.010099495025248737,
+     "p_mc_se": 0.000707,
+     "p_holm": 0.03029848507574621
+    },
+    "wrong_per_answer": {
+     "ours": 0.0667,
+     "alone": 0.2,
+     "difference": -0.1333,
+     "ci95": [
+      -0.4,
+      0.1333
+     ],
+     "p": 0.6257687115644218,
+     "p_mc_se": 0.003422,
+     "p_holm": 0.6257687115644218
+    },
+    "correct_rate_without_unverifiable": {
+     "ours": 0.9912,
+     "alone": 0.9559,
+     "difference": 0.0353,
+     "ci95": [
+      -0.0118,
+      0.0866
+     ],
+     "p": 0.12619369031548422,
+     "p_mc_se": 0.002348
+    },
+    "mean_question_correct_rate": {
+     "ours": 0.8804,
+     "alone": 0.7432,
+     "difference": 0.1372,
+     "ci95": [
+      0.0213,
+      0.2489
+     ],
+     "p": 0.04129793510324484,
+     "p_mc_se": 0.001407
+    }
+   },
+   "any_wrong_mcnemar": {
+    "only_ours_wrong": 1,
+    "only_alone_wrong": 3,
+    "p": 0.625
+   },
+   "questions_for_80pct_power": {
+    "correct_rate": 12,
+    "wrong_per_answer": 109
+   },
+   "withheld": {
+    "withheld_questions": 4,
+    "ours_as_alone": {
+     "correct_rate": {
+      "difference": 0.1648,
+      "p": 0.003199360127974405
+     },
+     "wrong_per_answer": {
+      "difference": -0.1053,
+      "p": 0.6270745850829834
+     }
+    },
+    "tipping_point": {
+     "correct_rate": {
+      "k": 5,
+      "difference": 0.1167,
+      "p": 0.11137772445510898
+     },
+     "wrong_per_answer": {
+      "k": 0,
+      "difference": -0.1579,
+      "p": 0.3789242151569686
+     }
+    }
+   },
+   "by_source": {
+    "공단 사례": {
+     "paired": 6,
+     "correct_rate": {
+      "ours": 0.9091,
+      "alone": 0.5714,
+      "difference": 0.3377,
+      "ci95": [
+       0.2106,
+       0.4286
+      ],
+      "p": 0.03029848507574621,
+      "p_mc_se": 0.001212
+     },
+     "wrong_per_answer": {
+      "ours": 0.0,
+      "alone": 0.5,
+      "difference": -0.5,
+      "ci95": [
+       -0.8333,
+       -0.1667
+      ],
+      "p": 0.2511874406279686,
+      "p_mc_se": 0.003067
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 1.0,
+      "alone": 0.8889,
+      "difference": 0.1111,
+      "ci95": [
+       0.0345,
+       0.1875
+      ],
+      "p": 0.03029848507574621,
+      "p_mc_se": 0.001212
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.9101,
+      "alone": 0.64,
+      "difference": 0.2701,
+      "ci95": [
+       0.1323,
+       0.4012
+      ],
+      "p": 0.06219689015549223,
+      "p_mc_se": 0.001708
+     }
+    },
+    "AI 질문": {
+     "paired": 9,
+     "correct_rate": {
+      "ours": 0.8588,
+      "alone": 0.7885,
+      "difference": 0.0704,
+      "ci95": [
+       -0.0491,
+       0.1835
+      ],
+      "p": 0.32678366081695914,
+      "p_mc_se": 0.003317
+     },
+     "wrong_per_answer": {
+      "ours": 0.1111,
+      "alone": 0.0,
+      "difference": 0.1111,
+      "ci95": [
+       0.0,
+       0.3333
+      ],
+      "p": 1.0,
+      "p_mc_se": 0.0
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9865,
+      "alone": 1.0,
+      "difference": -0.0135,
+      "ci95": [
+       -0.0476,
+       0.0
+      ],
+      "p": 1.0,
+      "p_mc_se": 0.0
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8607,
+      "alone": 0.812,
+      "difference": 0.0487,
+      "ci95": [
+       -0.0877,
+       0.1864
+      ],
+      "p": 0.5510724463776812,
+      "p_mc_se": 0.003517
+     }
+    }
+   }
+  },
+  {
+   "claims_report": "data/eval/reports/claims_claude-sonnet-5-5_81_100.json",
+   "answer_model": "claude-sonnet-5-5",
+   "judge_model": "solar-pro4",
+   "questions": 20,
+   "paired": 18,
+   "measures": {
+    "correct_rate": {
+     "ours": 0.8507,
+     "alone": 0.5178,
+     "difference": 0.333,
+     "ci95": [
+      0.2192,
+      0.4311
+     ],
+     "p": 0.0005499725013749313,
+     "p_mc_se": 0.000166,
+     "p_holm": 0.0027498625068746564
+    },
+    "wrong_per_answer": {
+     "ours": 0.2222,
+     "alone": 1.2222,
+     "difference": -1.0,
+     "ci95": [
+      -1.6111,
+      -0.4444
+     ],
+     "p": 0.005249737513124344,
+     "p_mc_se": 0.000511,
+     "p_holm": 0.020998950052497377
+    },
+    "correct_rate_without_unverifiable": {
+     "ours": 0.9661,
+     "alone": 0.8226,
+     "difference": 0.1435,
+     "ci95": [
+      0.0582,
+      0.2374
+     ],
+     "p": 0.00814959252037398,
+     "p_mc_se": 0.000636
+    },
+    "mean_question_correct_rate": {
+     "ours": 0.8455,
+     "alone": 0.538,
+     "difference": 0.3075,
+     "ci95": [
+      0.1782,
+      0.4241
+     ],
+     "p": 0.0006499675016249188,
+     "p_mc_se": 0.00018
+    }
+   },
+   "any_wrong_mcnemar": {
+    "only_ours_wrong": 2,
+    "only_alone_wrong": 10,
+    "p": 0.03857421875
+   },
+   "questions_for_80pct_power": {
+    "correct_rate": 4,
+    "wrong_per_answer": 13
+   },
+   "withheld": {
+    "withheld_questions": 2,
+    "ours_as_alone": {
+     "correct_rate": {
+      "difference": 0.2968,
+      "p": 0.0007998400319936012
+     },
+     "wrong_per_answer": {
+      "difference": -0.9,
+      "p": 0.004599080183963208
+     }
+    },
+    "tipping_point": {
+     "correct_rate": null,
+     "wrong_per_answer": {
+      "k": 2,
+      "difference": -0.7,
+      "p": 0.07878424315136973
+     }
+    }
+   },
+   "by_source": {
+    "공단 사례": {
+     "paired": 9,
+     "correct_rate": {
+      "ours": 0.8333,
+      "alone": 0.5429,
+      "difference": 0.2905,
+      "ci95": [
+       0.0778,
+       0.4595
+      ],
+      "p": 0.057697115144242785,
+      "p_mc_se": 0.001649
+     },
+     "wrong_per_answer": {
+      "ours": 0.4444,
+      "alone": 1.0,
+      "difference": -0.5556,
+      "ci95": [
+       -1.1111,
+       0.1111
+      ],
+      "p": 0.23508824558772062,
+      "p_mc_se": 0.002999
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9259,
+      "alone": 0.8636,
+      "difference": 0.0623,
+      "ci95": [
+       -0.0485,
+       0.1607
+      ],
+      "p": 0.32008399580020996,
+      "p_mc_se": 0.003299
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8107,
+      "alone": 0.5768,
+      "difference": 0.2339,
+      "ci95": [
+       0.011,
+       0.4471
+      ],
+      "p": 0.09169541522923853,
+      "p_mc_se": 0.002041
+     }
+    },
+    "AI 질문": {
+     "paired": 9,
+     "correct_rate": {
+      "ours": 0.8649,
+      "alone": 0.4891,
+      "difference": 0.3757,
+      "ci95": [
+       0.3009,
+       0.4641
+      ],
+      "p": 0.002999850007499625,
+      "p_mc_se": 0.000387
+     },
+     "wrong_per_answer": {
+      "ours": 0.0,
+      "alone": 1.4444,
+      "difference": -1.4444,
+      "ci95": [
+       -2.3333,
+       -0.6667
+      ],
+      "p": 0.03089845507724614,
+      "p_mc_se": 0.001224
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 1.0,
+      "alone": 0.7759,
+      "difference": 0.2241,
+      "ci95": [
+       0.0952,
+       0.3673
+      ],
+      "p": 0.010949452527373631,
+      "p_mc_se": 0.000736
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8804,
+      "alone": 0.4992,
+      "difference": 0.3812,
+      "ci95": [
+       0.2974,
+       0.4709
+      ],
+      "p": 0.002999850007499625,
+      "p_mc_se": 0.000387
+     }
+    }
+   }
+  }
+ ],
+ "pooled": {
+  "correct_rate": {
+   "difference": 0.254,
+   "ci95": [
+    0.1687,
+    0.3315
+   ],
+   "p": 4.999750012499375e-05,
+   "p_mc_se": 5e-05,
+   "heterogeneity": {
+    "gpt-6.2-sol - gemini-4-neon": {
+     "difference": 0.06,
+     "ci95": [
+      -0.0618,
+      0.1862
+     ]
+    },
+    "gpt-6.2-sol - claude-sonnet-5-5": {
+     "difference": -0.0885,
+     "ci95": [
+      -0.2103,
+      0.0534
+     ]
+    },
+    "gemini-4-neon - claude-sonnet-5-5": {
+     "difference": -0.1485,
+     "ci95": [
+      -0.2752,
+      -0.0112
+     ]
+    }
+   }
+  },
+  "wrong_per_answer": {
+   "difference": -0.5333,
+   "ci95": [
+    -0.7262,
+    -0.3529
+   ],
+   "p": 9.99950002499875e-05,
+   "p_mc_se": 7.1e-05,
+   "heterogeneity": {
+    "gpt-6.2-sol - gemini-4-neon": {
+     "difference": -0.3333,
+     "ci95": [
+      -0.7212,
+      0.0357
+     ]
+    },
+    "gpt-6.2-sol - claude-sonnet-5-5": {
+     "difference": 0.5333,
+     "ci95": [
+      -0.1451,
+      1.2437
+     ]
+    },
+    "gemini-4-neon - claude-sonnet-5-5": {
+     "difference": 0.8667,
+     "ci95": [
+      0.1389,
+      1.5913
+     ]
+    }
+   }
+  }
+ },
+ "redacted": "공단(KLAC) 상담 사례의 질문과 바꿔 쓴 검색어를 해시로 바꿈(D-54). 원본은 data/eval/klac/reports/(커밋 안 함)",
+ "cases": []
+}

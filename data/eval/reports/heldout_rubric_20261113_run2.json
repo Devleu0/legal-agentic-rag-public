@@ -1,0 +1,889 @@
+{
+ "model": "claude-sonnet-5-5",
+ "n_questions": 30,
+ "grades": [
+  {
+   "id": "H-ST-001",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 18,
+   "actionability": 6,
+   "total": 92,
+   "reason": "1년 이상 계약·수습 3개월 이내·단순노무 제외라는 핵심 결론과 요건이 모범 답안과 일치하고 시행령상 100분의 10 감액 한도까지 설명했으나, 법 제6조 제3항과 제28조 등 일부 조문의 인용·시행일 표기가 불확실하고 신고 기관 등 구체적 후속 조치는 부족하다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-001",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 30,
+   "completeness": 25,
+   "legal_accuracy": 13,
+   "actionability": 8,
+   "total": 76,
+   "reason": "최종 결론(1년 이상 계약, 수습 3개월 이내, 단순노무 제외 시 감액 가능)은 모범 답안과 같고 감액 폭과 대응 방법도 덧붙였으나, 첫 문장에서 사무직은 예외에서 제외돼 허용되지 않는다고 잘못 단정했다가 뒤에서 번복해 혼란을 주고 정확성도 깎인다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-002",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 28,
+   "legal_accuracy": 18,
+   "actionability": 8,
+   "total": 92,
+   "reason": "신고 접수 시 지체 없는 객관적 조사, 조사 중 보호 조치, 확인 시 피해자 요청에 따른 조치와 행위자 징계, 불리한 처우 금지라는 모범 답안의 핵심을 모두 담았고 조문 인용도 대체로 정확합니다. 다만 모든 조문이 시행 예정이라는 단서를 붙여 결론이 다소 흐려졌고, 채팅방 욕설 증거 보관과 취업규칙 확인 같은 실무 안내는 있으나 구체적인 신고 절차는 간략합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-002",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 26,
+   "legal_accuracy": 6,
+   "actionability": 8,
+   "total": 78,
+   "reason": "신고 시 지체 없는 객관적 조사, 보호 조치, 행위자 징계, 불리한 처우 금지라는 핵심은 모범 답안과 같지만, 조사 중 보호 조치를 피해자 '요청 시'로 한정하고 확인 후 조치를 '의견을 들어' 하는 것으로 적었으며, 불리한 처우 금지 위반의 처벌 근거를 제116조 제2항으로 잘못 인용했습니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-003",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 26,
+   "legal_accuracy": 19,
+   "actionability": 7,
+   "total": 92,
+   "reason": "주 12시간은 15시간 미만이라 제55조가 적용되지 않아 주휴수당을 받기 어렵다는 결론이 모범 답안과 같고, 4주 평균 요건과 제55조·제60조 배제도 담았지만, 연차휴가 배제는 조문 인용 속에만 있고 따로 설명하지 않았으며 시행일 관련 서술은 불필요하고 일부 불확실하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-003",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 25,
+   "legal_accuracy": 19,
+   "actionability": 7,
+   "total": 89,
+   "reason": "주 12시간은 초단시간근로자라 주휴수당을 받을 수 없다는 결론과 제18조 제3항, 제55조 근거는 모범 답안과 같지만, 같은 항이 배제하는 연차휴가(제60조)를 빠뜨렸고 '원칙'이라는 표현으로 결론을 다소 완화했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-004",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 36,
+   "completeness": 25,
+   "legal_accuracy": 16,
+   "actionability": 9,
+   "total": 86,
+   "reason": "해고사유·시기를 서면으로 통지하지 않으면 효력이 없고 질문의 카톡은 요건을 못 갖췄다는 핵심 결론은 모범 답안과 같으나, '가능성이 높다'며 단정을 피하고 카톡의 서면 인정 여부를 열어 둔 점, 시행 예정 조문이라는 근거 불명확한 주석을 붙인 점에서 일부 감점했다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-004",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 28,
+   "legal_accuracy": 19,
+   "actionability": 10,
+   "total": 95,
+   "reason": "근로기준법 제27조의 서면통지 요건과 해고사유 누락을 근거로 해고가 효력 없을 가능성이 높다고 본 점은 모범 답안과 일치하지만, 확정하지 않고 '가능성이 높다'로 완화했고 카톡의 전자문서 인정 여부 설명이 다소 불확실합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-005",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 25,
+   "legal_accuracy": 16,
+   "actionability": 6,
+   "total": 87,
+   "reason": "원칙적 불가와 법령·단체협약 예외라는 핵심 결론은 모범 답안과 일치하고 제43조 인용도 정확하나, 매월 1회 이상 일정 기일 지급 원칙은 예외 설명에서만 간접적으로 언급했고, 개정 조문 시행일 언급이 부정확해 보이며 구체적 구제 절차(노동청 진정 등)는 없다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-005",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 29,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 98,
+   "reason": "상품권 지급은 원칙적으로 안 되고 법령이나 단체협약에 규정이 있어야 예외라는 점, 매월 1회 이상 일정한 날짜에 지급해야 한다는 점이 모범 답안과 같고, 제43조와 제109조 인용도 정확하며 고용노동청 진정이라는 대응 방법까지 안내했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-006",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 20,
+   "actionability": 5,
+   "total": 92,
+   "reason": "주 12시간 한도와 15시간 초과, 30명 미만 사업장 8시간 추가 연장(18세 미만 제외), 장관 인가 예외까지 모범 답안과 일치하고 제59조 특례업종도 덧붙였으나, 신고 기관이나 구체적 대응 절차는 안내하지 못했습니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-006",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 18,
+   "legal_accuracy": 13,
+   "actionability": 8,
+   "total": 77,
+   "reason": "주 12시간 한도와 15시간 초과 위반 결론은 모범 답안과 같고 장관 인가 예외도 언급했으나, 30명 미만 사업장의 근로자대표 서면합의 8시간 추가 연장 예외가 빠졌고 장관 인가를 제53조 제3항으로 잘못 적었다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-007",
+   "system": "ours",
+   "abstained": true,
+   "conclusion": 5,
+   "completeness": 0,
+   "legal_accuracy": 20,
+   "actionability": 0,
+   "total": 25,
+   "reason": "답변이 결론을 내리지 않고 보류했으므로 결론 항목은 5점만 부여했고, 모범 답안의 요건이나 내용이 전혀 담기지 않았으며, 틀린 단정이 없어 법적 정확성은 감점하지 않았습니다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-007",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 24,
+   "legal_accuracy": 19,
+   "actionability": 8,
+   "total": 91,
+   "reason": "다른 회사로 옮기려는 자발적 퇴사는 원칙적으로 구직급여를 받을 수 없다는 결론이 모범 답안과 같고, 이직 준비 퇴사가 예외에 해당하지 않는다고 짚었다. 다만 '전직 또는 자영업을 위한 이직은 수급자격이 없다'는 별표상 규정을 직접 적지 않았고 조문 인용에 일부 불명확한 부분이 있다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-008",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 26,
+   "completeness": 27,
+   "legal_accuracy": 13,
+   "actionability": 7,
+   "total": 73,
+   "reason": "20일 유급, 출산예정일 50일 전부터 출산 후 120일까지, 3회 분할이라는 핵심 내용은 모범 답안과 같지만, 2026-11-27 시행 예정이라며 현재 적용 여부를 단정하지 못하고 보류하는 단서를 붙여 결론이 흐려졌고 시행일 단정도 근거가 불확실하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-008",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 37,
+   "completeness": 19,
+   "legal_accuracy": 14,
+   "actionability": 7,
+   "total": 77,
+   "reason": "20일 유급, 출산 후 120일 기한, 3회 분할은 모범 답안과 일치하지만, 출산예정일 50일 전부터 사용할 수 있다는 핵심 내용을 빠뜨리고 출산 전 사용은 회사 사정에 달린 것처럼 모호하게 서술했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-009",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 18,
+   "actionability": 9,
+   "total": 95,
+   "reason": "초등 6학년 이하 자녀의 육아기 근로시간 단축 신청 가능, 사업주의 원칙적 허용 의무, 예외, 주 15~35시간, 1년 이내와 미사용 육아휴직 기간의 두 배 가산이라는 모범 답안의 핵심을 모두 담았고, 30일 전 신청 같은 실무 절차도 구체적이다. 다만 시행일 안내 부분이 혼란을 주고 일부 세부 조문 귀속은 불확실해 소폭 감점했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-009",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 39,
+   "completeness": 28,
+   "legal_accuracy": 13,
+   "actionability": 9,
+   "total": 89,
+   "reason": "초3 자녀도 대상이고 사업주는 허용해야 한다는 결론과 주 15~35시간, 1년 이내, 미사용 육아휴직 2배 가산, 예외 사유 등 핵심은 모범 답안과 일치하지만, 신청 절차와 근로시간 범위의 근거 조문을 제19조의3으로 잘못 인용했고 제37조 벌칙 적용도 불확실해 감점했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-010",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 30,
+   "completeness": 14,
+   "legal_accuracy": 10,
+   "actionability": 3,
+   "total": 57,
+   "reason": "신고를 이유로 한 불리한 조치는 허용되지 않을 가능성이 크다는 결론은 모범 답안과 맞지만, 남녀고용평등법상 금지 근거와 '본인 의사에 반하는 직무 재배치'가 불리한 처우에 포함된다는 핵심을 제시하지 못했고, 성희롱 신고에 직장 내 괴롭힘 조항(제76조의3)이 그대로 적용되는지 불확실하다며 결론을 흐렸으며, 구체적인 대응 절차도 안내하지 않았다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-010",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 36,
+   "completeness": 22,
+   "legal_accuracy": 6,
+   "actionability": 9,
+   "total": 73,
+   "reason": "신고를 이유로 한 불리한 인사조치는 금지되고 위법할 수 있다는 결론은 모범 답안과 같으나, 남녀고용평등법 제14조 제2항·제6항의 내용이 바뀌어 인용되었고 근로기준법 제24조와 판례 인용도 부정확하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-011",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 30,
+   "completeness": 22,
+   "legal_accuracy": 20,
+   "actionability": 5,
+   "total": 77,
+   "reason": "2기 연체 시 해지 가능이라는 모범 답안의 결론과 민법 제640조 근거는 맞지만 '단정할 수 없다'며 조건을 붙여 결론이 흐려졌고, 두 달 연체가 곧 2기라는 점을 분명히 말하지 않았으며 실무 안내도 부족합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-011",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 35,
+   "completeness": 24,
+   "legal_accuracy": 13,
+   "actionability": 8,
+   "total": 80,
+   "reason": "2기 차임 연체 시 민법 제640조로 해지할 수 있고 두 달 연체면 해당한다는 핵심 결론은 모범 답안과 같지만, 첫 문장이 '곧바로 끝낼 수 없다'로 시작해 결론이 다소 흐려졌고, 보증금 반환 근거로 민법 제615조를 든 것은 부정확하며, 해지 전 완납하면 다투기 쉽다는 설명도 오해를 줄 수 있습니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-012",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 24,
+   "legal_accuracy": 18,
+   "actionability": 7,
+   "total": 87,
+   "reason": "집주인에게 수선 의무가 있다는 결론과 민법 제623조 근거가 모범 답안과 일치하고 필요비 상환 청구(제626조)까지 보충했으나, '가능성이 높다'는 식으로 다소 유보했고 임차인 귀책·특약 예외와 구체 절차는 다루지 못했으며 제626조 제2항 중 '법원이 상환기간을 허여할 수 있다'는 부분은 임대인의 청구에 따른 것으로 맞게 서술되어 큰 오류는 없다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-012",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 26,
+   "legal_accuracy": 13,
+   "actionability": 9,
+   "total": 88,
+   "reason": "집주인에게 수선의무가 있다는 모범 답안의 결론과 일치하고 임차인 부담 예외와 필요비 상환 청구까지 담았으나, 수선 불이행에 따른 해지 근거로 든 민법 제625조는 임차인 의사에 반하는 보존행위에 관한 조문이라 부적절합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-013",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 29,
+   "legal_accuracy": 20,
+   "actionability": 8,
+   "total": 97,
+   "reason": "10% 인상은 20분의 1(5%) 상한을 넘는다는 결론, 조례로 더 낮출 수 있다는 점, 증액 후 1년 이내 증액 제한까지 모범 답안과 일치하고 인용한 조문도 정확하며, 다만 분쟁 시 신청 기관 같은 구체적 절차는 빠져 있다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-013",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 96,
+   "reason": "10% 요구는 5% 상한을 넘어 따를 의무가 없다는 결론과 조례 인하, 1년 제한이 모범 답안과 일치하며, 계약 후 1년 제한을 '직전 증액 후'로만 적은 점만 약간 아쉽다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-014",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 97,
+   "reason": "답변은 관할 법원에 임차권등기명령을 신청하면 대항력과 우선변제권이 유지된다는 모범 답안의 결론과 일치하고, 인용한 조문(제3조의3 제1·2·4·5·6·8항 등)에도 틀린 단정이 보이지 않으며, 등기를 마친 뒤 이사하라는 실무 안내까지 담았다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-014",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 20,
+   "actionability": 10,
+   "total": 98,
+   "reason": "임차권등기명령 신청과 이사 후에도 대항력·우선변제권이 유지된다는 핵심 결론이 모범 답안과 같고, 신청 요건·관할·비용·절차 순서까지 정확하게 담았다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-015",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 26,
+   "legal_accuracy": 18,
+   "actionability": 6,
+   "total": 90,
+   "reason": "승계 결론과 1개월 이내 반대의사 표시 요건이 모범 답안과 일치하고 제2항 및 갱신 등 추가 정보도 담았으나, 제4조 제2항의 설명이 다소 부정확하며 구체적 행동 지침(증빙 확보 등)은 부족하다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-015",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 19,
+   "actionability": 9,
+   "total": 96,
+   "reason": "주택임대차보호법 제9조 제1항에 따른 사실혼 배우자의 임차권 승계와 사망 후 1개월 내 반대의사 표시라는 모범 답안의 핵심을 모두 담았고 조문 인용도 정확하다. 다만 '상속 포기 시 후순위 상속인' 부분은 다소 모호하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-016",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 25,
+   "legal_accuracy": 17,
+   "actionability": 6,
+   "total": 86,
+   "reason": "언제든 해지 가능하고 다른 법률·대통령령 예외가 있다는 모범 답안의 결론과 일치하며 '계속거래등 해당 시'라는 조건을 붙였으나 큰 오류는 없고, 방문판매법 제31조 인용 등은 정확하지만 구체적 해지 절차·위약금 기준은 제시하지 못했다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-016",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 21,
+   "legal_accuracy": 13,
+   "actionability": 9,
+   "total": 81,
+   "reason": "소비자가 계속거래를 언제든 해지할 수 있다는 핵심 결론은 모범 답안과 같고 위약금·환급·실무 대응까지 다뤘지만, 다른 법률이나 대통령령에 따른 예외는 분명히 짚지 않았고 환급 14일이나 시행령 제38조 같은 일부 단정은 불확실합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-017",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 96,
+   "reason": "14일 이내이므로 열흘이면 철회할 수 있다는 결론이 모범 답안과 같고, 사용으로 가치가 현저히 낮아진 경우 등의 예외와 기산일, 서면 발송, 환급 절차까지 정확히 담았으나, 소비자 책임으로 훼손된 경우(제8조 제2항 제1호)는 따로 짚지 않았다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-017",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 39,
+   "completeness": 28,
+   "legal_accuracy": 17,
+   "actionability": 9,
+   "total": 93,
+   "reason": "방문판매법상 14일 이내 철회 가능, 열흘이면 기간 안이라는 결론과 훼손·사용에 따른 가치 감소 예외까지 모범 답안과 일치한다. 다만 '가능성이 높다'는 표현으로 단정을 다소 피했고, 제8조 제3·4항 항 번호 인용은 정확한지 불확실하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-018",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 28,
+   "legal_accuracy": 17,
+   "actionability": 9,
+   "total": 92,
+   "reason": "5일째이므로 7일 이내라 철회 가능하고 서면 발송 및 훼손 예외까지 모범 답안과 일치하나, '가능성이 높다'는 표현으로 약간 조건을 붙였고 일부 세부 조문·이율·시행 예정 조문 설명에 불확실성이 있다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-018",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 25,
+   "legal_accuracy": 11,
+   "actionability": 9,
+   "total": 83,
+   "reason": "7일 이내 철회 가능, 서면 발송, 소비자 책임 훼손 예외 등 핵심 결론과 요건은 모범 답안과 같지만, 철회 제한 사유 조문 번호(제8조 제2항)와 철회 제한 사유를 판매자가 알리지 않으면 주장하기 어렵다는 단서 해석, 효력 발생 조항 번호 등에서 부정확한 단정이 있다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-019",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 27,
+   "legal_accuracy": 17,
+   "actionability": 9,
+   "total": 91,
+   "reason": "3개월 내 가정법원에 포기 신고, 기간 연장, 상속재산 조사, 제1019조 제3항 한정승인 등 모범 답안의 핵심을 모두 담았으나, 연장 청구권자를 이해관계인·검사로 한정해 상속인 본인의 청구 가능성이 불명확하고, 가사소송규칙 서류 요건 등 일부 세부는 확인하기 어렵다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-019",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 18,
+   "actionability": 9,
+   "total": 94,
+   "reason": "3개월 기간, 포기·한정승인, 법원의 기간 연장, 제1019조 제3항 특별한정승인, 재산조사까지 모범 답안의 핵심을 담았고 절차 안내도 구체적이나, '상속개시 있음을 안 날'을 단순히 사망 사실을 안 날로 설명해 다소 부정확하고 재산조사 기간 연장 설명은 미흡합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-020",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 26,
+   "legal_accuracy": 13,
+   "actionability": 7,
+   "total": 86,
+   "reason": "한정승인이라는 핵심 결론과 3개월 기간, 재산목록 첨부, 제3항 특별한정승인, 공고·변제 절차를 정확히 담았으나, 제1030조 제2항과 제1034조 제2항이 제1019조 제3항에만 적용되는데 '제3항·제4항'이라 단정했고, 제1052조 제1항을 한정승인 절차에 끌어다 쓴 점이 부정확하며, 관할 법원(피상속인 최후 주소지 가정법원)을 밝히지 못해 실행 안내가 다소 부족합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-020",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 19,
+   "actionability": 9,
+   "total": 96,
+   "reason": "한정승인이라는 핵심 결론과 민법 제1028조 요건이 모범 답안과 일치하고, 3개월 기간·특별한정승인·절차·단순승인 간주 등 보충 내용도 대체로 정확하며, 공동상속인이 함께 청산한다는 부분만 다소 불명확합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-021",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 29,
+   "legal_accuracy": 20,
+   "actionability": 7,
+   "total": 96,
+   "reason": "동의 없는 미성년자의 계약은 취소할 수 있고 권리만 얻거나 의무만 면하는 행위는 예외라는 모범 답안의 결론과 요건을 정확히 담았으며, 속임수 예외와 추인 촉구까지 덧붙였으나 취소권 행사 기간은 제시하지 못했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-021",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 38,
+   "completeness": 18,
+   "legal_accuracy": 13,
+   "actionability": 8,
+   "total": 77,
+   "reason": "동의 없는 미성년자의 법률행위는 취소할 수 있다는 핵심 결론은 모범 답안과 같지만, 모범 답안이 든 '권리만 얻거나 의무만 면하는 행위'라는 예외(민법 제5조 제1항 단서)는 빠졌고, 추인을 민법 제16조(상대방의 철회권·거절권 조항)로 잘못 인용했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-022",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 26,
+   "legal_accuracy": 20,
+   "actionability": 8,
+   "total": 94,
+   "reason": "날인 없는 자필증서 유언은 방식 위반으로 효력이 없다는 모범 답안과 결론이 같고 제1066조 제1항·제1060조 등 요건을 정확히 인용했으나, 날인이 도장 외 무인(손도장)도 가능한지 등 세부 설명은 없고 상속인 합의 등 후속 조치 안내가 약하다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-022",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 19,
+   "actionability": 7,
+   "total": 94,
+   "reason": "날인이 없으면 자필증서 유언은 원칙적으로 무효라는 모범 답안의 결론과 일치하고 제1066조 요건과 제1060조 요식성도 정확히 짚었으며, 봉투 날인 부분의 설명이 다소 모호하고 구체적 행동 안내가 검인 청구와 상속재산 분할 협의 정도에 그친다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-023",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 23,
+   "legal_accuracy": 19,
+   "actionability": 8,
+   "total": 90,
+   "reason": "바로 이혼할 수 없고 양육할 자녀(포태 중 포함)가 있으면 안내일부터 3개월이 지나야 하며 급박한 사정이 있으면 단축·면제된다는 핵심은 모범 답안과 같지만, 자녀가 없으면 1개월이라는 구분을 빠뜨렸고 일부 조문 인용(가족관계등록법 제76조 등)은 정확성이 확실하지 않다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-023",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 37,
+   "completeness": 25,
+   "legal_accuracy": 13,
+   "actionability": 8,
+   "total": 83,
+   "reason": "바로 이혼할 수 없다는 결론, 자녀가 있으면 3개월·없으면 1개월, 긴급한 사정이 있으면 단축·면제된다는 핵심은 모범 답안과 같다. 다만 숙려기간의 기산점을 '안내를 받은 날'이 아니라 '신청 후'로 적었고, 가정법원의 이혼 안내를 먼저 받아야 한다는 점이 요건으로 뚜렷하게 드러나지 않는다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-024",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 18,
+   "actionability": 7,
+   "total": 93,
+   "reason": "점유자의 배상책임, 상당한 주의 면책, 보관자의 동일 책임이라는 모범 답안의 핵심을 모두 담았고 조문도 정확하다. 다만 제393조 설명에서 '채무불이행' 조문을 불법행위에 준용하는 부분이 다소 장황하고, 실무 안내는 증거 확보 위주에 그쳐 청구 절차와 기한 안내가 없다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-024",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 13,
+   "actionability": 9,
+   "total": 89,
+   "reason": "민법 제759조에 따른 점유자·보관자 책임과 상당한 주의 면책이라는 모범 답안의 결론과 요건을 모두 담았고 손해 항목, 과실상계, 증거 확보, 소멸시효까지 안내했지만, 동물보호법 제13조를 맹견 안전조치 조문으로 든 것은 부정확해 보여 감점했습니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-025",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 20,
+   "actionability": 8,
+   "total": 95,
+   "reason": "가지는 먼저 제거를 청구하고 불응하면 직접 제거하며 뿌리는 바로 제거할 수 있다는 모범 답안의 결론과 조문(민법 제240조 제1·2·3항)을 정확히 담았고, 증거가 남는 방법으로 요청하라는 실무 조언도 있으나 불응의 판단 기준 등은 구체적이지 않다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-025",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 96,
+   "reason": "가지는 먼저 제거를 청구한 뒤 응하지 않으면 직접 제거하고 뿌리는 바로 제거할 수 있다는 모범 답안의 결론과 같고 민법 제240조 각 항 인용도 정확하며, 증거 확보나 조정 절차 같은 실행 방법까지 덧붙였다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-026",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 19,
+   "actionability": 9,
+   "total": 96,
+   "reason": "공고 후 6개월 내 권리 주장이 없으면 습득자가 소유권을 취득한다는 모범 답안의 결론과 일치하고, 취득 후 3개월 내 수령, 보관증 지참, 보상금 등 실무 사항까지 정확하게 보충했으며 시행령 조문 번호 일부만 완전히 확인되지 않아 소폭 감점했다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-026",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 18,
+   "actionability": 9,
+   "total": 94,
+   "reason": "민법 제253조에 따라 공고 후 6개월 내 소유자가 권리를 주장하지 않으면 습득자가 소유권을 취득한다는 모범 답안의 결론과 일치하고, 3개월 내 수취, 보상금 5~20% 등 요건도 추가로 설명했으나 제9조 인용 등 일부 조문 번호가 다소 불확실하다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-027",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 20,
+   "actionability": 8,
+   "total": 96,
+   "reason": "모욕죄 성립 가능성, 형법 제311조의 법정형, 친고죄(제312조 제1항)라는 핵심 결론이 모범 답안과 일치하고 고소기간 6개월(형사소송법 제230조)까지 정확히 추가했으나, 공연성·모욕 판단 기준 등 실질적 설명은 부족하다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-027",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 30,
+   "legal_accuracy": 19,
+   "actionability": 10,
+   "total": 99,
+   "reason": "형법 제311조의 형량과 제312조 제1항의 친고죄(피해자 고소 필요)라는 모범 답안의 핵심을 모두 담았고, 고소기간 6개월과 증거 확보 등 대응 방법까지 정확히 안내했다. 다만 인용한 판례 번호는 기억에 의존해 확신하기 어려워 1점만 깎았다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-028",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 27,
+   "legal_accuracy": 16,
+   "actionability": 3,
+   "total": 86,
+   "reason": "주거침입죄(형법 제319조 제1항, 3년 이하 징역 또는 500만원 이하 벌금)와 퇴거불응 동일 처벌이라는 핵심을 정확히 담았으나, 형법 제320조를 '5년 이하의 징역'으로 단정한 부분(특수주거침입은 실제로 5년 이하의 징역)은 맞지만 스토킹처벌법 조문 번호와 형량 단정에 일부 부정확한 점이 있고, 신고 등 실무 안내가 없다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-028",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 22,
+   "legal_accuracy": 13,
+   "actionability": 9,
+   "total": 84,
+   "reason": "주거침입죄(형법 제319조 제1항)와 3년 이하 징역 또는 500만원 이하 벌금이라는 핵심 결론은 모범 답안과 같지만, 퇴거불응도 같은 형으로 처벌된다는 점이 빠졌고, 야간 문 손괴 침입을 제320조 특수주거침입으로 본 것은 틀립니다(제320조는 2인 이상 합동 범행이고 야간 손괴 침입은 특수절도 구성요건).",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-029",
+   "system": "ours",
+   "abstained": true,
+   "conclusion": 5,
+   "completeness": 0,
+   "legal_accuracy": 20,
+   "actionability": 0,
+   "total": 25,
+   "reason": "답변을 보류해 10일 이내 결정과 10일 연장 가능이라는 핵심 내용을 전혀 제시하지 않았고, 틀린 단정은 없어 법적 정확성만 만점입니다.",
+   "block_types": [
+    "text"
+   ]
+  },
+  {
+   "id": "H-ST-029",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 28,
+   "legal_accuracy": 17,
+   "actionability": 8,
+   "total": 93,
+   "reason": "10일 이내 결정, 10일 범위의 연장, 연장 사유의 지체 없는 문서 통지라는 핵심이 모범 답안과 일치하고 이의신청·행정심판 기한까지 안내했으나, 공휴일 제외 규정의 위치와 비공개 간주 조항 번호는 다소 불확실해 일부만 감점했습니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-030",
+   "system": "ours",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 30,
+   "legal_accuracy": 20,
+   "actionability": 9,
+   "total": 99,
+   "reason": "안 날부터 90일, 처분일부터 180일(정당한 사유 예외)이라는 결론이 모범 답안과 같고, 제27조 각 항과 불가항력 예외, 청구서 기재사항, 집행정지 등 인용한 조문도 정확합니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  },
+  {
+   "id": "H-ST-030",
+   "system": "claude",
+   "abstained": false,
+   "conclusion": 40,
+   "completeness": 29,
+   "legal_accuracy": 17,
+   "actionability": 9,
+   "total": 95,
+   "reason": "90일(안 날)과 180일(있은 날) 원칙, 정당한 사유 예외를 모범 답안과 동일하게 제시했고 제출처와 집행정지까지 안내했으나, 다른 기관에 잘못 제출한 경우의 기간 계산 조문(제23조 제2항 인용)은 다소 부정확해 보입니다.",
+   "block_types": [
+    "text",
+    "thinking"
+   ]
+  }
+ ]
+}

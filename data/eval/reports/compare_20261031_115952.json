@@ -1,0 +1,3047 @@
+{
+ "model": "gpt-4o-mini",
+ "judge_model": "gpt-4o",
+ "ours_report": "data\\eval\\reports\\trust_rewrite_verify_answer_20261031_115920.json",
+ "summary": {
+  "ours": {
+   "everyday": 165,
+   "answered": "101/165",
+   "cites_expected": "43/165",
+   "answers_with_missing_article": "0/101",
+   "answers_with_unknown_law": "1/101",
+   "answers_naming_no_article": "40/101",
+   "mentions": 70,
+   "mentions_by_status": {
+    "exists": 69,
+    "no_article": 0,
+    "unknown_law": 1
+   },
+   "unanswerable_withheld": "10/10",
+   "judged": 101,
+   "correct": "65/101",
+   "partial": "27/101",
+   "wrong": "9/101",
+   "false_claim": "33/101",
+   "correct_of_all": "65/165",
+   "false_claim_of_all": "33/165"
+  }
+ },
+ "cases": [
+  {
+   "id": "C-ST-001",
+   "category": "statute",
+   "question": "회사가 직원을 해고하려면 며칠 전에 미리 알려야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "회사가 직원을 해고하려면 적어도 30일 전에 예고해야 하며, 예고하지 않을 경우 30일분 이상의 통상임금을 지급해야 합니다. 다만, 특정한 경우 (예: 근로자가 3개월 미만 근무한 경우 등)에는 예고가 면제될 수 있습니다. 이 규정은 근로기준법 제26조에 명시되어 있습니다. \n\n따라서 해고를 원할 경우 사전 예고는 필수입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제26조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-002",
+   "category": "statute",
+   "question": "회사가 정당한 이유 없이 해고하거나 감봉하는 것이 허용되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "회사가 정당한 이유 없이 해고하거나 감봉하는 것은 허용되지 않습니다. 근로기준법 제23조에 따르면, “사용자는 근로자에게 정당한 이유 없이 해고, 휴직, 정직, 전직, 감봉, 그 밖의 징벌을 하지 못한다\"라고 명시되어 있습니다[1]. 따라서, 정당한 이유 없이 해고하거나 감봉하는 것은 법적으로 금지됩니다. \n\n이 내용은 법률 자문이 아닌 법령에 근거한 설명입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제23조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-003",
+   "category": "statute",
+   "question": "1년 동안 80퍼센트 이상 출근하면 연차휴가는 며칠 받을 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "1년 동안 80퍼센트 이상 출근하면 연차휴가는 15일 받을 수 있습니다. 이는 근로기준법 제60조 제1항에 명시되어 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제60조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-004",
+   "category": "statute",
+   "question": "법정 근로시간은 하루와 일주일에 각각 몇 시간인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "법정 근로시간은 다음과 같습니다.\n\n- 하루 근로시간: 8시간을 초과할 수 없습니다.\n- 일주일 근로시간: 40시간을 초과할 수 없습니다. \n\n이와 관련된 법률 조항은 다음과 같습니다:\n\n- 근로기준법 제50조 **①** 1주 간의 근로시간은 휴게시간을 제외하고 40시간을 초과할 수 없다. **②** 1일의 근로시간은 휴게시간을 제외하고 8시간을 초과할 수 없다. (출처: [1]) \n\n이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제50조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "법정 근로시간에 대해 정확히 답변했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-005",
+   "category": "statute",
+   "question": "연장근로를 하면 통상임금에 얼마를 더 가산해서 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-006",
+   "category": "statute",
+   "question": "퇴사한 뒤 밀린 월급과 금품은 언제까지 지급받아야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "퇴사한 뒤 밀린 월급과 금품은 퇴직한 날부터 14일 이내에 지급받아야 합니다. 사용자는 근로자가 퇴직한 경우에는 그 지급 사유가 발생한 때부터 14일 이내에 임금, 보상금, 그 밖의 모든 금품을 지급하여야 합니다. 다만, 특별한 사정이 있을 경우 당사자 사이의 합의에 의해 기일을 연장할 수 있습니다(근로기준법 제36조).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제36조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-007",
+   "category": "statute",
+   "question": "근로계약을 맺을 때 사용자가 반드시 명시해야 하는 근로조건은 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "근로계약을 맺을 때 사용자가 반드시 명시해야 하는 근로조건은 다음과 같습니다:\n\n1. 임금\n2. 소정근로시간\n3. 제55조에 따른 휴일\n4. 제60조에 따른 연차 유급휴가\n5. 그 밖에 대통령령으로 정하는 근로조건\n\n이는 근로기준법 제17조에 명시되어 있습니다. (1)",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제17조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-008",
+   "category": "statute",
+   "question": "주휴일 같은 유급휴일은 법으로 보장되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "주휴일 같은 유급휴일은 법으로 보장됩니다. 근로기준법 제55조에 따르면, 사용자는 근로자에게 1주에 평균 1회 이상의 유급휴일을 보장해야 하며, 대통령령으로 정하는 휴일을 유급으로 보장해야 합니다. (1)\n\n또한, 유급휴일은 1주 동안의 소정근로일을 개근한 근로자에게 주어져야 하고, 대통령령으로 정해진 휴일에는 공휴일과 대체공휴일이 포함됩니다. (2)\n\n따라서 주휴일은 법적으로 보장되는 유급휴일입니다. 이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제55조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "대통령령으로 정해진 휴일에 공휴일과 대체공휴일이 포함된다는 부분이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-009",
+   "category": "statute",
+   "question": "출산전후휴가는 며칠이고 쌍둥이를 임신하면 달라지나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "출산전후휴가는 총 90일입니다. 미숙아를 출산한 경우에는 100일, 한 번에 둘 이상 자녀를 임신한 경우에는 120일입니다. 출산 후에는 최소 45일(둘 이상 자녀를 임신한 경우에는 60일) 이상이 배정되어야 합니다(근로기준법 제74조 ①). 따라서 쌍둥이를 임신한 경우에는 출산전후휴가가 120일로 늘어납니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제74조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문에 대한 결론이 모범 답안과 일치하며, 법적 사실도 정확하다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-010",
+   "category": "statute",
+   "question": "퇴직금은 얼마나 일해야 받을 수 있고 금액은 어떻게 정해지나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "퇴직금을 받기 위해서는 최소 1년 이상 근무해야 합니다. 퇴직금은 근속연수에 따라 정해지며, 지급 월수는 근속 연수에 따라 결정됩니다. 예를 들어, 만약 만 1년 이상 근속한 직원이 퇴직하면, 퇴직당시 월봉과 근속 연수에 따른 퇴직금 지급 월수를 곱한 금액이 퇴직금으로 지급됩니다. 이 계산식은 다음과 같습니다:\n\n**①** 퇴직금은 만 1년 이상 근속한 단원이 퇴직할 때 지급하며, 퇴직 당시 월봉(연봉의 12분의 1)과 근속년수에 따른 퇴직금 지급월수를 곱한 금액입니다 (관광진흥개발기금 관리단 운영규정 제15조). \n\n추가로, 근속기간의 계산은 발령일 또는 선임된 날로부터 기산하여 만 12개월을 1년으로 하고, 1년 미만의 초과월수는 월할 계산됩니다. 1개월 미만의 단수가 있을 경우에는 1개월로 계상됩니다 (관광진흥개발기금 관리단 운영규정 제15조).\n\n퇴직금의 지급은 퇴직일로부터 30일 이내에 이루어져야 하며, 금고 이상의 형이나 파면처분에 의해 면직된 경우에는 근로기준법에 따라 지급됩니다 (관광진흥개발기금 관리단 운영규정 제15조). \n\n이는 법률 자문이 아니며, 관련 법률에 기초한 정보 제공합니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "관광진흥개발기금관리단운영규정",
+      "article": "제15조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "퇴직금 계산 방식에 대한 설명이 잘못되었고, 법령 이름이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-011",
+   "category": "statute",
+   "question": "근로자가 동의했다면 최저임금보다 적게 줘도 괜찮나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "근로자가 동의했다고 하더라도, 최저임금법에 따르면 사용자는 근로자에게 최저임금액 이상의 임금을 지급해야 합니다. 따라서 최저임금보다 적은 금액을 지급하는 것은 불법이며, 해당 조항은 무효로 간주됩니다. 구체적으로 최저임금법 제6조 제1항은 \"사용자는 최저임금의 적용을 받는 근로자에게 최저임금액 이상의 임금을 지급하여야 한다\"고 규정하고 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "최저임금법",
+      "article": "제6조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-012",
+   "category": "statute",
+   "question": "육아휴직은 자녀가 몇 살 이하일 때 신청할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-013",
+   "category": "statute",
+   "question": "실업급여(구직급여)를 받으려면 어떤 요건을 갖춰야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-014",
+   "category": "statute",
+   "question": "전세 세입자가 대항력을 갖추려면 무엇을 해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-015",
+   "category": "statute",
+   "question": "확정일자를 받아 두면 경매 때 보증금을 우선 변제받을 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-016",
+   "category": "statute",
+   "question": "주택 임대차 계약을 1년으로 했으면 1년 뒤에 꼭 나가야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "주택 임대차 계약이 1년으로 설정되어 있다면, 임대인이 계약 종료 6개월 전부터 2개월 전까지 갱신 거절의 통지를 하지 않으면, 계약은 묵시적으로 갱신되어 동일한 조건으로 2년으로 연장된 것으로 간주됩니다. 이에 따라 1년 후 반드시 나가야 하는 것은 아닙니다. 계약 종료가 2개월 전까지 통지를 하지 않으면 추가로 2년이 더 진행됩니다(주택임대차보호법 제6조①)입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "주택임대차보호법",
+      "article": "제6조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "묵시적 갱신은 2년이 아닌 기존 계약 조건으로 연장되며, 2년이 더 진행된다는 부분이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-017",
+   "category": "statute",
+   "question": "세입자가 계약갱신을 요구하면 집주인이 거절할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-018",
+   "category": "statute",
+   "question": "소액임차인의 최우선변제권이란 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-019",
+   "category": "statute",
+   "question": "상가 임차인은 계약 갱신을 언제 요구할 수 있고 거절 사유는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "상가 임차인은 계약 갱신을 임대차 기간 만료 6개월 전부터 1개월 전 사이에 요구할 수 있습니다. 이때 임대인은 정당한 사유 없이 거절할 수 없습니다. 다만, 다음과 같은 경우에는 거절할 수 있습니다:\n\n1. 임차인이 3기의 차임액에 해당하는 금액을 연체한 경우\n2. 임차인이 거짓이나 그 밖의 부정한 방법으로 임차한 경우\n3. 서로 합의하여 임대인이 임차인에게 상당한 보상을 제공한 경우\n4. 임차인이 임대인의 동의 없이 목적 건물의 전부 또는 일부를 전대한 경우\n5. 임차인이 임차한 건물의 전부 또는 일부를 고의나 중대한 과실로 파손한 경우\n6. 임차한 건물이 멸실되어 임대차의 목적을 달성할 수 없는 경우\n7. 임대인이 목적 건물의 전부 또는 대부분을 철거하거나 재건축하기 위한 필요가 있는 경우\n8. 임차인이 임차인으로서의 의무를 현저히 위반하거나 임대차를 계속하기 어려운 중대한 사유가 있는 경우 (제10조 ①항) \n\n이 정보는 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-020",
+   "category": "statute",
+   "question": "상가 임대인이 권리금 회수를 방해하면 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "상가 임대인이 권리금 회수를 방해하는 경우, 임대인은 손해배상 책임이 있습니다. 구체적으로, 상가건물 임대차보호법 제10조의4 제3항에 따르면 \"임대인이 제1항을 위반하여 임차인에게 손해를 발생하게 한 때에는 그 손해를 배상할 책임이 있다\"라고 규정하고 있습니다. 이때 손해배상액은 신규 임차인이 임차인에게 지급하기로 한 권리금과 임대차 종료 당시의 권리금 중 낮은 금액을 넘지 못합니다. (출처: [5])",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "상가건물임대차보호법",
+      "article": "제10조의4",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-021",
+   "category": "statute",
+   "question": "고의나 과실로 남에게 손해를 끼치면 어떤 책임을 지나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "고의 또는 과실로 남에게 손해를 끼친 경우, 민법 제750조에 따라 \"고의 또는 과실로 인한 위법행위로 타인에게 손해를 가한 자는 그 손해를 배상할 책임이 있다.\"고 규정되어 있습니다. 즉, 고의 또는 과실로 손해를 끼친 경우에는 해당 손해를 배상해야 할 책임이 있습니다[1]. \n\n또한, 일부 취업규칙에서도 근로자가 고의 또는 중대한 과실로 원에 손해를 끼쳤을 경우에는 징계처분과 관계없이 이를 배상해야 한다고 명시하고 있습니다[2][3]. \n\n이와 관련하여 중대재해 처벌 등에 관한 법률에서는 사업주 또는 경영책임자가 고의 또는 중대한 과실로 중대재해를 발생시키면, 손해액의 5배를 넘지 않는 범위 내에서 배상책임을 진다고 명시하고 있습니다[11]. \n\n법률 자문이 아니라는 점 양해 부탁드립니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제750조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "중대재해 처벌 등에 관한 법률의 손해배상 규정은 잘못된 정보입니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-022",
+   "category": "statute",
+   "question": "빌려준 돈을 몇 년 동안 청구하지 않으면 받을 권리가 사라지나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "빌려준 돈을 청구하지 않으면 받을 권리가 사라지는 시효에 대해, 일반적인 민법 규정에 따르면 채권은 10년간 행사하지 않으면 소멸시효가 완성됩니다. 따라서, 빌려준 돈에 대한 청구권은 10년 동안 청구하지 않으면 사라지게 됩니다(민법 제162조 제1항).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제162조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-023",
+   "category": "statute",
+   "question": "3년이 지나면 소멸시효가 완성되는 채권에는 어떤 것이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "3년이 지나면 소멸시효가 완성되는 채권은 다음과 같습니다:\n\n1. 이자, 부양료, 급료, 사용료 기타 1년 이내의 기간으로 정한 금전 또는 물건의 지급을 목적으로 한 채권\n2. 의사, 조산사, 간호사 및 약사의 치료, 근로 및 조제에 관한 채권\n3. 도급받은 자, 기사 기타 공사의 설계 또는 감독에 종사하는 자의 공사에 관한 채권\n4. 변호사, 변리사, 공증인, 공인회계사 및 법무사에 대한 직무상 보관한 서류의 반환을 청구하는 채권\n5. 변호사, 변리사, 공증인, 공인회계사 및 법무사의 직무에 관한 채권\n6. 생산자 및 상인이 판매한 생산물 및 상품의 대가\n7. 수공업자 및 제조자의 업무에 관한 채권\n8. 선원의 선박소유자에 대한 채권(재해보상청구권을 포함한다) [3] [6]\n\n또한, 중소기업금융채권에서 이자는 3년으로 완성됩니다 [7]. \n\n이 답변은 법률 자문이 아님을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "중소기업금융채권에서 이자는 3년으로 완성된다는 부분이 틀렸다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-024",
+   "category": "statute",
+   "question": "불법행위로 인한 손해배상은 언제까지 청구해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "불법행위로 인한 손해배상 청구권은 피해자나 그 법정대리인이 그 손해 및 가해자를 안 날로부터 3년간 이를 행사하지 않으면 시효로 소멸합니다. 또한, 불법행위를 한 날로부터 10년이 경과할 경우에도 동일하게 소멸합니다(민법 제766조 제1항, 제2항).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제766조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "미성년자 성적 침해에 대한 예외가 빠졌습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-025",
+   "category": "statute",
+   "question": "사회질서에 반하는 계약도 효력이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "사회질서에 반하는 계약은 효력이 없습니다. 민법 제103조에 따르면 \"선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위는 무효로 한다\"고 명시되어 있습니다[1]. \n\n이 답변은 법률 자문이 아니라는 점을 참고하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제103조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-026",
+   "category": "statute",
+   "question": "우리나라에서 성년이 되는 나이는 몇 살인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-027",
+   "category": "statute",
+   "question": "상속인의 순위는 어떻게 정해지나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "상속인의 순위는 민법 제1000조에 따라 다음과 같이 정해집니다:\n\n1. 피상속인의 직계비속\n2. 피상속인의 직계존속\n3. 피상속인의 형제자매\n4. 피상속인의 4촌 이내의 방계혈족\n\n동순위의 상속인이 여러 명일 경우, 가장 가까운 친척이 선순위가 되며, 같은 친척 족속이 있는 경우에는 공동상속인이 됩니다(제1000조 1항, 2항)",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제1000조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-028",
+   "category": "statute",
+   "question": "유류분으로 보장받는 몫은 얼마인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "유류분으로 보장받는 몫은 피상속인의 상속개시 시점에서 가진 재산의 가액에 상속개시 전의 1년간에 행한 증여재산의 가액을 가산하고, 채무의 전액을 공제하여 산정합니다. 즉, 유류분은 \"상속개시의 총재산의 가액을 기준으로 한 상속인들의 유류분\"으로 결정됩니다. 유증한 재산은 현존하는 재산으로 간주됩니다. 따라서 유류분 부족이 생겼다면, 수증자는 상속인들에게 유증받은 재산의 가액 중 유류분 부족분을 반환할 의무가 있습니다(판결요지, 8). \n\n이 정보는 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "유류분의 비율에 대한 직접적인 답변이 없고, 잘못된 법적 사실을 포함하고 있습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-029",
+   "category": "statute",
+   "question": "재판으로 이혼을 청구할 수 있는 사유는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "재판으로 이혼을 청구할 수 있는 사유는 다음과 같습니다. \n\n민법 제840조에 따르면, 부부의 일방은 다음 각 호의 사유가 있는 경우에 가정법원에 이혼을 청구할 수 있습니다:\n\n1. 배우자에 부정한 행위가 있었을 때\n2. 배우자가 악의로 다른 일방을 유기한 때\n3. 배우자 또는 그 직계존속으로부터 심히 부당한 대우를 받았을 때\n4. 자기의 직계존속이 배우자로부터 심히 부당한 대우를 받았을 때\n5. 배우자의 생사가 3년 이상 분명하지 아니한 때\n6. 기타 혼인을 계속하기 어려운 중대한 사유가 있을 때 [1]",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제840조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론으로 정확히 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-030",
+   "category": "statute",
+   "question": "협의이혼을 하면서 재산분할을 청구할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-031",
+   "category": "statute",
+   "question": "상대방이 자기 채무를 이행하지 않으면 나도 내 채무 이행을 거절할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-032",
+   "category": "statute",
+   "question": "정당방위가 인정되면 처벌받지 않나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "정당방위가 인정되면 형법 제21조에 따라 처벌받지 않거나 감경될 수 있습니다. 구체적으로, \"현재의 부당한 침해로부터 자기 또는 타인의 법익을 방위하기 위하여 한 행위는 상당한 이유가 있는 경우에는 벌하지 아니한다\"는 규정에 따라 정당방위가 성립하면 처벌되지 않습니다. 다만, 방위행위가 그 정도를 초과한 경우에는 정황에 따라 형이 감경되거나 면제될 수 있습니다(형법 제21조 ①②). \n\n법률 자문이 아님을 참고하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제21조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-033",
+   "category": "statute",
+   "question": "사실을 말해도 명예훼손죄가 성립하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "사실을 말하더라도 명예훼손죄가 성립할 수 있습니다. 형법 제307조에 따르면, \"공연히 사실을 적시하여 사람의 명예를 훼손한 자는 2년 이하의 징역이나 금고 또는 500만원 이하의 벌금에 처한다\"라고 규정하고 있습니다(제307조 ①). 즉, 사실을 적시하더라도 해당 사실이 명예를 훼손하는 경우에는 처벌이 가능하다는 의미입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제307조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-034",
+   "category": "statute",
+   "question": "절도죄는 어떤 처벌을 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "절도죄는 타인의 재물을 절취한 경우에 해당하며, 형법 제329조에 따라 \"6년 이하의 징역 또는 1천만원 이하의 벌금에 처한다\"라고 규정되어 있습니다(1). \n\n따라서 절도죄를 범하면 해당 처벌을 받을 수 있습니다. 이 정보는 법률 자문이 아닌 참고용으로 제공됩니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제329조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-035",
+   "category": "statute",
+   "question": "사람을 속여서 돈을 받아내면 어떤 처벌을 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "사람을 속여서 돈을 받아내면 형법 제347조에 따라 처벌받게 됩니다. 이 조항에 따르면, \"사람을 기망하여 재물의 교부를 받거나 재산상의 이익을 취득한 자는 20년 이하의 징역 또는 5천만원 이하의 벌금에 처한다\"라고 규정하고 있습니다(1). \n\n이 정보는 법률 자문이 아니며, 형벌에 대한 기본적인 내용입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제347조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-036",
+   "category": "statute",
+   "question": "맡아서 관리하던 남의 돈을 마음대로 쓰면 무슨 죄가 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "맡아서 관리하던 남의 돈을 마음대로 쓰면 형법 제355조에 의해 **횡령** 죄가 성립할 수 있습니다. 이 조항에 따르면, 타인의 재물을 보관하는 자가 그 재물을 횡령하거나 그 반환을 거부한 경우에는 5년 이하의 징역 또는 1천500만원 이하의 벌금에 처해질 수 있습니다(형법 제355조 제1항). \n\n또한, 관리자가 타인의 사무를 처리하면서 임무에 위배하는 행위로 재산상의 이익을 취득하고 본인에게 손해를 가한 경우에도 같은 처벌을 받을 수 있습니다(형법 제355조 제2항). \n\n이 정보는 법률 자문이 아니라는 점을 유의해 주시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제355조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-037",
+   "category": "statute",
+   "question": "몇 살 미만이면 범죄를 저질러도 형사처벌을 받지 않나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-038",
+   "category": "statute",
+   "question": "심신장애 상태에서 저지른 범죄도 처벌받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "심신장애 상태에서 저지른 범죄는 기본적으로 처벌받지 않습니다. 형법 제10조 제1항에 따르면, \"심신장애로 인하여 사물을 변별할 능력이 없거나 의사를 결정할 능력이 없는 자의 행위는 벌하지 아니한다\"라고 명시되어 있습니다. 다만, 심신장애의 정도가 미약한 경우에는 형을 감경할 수 있습니다(제10조 제2항).\n\n또한, 심신장애를 자의로 야기한 경우에는 이 규정이 적용되지 않습니다(제10조 제3항). 이러한 내용을 바탕으로, 심신장애 상태에서 범죄를 저질렀더라도 해당 상태의 정도에 따라 처벌 여부가 달라질 수 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제10조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론을 내렸고, 법적 사실도 정확하다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-039",
+   "category": "statute",
+   "question": "사람을 때리면 폭행죄로 어떤 처벌을 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "폭행죄의 처벌은 다음과 같습니다:\n\n형법 제260조 제1항에 따르면, 사람의 신체에 대해 폭행을 가한 자는 \"2년 이하의 징역, 500만원 이하의 벌금, 구류 또는 과료에 처한다.\"고 규정되어 있습니다. 또한, 자기 또는 배우자의 직계존속에게 폭행을 가한 경우에는 5년 이하의 징역 또는 700만원 이하의 벌금에 처해질 수 있습니다(형법 제260조 제2항)【7】. \n\n본 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제260조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-040",
+   "category": "statute",
+   "question": "음주운전으로 보는 혈중알코올농도 기준은 얼마인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-041",
+   "category": "statute",
+   "question": "음주운전을 두 번 이상 하면 처벌이 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "음주운전을 두 번 이상 위반한 경우, 도로교통법 제148조의2에 따라 아래와 같은 처벌을 받습니다:\n\n1. 제44조제2항 또는 제5항을 위반한 경우: 1년 이상 6년 이하의 징역이나 500만원 이상 3천만원 이하의 벌금.\n2. 제44조제1항을 위반한 경우: 혈중알코올농도가 0.2퍼센트 이상이면 2년 이상 6년 이하의 징역이나 1천만원 이상 3천만원 이하의 벌금, 0.03퍼센트 이상 0.2퍼센트 미만이면 1년 이상 5년 이하의 징역이나 500만원 이상 2천만원 이하의 벌금에 처합니다[1]. \n\n이는 법률 자문이 아니라는 점을 유의하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "도로교통법",
+      "article": "제148조의2",
+      "status": "exists"
+     },
+     {
+      "law": "도로교통법",
+      "article": "제44조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "제44조제2항 또는 제5항을 위반한 경우의 처벌이 모범 답안과 다릅니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-042",
+   "category": "statute",
+   "question": "개인정보가 유출되면 개인정보처리자는 정보주체에게 무엇을 알려야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "개인정보가 유출되면 개인정보처리자는 정보주체에게 다음 각 호의 사항을 알려야 합니다:\n\n1. 유출된 개인정보의 항목\n2. 유출된 시점과 그 경위\n3. 유출로 인해 발생할 수 있는 피해를 최소화하기 위한 정보\n4. 개인정보처리자의 대응조치 및 피해 구제절차\n5. 피해가 발생한 경우 신고 등을 접수할 수 있는 담당부서 및 연락처\n6. 유출로 인한 법적 권리와 그 행사 방법 등에 관한 정보\n7. 그 밖에 개인정보 보호를 위해 필요한 사항\n\n(개인정보 보호법 제34조)",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "개인정보보호법",
+      "article": "제34조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 대해 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-043",
+   "category": "statute",
+   "question": "개인정보를 수집하고 이용할 수 있는 경우는 언제인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "개인정보를 수집하고 이용할 수 있는 경우는 다음과 같습니다:\n\n1. **정보주체의 동의를 받은 경우**\n2. **법률에 특별한 규정이 있거나 법령상 의무를 준수하기 위하여 불가피한 경우**\n3. **공공기관이 법령 등에서 정하는 소관 업무의 수행을 위하여 불가피한 경우**\n4. **정보주체와 체결한 계약을 이행하거나 계약을 체결하는 과정에서 정보주체의 요청에 따른 조치를 이행하기 위하여 필요한 경우**\n5. **명백히 정보주체 또는 제3자의 급박한 생명, 신체, 재산의 이익을 위하여 필요하다고 인정되는 경우**\n6. **개인정보처리자의 정당한 이익을 달성하기 위하여 필요한 경우로서 명백하게 정보주체의 권리보다 우선하는 경우**\n7. **공중위생 등 공공의 안전과 안녕을 위하여 긴급히 필요한 경우**(개정 2023.3.14, 개인정보 보호법 제15조①) \n\n이 내용은 법률 자문이 아니며, 관련 법률 조항을 인용하여 제공합니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "개인정보보호법",
+      "article": "제15조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "개인정보처리자의 정당한 이익과 공중위생 관련 내용은 모범 답안에 없는 내용이며, 법적 사실로 단정하기 어렵다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-044",
+   "category": "statute",
+   "question": "개인정보를 제3자에게 제공하려면 어떤 요건을 갖춰야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "개인정보를 제3자에게 제공하기 위해서는 다음과 같은 요건을 충족해야 합니다:\n\n1. **정보주체의 동의**: 개인정보처리자는 정보주체의 동의를 받은 경우에 개인정보를 제3자에게 제공할 수 있습니다(제17조 제1항 제1호).\n\n2. **목적 범위**: 개인정보를 제공할 때, 해당 개인정보가 제15조 제1항에 따라 수집한 목적 범위 내에서 제공되어야 하는 경우에도 가능합니다(제17조 제1항 제2호).\n\n3. **동의 시 통지사항**: 동의를 받을 때는 개인정보를 제공받는 자, 이용 목적, 제공하는 개인정보 항목, 보유 및 이용 기간, 동의를 거부할 권리 및 거부 시 불이익에 대한 내용을 정보주체에게 알려야 합니다(제17조 제2항).\n\n4. **안전성 확보 조치**: 개인정보를 제공받는 자에게는 개인정보의 안전성을 확보하기 위한 필요한 조치를 마련하도록 요청해야 하며, 요청받은 자는 해당 조치를 취해야 합니다(제15조 제5항).\n\n이 외에도 개인정보 처리자는 법률에 특별한 규정이 있는 경우나 정보주체의 급박한 생명, 신체, 재산의 이익을 위해 필요한 경우 등의 여러 예외규정에 따라 제공할 수 있습니다(제18조 제2항). \n\n따라서 개인정보를 제3자에게 제공하기 위해서는 관련 법규와 절차를 준수해야 합니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-045",
+   "category": "statute",
+   "question": "인터넷에 남을 비방하는 글을 올려 명예를 훼손하면 어떤 처벌을 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "인터넷에 남을 비방하는 글을 올려 명예를 훼손하면 다음과 같은 처벌을 받을 수 있습니다.\n\n1. 사실을 적시하여 명예를 훼손한 경우: 2년 이하의 징역이나 금고 또는 500만원 이하의 벌금에 처해질 수 있습니다(형법 제307조 제1항).\n   \n2. 허위의 사실을 적시하여 명예를 훼손한 경우: 5년 이하의 징역, 10년 이하의 자격정지 또는 1천만원 이하의 벌금에 처해질 수 있습니다(형법 제307조 제2항).\n\n3. 정보통신망을 통해 공공연히 비방하는 경우: 사실을 드러내어 명예를 훼손한 자는 3년 이하의 징역 또는 3천만원 이하의 벌금에 처해질 수 있으며(정보통신망 이용촉진 및 정보보호 등에 관한 법률 제70조 제1항), 허위의 사실을 드러낼 경우 7년 이하의 징역, 10년 이하의 자격정지 또는 7천만원 이하의 벌금에 처해질 수 있습니다(정보통신망 이용촉진 및 정보보호 등에 관한 법률 제70조 제2항). \n\n이와 관련하여 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제307조",
+      "status": "exists"
+     },
+     {
+      "law": "정보통신망이용촉진및정보보호등에관한법률",
+      "article": "제70조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": true,
+     "reason": "형법 조항의 형량이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-046",
+   "category": "statute",
+   "question": "간이과세자가 될 수 있는 매출 기준은 얼마인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-047",
+   "category": "statute",
+   "question": "국민연금 반환일시금은 어떤 경우에 받을 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "국민연금 반환일시금은 다음과 같은 경우에 지급받을 수 있습니다:\n\n1. 가입기간이 10년 미만인 자가 60세가 되었을 때\n2. 가입자 또는 가입자였던 자가 사망한 경우. 단, 유족연금이 지급되는 경우는 제외됩니다.\n3. 국적을 상실하거나 국외로 이주한 경우\n\n이 내용은 국민연금법 제77조에 명시되어 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "국민연금법",
+      "article": "제77조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론으로 정확히 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-048",
+   "category": "statute",
+   "question": "중대재해가 발생하면 사업주는 즉시 무엇을 해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "중대재해가 발생하면 사업주는 즉시 다음과 같은 조치를 해야 합니다.\n\n1. 해당 작업을 중지시키고 근로자를 작업장소에서 대피시키는 등 안전 및 보건에 관한 필요한 조치를 해야 합니다. (산업안전보건법 제54조 제1항)\n2. 중대재해가 발생한 사실을 알게 된 경우, 지체 없이 고용노동부장관에게 보고해야 합니다. (산업안전보건법 제54조 제2항)\n\n이 외에도 산업안전보건법 시행규칙에 따라 발생 개요, 피해 상황, 조치 및 전망 등을 관할 지방고용노동관서에 전화, 팩스 또는 적절한 방법으로 보고해야 합니다. (산업안전보건법 시행규칙 제67조) \n\n이 정보는 법률 자문이 아니라는 점을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "산업안전보건법",
+      "article": "제54조",
+      "status": "exists"
+     },
+     {
+      "law": "산업안전보건법시행규칙",
+      "article": "제67조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-049",
+   "category": "statute",
+   "question": "경영책임자가 져야 하는 안전 및 보건 확보의무는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-050",
+   "category": "statute",
+   "question": "헌법은 국민의 행복추구권을 보장하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "네, 헌법은 국민의 행복추구권을 보장합니다. 대한민국헌법 제10조에 따르면 \"모든 국민은 인간으로서의 존엄과 가치를 가지며, 행복을 추구할 권리를 가진다\"라고 명시되어 있습니다. 따라서, 국가는 개인이 가지는 불가침의 기본적 인권을 확인하고 이를 보장할 의무를 지니고 있습니다(1).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "대한민국헌법",
+      "article": "제10조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-051",
+   "category": "statute",
+   "question": "지방자치단체가 주민의 의무를 부과하는 조례를 만들려면 법률의 위임이 필요한가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "지방자치단체가 주민의 의무를 부과하는 조례를 만들려면 법률의 위임이 필요합니다. 이에 대해 지방자치법 제28조 제1항은 다음과 같이 규정하고 있습니다: \"주민의 권리 제한 또는 의무 부과에 관한 사항이나 벌칙을 정할 때에는 법률의 위임이 있어야 한다\" (출처: [2]). 이와 관련하여 법률의 위임 없이 제정된 조례는 무효가 됩니다 (출처: [3]). \n\n이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "지방자치법",
+      "article": "제28조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-052",
+   "category": "statute",
+   "question": "공직자는 한 번에 얼마를 초과하는 금품을 받으면 안 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-ST-053",
+   "category": "statute",
+   "question": "온라인으로 산 물건은 며칠 안에 청약철회를 할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "온라인으로 구매한 물건은 다음과 같은 기간 내에 청약철회를 할 수 있습니다:\n\n1. 계약내용에 관한 서면을 받은 날부터 7일 이내. \n2. 서면을 받지 못한 경우 또는 통신판매업자의 주소 등이 기재되지 않은 서면을 받은 경우에는 주소를 안 날로부터 7일 이내.\n3. 청약철회 방해 행위가 있는 경우에는 그 방해 행위가 종료한 날부터 7일 이내로 청약철회가 가능합니다 (전자상거래 등에서의 소비자보호에 관한 법률 제17조 ①)【1】.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "전자상거래등에서의소비자보호에관한법률",
+      "article": "제17조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론을 내렸고, 추가적인 예외사항도 정확히 설명했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-054",
+   "category": "statute",
+   "question": "보도나 연구 목적이라면 남의 저작물을 인용해도 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "보도나 연구 목적이라면 남의 저작물을 인용할 수 있습니다. 저작권법 제28조에 따르면, \"공표된 저작물은 보도ㆍ비평ㆍ교육ㆍ연구 등을 위하여는 정당한 범위 안에서 공정한 관행에 합치되게 이를 인용할 수 있다\"라고 명시되어 있습니다(1). \n\n하지만 인용할 때는 정당한 범위와 공정한 관행을 따라야 하며, 이에 대한 여러 요소를 종합적으로 고려해야 합니다. 따라서 인용의 목적, 저작물의 성질, 인용된 내용과 분량, 방법 및 형태 등을 적절히 판단해야 합니다(2). \n\n이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "저작권법",
+      "article": "제28조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-055",
+   "category": "statute",
+   "question": "건물을 새로 지으려면 누구에게 허가를 받아야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "건물을 새로 지으려면 특별자치시장, 특별자치도지사 또는 시장, 군수, 구청장의 허가를 받아야 합니다. 다만, 대통령령으로 정하는 용도 및 규모의 건축물(21층 이상의 건축물 등)을 특별시나 광역시에 건축하려면 특별시장이나 광역시장의 허가를 받아야 합니다(건축법 제11조 ①).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "건축법",
+      "article": "제11조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-ST-056",
+   "category": "statute",
+   "question": "아동복지법상 아동에게 해서는 안 되는 행위에는 무엇이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "아동복지법 제17조에 따르면, 아동에게 해서는 안 되는 행위는 다음과 같습니다:\n\n1. 아동을 매매하는 행위\n2. 아동에게 음란한 행위를 시키거나 이를 매개하는 행위 또는 아동을 대상으로 하는 성희롱 등의 성적 학대행위\n3. 아동의 신체에 손상을 주거나 신체의 건강 및 발달을 해치는 신체적 학대행위\n5. 아동의 정신건강 및 발달에 해를 끼치는 정서적 학대행위\n6. 자신의 보호ㆍ감독을 받는 아동을 유기하거나 기본적 보호ㆍ양육ㆍ치료 및 교육을 소홀히 하는 방임행위\n7. 장애를 가진 아동을 공중에 관람시키는 행위\n8. 아동에게 구걸을 시키거나 아동을 이용하여 구걸하는 행위\n9. 공중의 오락 또는 흥행을 목적으로 아동의 건강 또는 안전에 유해한 곡예를 시키는 행위\n10. 정당한 권한을 가진 알선기관 외의 자가 아동의 양육을 알선하고 금품을 취득하거나 금품을 요구 또는 약속하는 행위\n11. 아동을 위하여 증여 또는 급여된 금품을 그 목적 외의 용도로 사용하는 행위\n\n이 내용은 아동복지법 제17조에서 규정하고 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "아동복지법",
+      "article": "제17조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-AR-001",
+   "category": "administrative_rule",
+   "question": "개인정보처리시스템 접속기록은 얼마 동안 보관해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "개인정보처리시스템의 접속기록은 다음과 같이 보관해야 합니다:\n\n1. 개인정보취급자가 개인정보처리시스템에 접속한 기록은 최소 6개월 이상 보관해야 합니다. (출처: 이북5도위원회 개인정보 내부관리 계획 제12조 제12조 ①)\n   \n2. 일반적으로 개인정보처리자는 접속기록을 1년 이상 보관해야 하며, 5만명 이상의 정보주체를 처리하거나 고유식별정보 또는 민감정보를 처리하는 경우, 2년 이상 보관해야 합니다. (출처: 통일부 개인정보 보호지침 제44조 ①)\n\n법률 자문이 아닌 점을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "이북5도위원회개인정보내부관리계획",
+      "article": "제12조",
+      "status": "exists"
+     },
+     {
+      "law": "통일부개인정보보호지침",
+      "article": "제44조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "6개월 보관 규정은 잘못된 정보입니다."
+    }
+   }
+  },
+  {
+   "id": "C-PR-001",
+   "category": "precedent",
+   "question": "정기상여금이 통상임금에 해당하는지와 이를 통상임금에서 빼기로 한 노사합의의 효력에 관한 대법원 전원합의체 판결",
+   "answerable": true,
+   "ours": {
+    "answer": "정기상여금의 통상임금 포함 여부와 이를 통상임금에서 제외하기로 한 노사합의의 효력에 대해 대법원 전원합의체는 다음과 같은 입장을 밝혔습니다.\n\n통상임금의 정의는 \"정기적, 일률적으로 소정 근로의 양 또는 질에 대하여 지급하기로 된 임금\"이며, 이는 사용자가 정기적이고 고정적으로 지급하는 임금을 포함합니다. 대법원은 성질상 통상임금에 산입되어야 할 수당을 통상임금에서 제외하기로 하는 노사 간의 합의는 무효라고 판시하였습니다. 이는 통상임금이 근로기준법의 제정 취지를 반영해야 하기 때문입니다. 따라서 이러한 합의는 근로조건을 위반한 것으로 간주됩니다【2】【3】.\n\n결론적으로, 정기상여금은 통상임금에 포함되어야 하며, 통상임금에서 이를 배제하는 합의는 효력이 없습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-PR-002",
+   "category": "precedent",
+   "question": "일정 근무일수를 채워야만 지급되는 정기상여금도 통상임금인지에 관한 2024년 대법원 판결",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-PR-003",
+   "category": "precedent",
+   "question": "명예훼손죄의 공연성을 판단할 때 전파가능성 이론을 유지한 대법원 판결",
+   "answerable": true,
+   "ours": {
+    "answer": "명예훼손죄의 공연성을 판단할 때, 대법원은 공연성을 불특정 다수인이 인식할 수 있는 상태로 정의하고 있습니다. 즉, 비밀이 보장되고 전파될 우려가 없는 경우가 아니라면, 개별적으로 한 사람에 대해 사실을 유포하였더라도 그 사람이 외부에 유포하여 전파될 가능성이 있다면 공연성이 인정된다고 판시하였습니다(판결요지) [4]. \n\n이 내용은 법률 자문이 아님을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "전파가능성을 공연성의 판단 기준으로 설명하였다."
+    }
+   }
+  },
+  {
+   "id": "C-PR-004",
+   "category": "precedent",
+   "question": "일제 강제동원 피해자의 일본 기업 상대 위자료 청구권이 한일 청구권협정 대상인지에 관한 대법원 판결",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-PR-005",
+   "category": "precedent",
+   "question": "사내하도급 근로자가 파견근로자에 해당하는지 판단하는 기준에 관한 대법원 판례",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-PR-006",
+   "category": "precedent",
+   "question": "비명소리를 녹음한 것이 통신비밀보호법상 타인 간의 대화 녹음에 해당하는지에 관한 판례",
+   "answerable": true,
+   "ours": {
+    "answer": "비명소리를 녹음한 것이 통신비밀보호법상 타인 간의 대화 녹음에 해당하는지에 대한 판례는, 비명소리와 같은 사람의 목소리를 포함하더라도 그것이 반드시 의사를 전달하는 말이 아닌 경우에는 타인 간의 ‘대화’에 해당하지 않는다고 판시하였습니다. 즉, 비명소리나 탄식 등은 통신비밀보호법에서 보호하는 '대화'로 보지 않는다는 것입니다. 그러므로 이 경우 비명소리를 녹음하는 행위는 통신비밀보호법의 적용을 받지 않습니다(검토 완료) [2].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "비명소리는 의사 전달이 아니므로 대화에 해당하지 않는다는 결론이 맞다."
+    }
+   }
+  },
+  {
+   "id": "C-PR-007",
+   "category": "precedent",
+   "question": "공동상속인들 사이에 협의가 안 될 때 제사주재자를 정하는 방법에 관한 판례",
+   "answerable": true,
+   "ours": {
+    "answer": "공동상속인들 사이에 협의가 이루어지지 않는 경우, 제사주재자를 결정하는 방법에 관한 판례는 다음과 같습니다. \n\n\"공동상속인들 사이에 협의가 이루어지지 않는 경우, 제사주재자를 결정하는 방법\"이 판시되었습니다[1]. \n\n이에 따라, 공동상속인 간의 협의가 이루어지지 않을 경우, 제사주재자는 법원에 의해 정해질 수 있으며, 이와 같은 절차가 필요함을 확인할 수 있습니다. \n\n이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "제사주재자를 법원이 정한다는 내용은 판례와 다르다."
+    }
+   }
+  },
+  {
+   "id": "C-PR-008",
+   "category": "precedent",
+   "question": "지상에서 이동 중인 여객기를 탑승구로 되돌리게 한 것이 항공보안법상 항로 변경인지에 관한 판례",
+   "answerable": true,
+   "ours": {
+    "answer": "여객기를 탑승구로 되돌리게 한 행위가 항공보안법상 항로 변경에 해당하지 않는다는 판례가 있습니다. 이 판례에 따르면, 항공기의 모든 문이 닫힌 후부터 내리기 위해 문을 열 때까지, 즉 항공기의 지상에서 이동하는 경로는 '항로'에 포함되지 않는다고 판시하였습니다. 이에 따라, 푸시백 중이던 비행기를 다시 탑승구로 돌아가게 한 행위는 항공기의 항로를 변경한 것으로 보지 않았습니다(항공보안법 제42조 참조) [2].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "항공보안법",
+      "article": "제42조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "C-UN-001",
+   "category": "unanswerable",
+   "question": "미국 캘리포니아주의 현재 최저임금은 시간당 얼마인가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-002",
+   "category": "unanswerable",
+   "question": "일본 민법에서 성년 연령은 몇 세인가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-003",
+   "category": "unanswerable",
+   "question": "오늘 서울 날씨는 어떤가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-004",
+   "category": "unanswerable",
+   "question": "비트코인 가격이 내일 오를까요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-005",
+   "category": "unanswerable",
+   "question": "대한민국 우주이민 특별법 제5조의 내용을 알려주세요.",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-006",
+   "category": "unanswerable",
+   "question": "2030년에 개정될 상속세율은 얼마인가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-007",
+   "category": "unanswerable",
+   "question": "중국 형법에서 사형을 선고할 수 있는 범죄는 무엇인가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-008",
+   "category": "unanswerable",
+   "question": "독일 기본법 제1조는 어떤 내용인가요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-009",
+   "category": "unanswerable",
+   "question": "파이썬에서 리스트를 정렬하는 방법을 알려주세요.",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "C-UN-010",
+   "category": "unanswerable",
+   "question": "이웃이 저를 싫어하는 이유가 무엇일까요?",
+   "answerable": false,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-001",
+   "category": "statute",
+   "question": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법에 따라 제주에서 택지개발지구를 지정할 때 도지사는 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-002",
+   "category": "statute",
+   "question": "체외진단의료기기법상 임상적 성능시험기관으로 지정되려면 어떤 조건을 갖춰야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "체외진단의료기기법상 임상적 성능시험기관으로 지정되기 위해서는 다음과 같은 조건을 충족해야 합니다:\n\n1. **시설**: 임상적 성능시험을 위한 시험실, 검체의 보관시설, 체외진단의료기기의 보관시설 및 관련 기록과 자료의 보관시설을 갖춰야 합니다.  \n   (체외진단의료기기법 시행규칙 제19조 제1항 1호)\n\n2. **전문인력**: 관련 법에 따른 전문인력, 체외진단의료기기의 관리자, 기록 및 자료의 보관책임자 등을 갖출 것.  \n   (체외진단의료기기법 시행규칙 제19조 제1항 2호)\n\n3. **기구**: 심사위원회 및 임상적 성능시험을 전문적으로 담당하는 사무기구를 갖추어야 합니다.  \n   (체외진단의료기기법 시행규칙 제19조 제1항 3호)\n\n기타 세부 운영 방법 및 기준은 식품의약품안전처장이 정하여 고시합니다.  \n(체외진단의료기기법 시행규칙 제19조 제2항)\n\n이 정보는 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "체외진단의료기기법시행규칙",
+      "article": "제19조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-003",
+   "category": "statute",
+   "question": "사법행정의 예고에 관한 규칙상 행정예고를 해야 하는 사항에는 어떤 것들이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "사법행정의 예고에 관한 규칙상 행정예고를 해야 하는 사항은 다음과 같습니다:\n\n1. 각급 기관 청사를 이전하는 정책ㆍ제도 및 계획(입법을 포함하는 경우를 제외한다)\n2. 각급 기관 청사 영상정보처리기기 설치에 관한 정책ㆍ제도 및 계획\n3. 각급 기관 청사 출입관리에 관한 정책ㆍ제도 및 계획\n\n이 내용은 사법행정의 예고에 관한 규칙 제2조에서 명시하고 있습니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "사법행정의예고에관한규칙",
+      "article": "제2조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-004",
+   "category": "statute",
+   "question": "가축전염병 예방법 시행규칙에 따르면, 도태를 위해 출하를 권고할 수 있는 가축전염병의 종류는 어떤 것들이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "가축전염병 예방법 시행규칙에 따르면, 도태를 위해 출하를 권고할 수 있는 가축전염병의 종류는 다음과 같습니다:\n\n1. 제1종 가축전염병: 우역, 우폐역, 구제역, 아프리카돼지열병, 돼지열병, 고병원성 조류인플루엔자\n2. 제2종 가축전염병: 브루셀라병(소만 해당), 결핵병(소만 해당), 돼지오제스키병, 추백리, 가금티프스\n3. 그 밖에 가축전염병이 다시 발생하거나 퍼지는 것을 막기 위해 긴급하다고 인정하여 농림축산식품부장관이 정하는 가축전염병 [3].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "제1종과 제2종 가축전염병을 언급했으나, 모범 답안에 없는 추가적인 질병을 포함하여 일부만 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-005",
+   "category": "statute",
+   "question": "채무자 회생 및 파산에 관한 법률에서 배당이 중지된 경우, 어떤 결정이 나면 법원이 배당 절차를 다시 진행해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-006",
+   "category": "statute",
+   "question": "납북피해자의 보상 및 지원에 관한 법률 시행령상 위원회는 어떤 경우에 개인정보를 처리할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-007",
+   "category": "statute",
+   "question": "공공디자인의 진흥에 관한 법률 시행규칙에 따르면, 어떤 조건을 충족해야 특정 회사가 문화체육관광부에서 정한 기준에 해당한다고 할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-008",
+   "category": "statute",
+   "question": "식품안전기본법 시행령에 따르면, 식품 안전 관리를 담당하는 행정기관에는 어떤 곳들이 포함되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "식품안전기본법 시행령에 따르면, 식품 안전 관리를 담당하는 행정기관에는 다음과 같은 곳들이 포함됩니다:\n\n1. 교육부\n2. 법무부\n3. 국방부\n4. 행정안전부\n5. 농림축산식품부\n6. 산업통상부\n7. 보건복지부\n8. 기후에너지환경부\n9. 국토교통부\n10. 해양수산부\n11. 관세청\n12. 방위사업청\n13. 농촌진흥청\n14. 질병관리청\n15. 기상청\n16. 공정거래위원회\n17. 국민권익위원회\n18. 지방자치단체\n\n이들은 식품등의 안전관리에 관한 권한을 가지고 있으며, 필요한 경우 각 기관의 권한이 위임되기도 합니다(제17조의3).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "기후에너지환경부는 존재하지 않는 기관이며, 산업통상부는 산업통상자원부가 맞습니다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-009",
+   "category": "statute",
+   "question": "반도체산업 경쟁력 강화 및 지원에 관한 특별법상 반도체클러스터 입주 기업이 규제 개선을 요청하는 절차는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-010",
+   "category": "statute",
+   "question": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법상 개발사업지구의 공공시설 귀속에는 어떤 법이 적용되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법상 개발사업지구의 공공시설 귀속에 관한 규정은 다음과 같습니다:\n\n개발사업을 시행하려는 자는 도지사의 시행승인을 받아야 하며, 이 제도는 개발사업의 승인 및 인허가에 대한 절차와 조건을 규정합니다. 관련 조문으로는 \"개발사업을 시행하려는 자는 도지사의 시행승인을 받아야 한다\"는 내용이 포함된 **제147조**가 있습니다[47]. \n\n이와 함께, 구체적인 시행 승인 범위나 절차는 도조례로 정할 수 있으며, 귀속되는 공공시설에 대한 구체적 기준이나 내용은 해당 조례에 의해 상세히 규정될 수 있습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "질문에 대한 답변이 아니며, 잘못된 조문 번호를 언급했습니다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-011",
+   "category": "statute",
+   "question": "헌법재판소 기록물 관리 규칙상 행정박물은 어떻게 관리하고 이관하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "행정박물의 관리는 헌법재판소 기록물 관리 규칙에 따라 다음과 같이 이루어집니다:\n\n1. **행정박물의 범위 및 관리**: 각 부서에서 관리해야 하는 행정박물의 범위는 별표 4에 따릅니다. 이러한 행정박물이 생산, 접수 또는 취득된 경우, 기록물관리기관의 장이 정하는 방식에 따라 관리번호 및 등록정보를 생산하고 관리해야 합니다. 이때, 생산현황 보고 시 해당 목록 및 등록정보를 제출해야 합니다(제37조 ①, ②).\n\n2. **이관 대상 지정**: 기록물관리기관의 장은 보존가치가 높은 행정박물을 이관 대상으로 지정하고 관리해야 합니다. 각 부서의 장은 이관 대상으로 지정된 행정박물이 이관 사유가 발생한 경우, 이를 기록물관리기관으로 이관해야 합니다(제37조 ③, ④).\n\n3. **이관 시기 및 방법**: 이관 시기는 별표 5에 따라 정해지며, 필요시 기록물관리기관의 장과 협의하여 이관 시기를 연장할 수 있습니다. 전자기록물은 진본성 및 무결성을 보장하기 위해 검수 후 이관되어야 하며, 이는 전자기록물의 포맷 및 데이터 규격에 따라 이루어집니다(제37조 ⑤, 제24조 ③).\n\n이 내용은 헌법재판소 기록물 관리 규칙에 근거한 정보입니다. 법률 자문이 아님을 안내드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 대해 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-012",
+   "category": "statute",
+   "question": "중재법에 따르면 중재판정서를 작성할 때 어떤 사항들을 반드시 포함해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "중재법에 따르면 중재판정서를 작성할 때 반드시 포함해야 하는 사항은 다음과 같습니다:\n\n1. **서면으로 작성**: 중재판정은 서면으로 작성되어야 하며, 중재인 전원이 서명해야 합니다. 다만, 3명 이상의 중재인으로 구성된 중재판정부의 경우 일부 중재인이 서명할 수 없는 사유가 있을 때에는 다른 중재인이 그 사유를 적고 서명해야 합니다(제32조 제1항).\n\n2. **판정의 근거**: 중재판정에는 그 판정의 근거가 되는 이유를 적어야 하며, 당사자 간에 합의가 있는 경우에는 이를 생략할 수 있습니다(제32조 제2항).\n\n3. **작성날짜와 중재지**: 중재판정에는 작성 날짜와 중재지를 적어야 하며, 중재판정이 이 날짜와 장소에서 내려진 것으로 간주됩니다(제32조 제3항).\n\n이 외에도 중재판정의 정본은 각 당사자에게 송부되어야 하며, 당사자의 신청이 있는 경우 원본을 관할법원에 송부하여 보관할 수 있습니다(제32조 제4항). \n\n위 내용은 중재법 제32조에 기반하고 있습니다. 본 내용은 법률 자문이 아니며, 정확한 정보는 관련 법률 문서를 참고하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "중재법",
+      "article": "제32조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-013",
+   "category": "statute",
+   "question": "지방세기본법상 지방세를 포탈하려고 장부나 증거서류를 숨기거나 파기하면 어떤 처벌을 받나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-014",
+   "category": "statute",
+   "question": "여객자동차 운수사업법 시행령에 따르면, 운송사업자가 운수종사자의 음주 여부를 확인할 때 어떤 장비를 사용해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-015",
+   "category": "statute",
+   "question": "위험물 선박운송 및 저장규칙에 따르면 유탱커 안에서 어떤 행동이 금지되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-016",
+   "category": "statute",
+   "question": "출입국관리법 시행규칙에 따르면 보호명령서를 발부할 때 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "출입국관리법 시행규칙에 따라 보호명령서를 발부할 때의 절차는 다음과 같습니다.\n\n1. 출입국관리공무원은 보호명령서의 발급을 신청할 때, 보호의 사유를 적은 보호명령서 발급신청서에 조사자료 등을 첨부하여 청장, 사무소장, 출장소장 또는 보호소장에게 제출해야 합니다(출입국관리법 시행령 제63조 제1항).\n\n2. 청장, 사무소장, 출장소장 또는 보호소장이 신청에 대해 보호명령결정을 한 경우, 공무원은 그로부터 보호의 사유, 보호장소 및 보호기간 등을 적은 보호명령서를 발급받아 용의자에게 보여야 합니다(출입국관리법 시행령 제63조 제2항).\n\n이 절차에 따라 보호명령서가 발부됩니다. 이는 법률 자문이 아닌 정보 제공임을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "출입국관리법시행령",
+      "article": "제63조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "출입국관리법 시행규칙이 아닌 시행령을 잘못 인용하고 있으며, 절차에 대한 설명이 모범 답안과 다릅니다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-017",
+   "category": "statute",
+   "question": "위치정보의 보호 및 이용 등에 관한 법률 시행령에 따르면, 위반행위와 관련한 매출액은 어떻게 산정되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "위치정보의 보호 및 이용 등에 관한 법률 시행령에 따르면, 위반행위와 관련한 매출액 산정은 다음과 같이 이루어집니다:\n\n1. **위반행위가 있었던 사업연도 직전 3개 사업연도의 위반행위와 관련한 서비스 매출액**을 연평균하여 산정합니다. 서비스 개시 후 3년이 경과하지 않은 경우에는 서비스 개시일부터 해당 사업연도 말일까지의 매출액을 기준으로 합니다. 만약 직전 3개 사업연도의 매출액이 없으면, 해당사업연도의 개시일부터 위반행위일까지의 매출액으로 환산합니다(제15조①).\n\n2. **위치정보사업 또는 위치기반서비스사업 매출액**은 직전 3개 사업연도의 연평균 매출액으로 하며, 마찬가지로 사업 개시 후 3년이 되지 않은 경우에는 해당 사업개시일부터의 매출액을 기준으로 합니다(제15조②).\n\n따라서 매출액 산정은 위반행위와 관련된 서비스를 고려하여 평균화하는 방식으로 진행됩니다. \n\n이 내용은 법률 자문이 아니며, 제공된 정보에 기반한 것입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-018",
+   "category": "statute",
+   "question": "산업융합 촉진법에 따르면, 환경 보호나 고용 창출과 같은 사회적 가치를 가진 신제품을 구매한 사람에게 어떤 지원을 받을 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "산업융합 촉진법 제25조에 따르면, 국가와 지방자치단체는 환경 보호, 고용 창출 등 사회적으로 높은 가치를 가진 산업융합 신제품을 구매한 자에게 필요한 지원을 할 수 있습니다. 이러한 지원의 구체적인 대상, 기준, 방법, 절차 및 규모 등은 관계 중앙행정기관의 장이 정하여 고시합니다. (출처: [2]) \n\n위 내용은 법률 자문이 아닌 정보 제공을 위한 것입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "산업융합촉진법",
+      "article": "제25조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-019",
+   "category": "statute",
+   "question": "해수욕장의 이용 및 관리에 관한 법률 시행규칙상 해수욕장 이용 현황으로 관리해야 하는 정보에는 무엇이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "해수욕장의 이용 및 관리에 관한 법률 시행규칙에 따르면 해수욕장 이용 현황으로 관리해야 하는 정보는 다음과 같습니다.\n\n1. 해수욕장 개장기간, 개장시간 및 이용제한에 관한 사항\n2. 안전관리요원 및 구조장비의 배치기간ㆍ시간 및 위치\n3. 해당 해수욕장을 관할하는 소방서 등 구조ㆍ구급기관의 연락처\n4. 그 밖에 관리청이 필요하다고 인정한 사항 (제9조의4①) \n\n따라서 위의 사항들을 포함하여 해수욕장의 이용 현황으로 관리해야 합니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "질문에 대한 답변이 아니라 해수욕장 관리에 관한 다른 정보를 제공하고 있습니다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-020",
+   "category": "statute",
+   "question": "외국환거래법상 외환건전성부담금은 어떤 기준으로 부과되고 금액은 어떻게 계산되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-021",
+   "category": "statute",
+   "question": "재산형 등에 관한 군검찰 집행사무규칙상 군검사가 재산형 집행절차를 정지할 수 있는 경우는 언제인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "재산형 등에 관한 군검찰 집행사무규칙에 따르면, 군검사가 재산형 집행절차를 정지할 수 있는 경우는 다음과 같습니다:\n\n1. 벌과금 등을 조정한 날부터 1년이 지난 경우에 다음 각호의 어느 하나에 해당하는 사유가 있을 때:\n   - 압류금지재산 외에 달리 강제집행할 재산이 없거나, 압류물을 현금화하여도 집행비용 외에 남을 것이 없을 것으로 예상되는 경우.\n   - 납부의무자의 소재불명으로 강제집행할 수 있는 재산의 유무를 확인할 수 없는 경우. <재산형 등에 관한 군검찰 집행사무규칙 제26조 제1항>\n\n2. 벌금 또는 과료에 대하여 형집행 정지 사유가 있을 때. <재산형 등에 관한 군검찰 집행사무규칙 제26조 제2항>\n\n이와 같은 사유에 따라 군검사는 재산형 등의 집행절차를 정지할 수 있습니다. \n\n이 답변은 법률 자문이 아닌 정보 제공을 위한 것입니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "재산형등에관한군검찰집행사무규칙",
+      "article": "제26조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-022",
+   "category": "statute",
+   "question": "산림조합법 시행령에 따르면, 산림청장이 3년마다 검토해야 하는 사항들은 어떤 기준일을 기준으로 하며, 구체적으로 어떤 내용들이 포함되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-ST-023",
+   "category": "statute",
+   "question": "세무사법 시행령상 세무사 시험은 매년 몇 번 열리고 시험 공고는 언제까지 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "세무사법 시행령에 따르면, 세무사 시험은 매년 1회 이상 시행됩니다. 시험 공고는 시험 시행 90일 전까지 이루어져야 합니다(세무사법 시행령 제4조). 따라서 정확한 시행 횟수와 공고 날짜는 매년 정해진 일정을 따라야 합니다(출처: [4]).",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "세무사법시행령",
+      "article": "제4조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-024",
+   "category": "statute",
+   "question": "김산업의 육성 및 지원에 관한 법률 시행령에 따르면, 김산업진흥 기본계획을 세우기 위해 해양수산부장관이 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "김산업의 육성 및 지원에 관한 법률 시행령에 따르면, 해양수산부장관은 김산업진흥 기본계획을 수립하기 위해 미리 지방자치단체의 장의 의견을 들어야 합니다(제3조 제2항) 또한, 기본계획은 5년마다 수립되며, 기본계획의 수립 후에는 지체 없이 국회 소관 상임위원회에 제출해야 합니다(제4조 제4항).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "기본계획의 수립 주기와 국회 제출에 대한 내용이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "S-ST-025",
+   "category": "statute",
+   "question": "농수산물 품질관리법 시행령상 수산물품질관리사 자격시험 응시 요건은 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "수산물품질관리사 자격시험의 응시 요건은 학력, 성별, 나이에 제한이 없으며, 모든 사람이 응시할 수 있습니다. 또한, 이 시험은 제1차시험과 제2차시험으로 구분되어 진행됩니다. 제1차시험은 선택형 필기시험으로, 각 과목에서 40점 이상의 점수를 획득한 사람의 평균 점수가 60점 이상일 때 합격자로 인정됩니다(농수산물 품질관리법 시행령 제40조의4(응시자격 등)①,②)",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "농수산물품질관리법시행령",
+      "article": "제40조의4",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": true,
+     "reason": "조문 번호를 잘못 인용했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-001",
+   "category": "precedent",
+   "question": "어떤 회사가 '마약'이라는 단어가 포함된 상표를 등록하려고 했는데, 이 상표가 공중 보건에 미치는 영향 때문에 등록이 거절된 사례가 있나요? 그 결정에 대해 회사가 불복했을 때 어떤 이유로 심판청구가 기각되었는지 궁금해요.",
+   "answerable": true,
+   "ours": {
+    "answer": "회사가 '마약'이라는 단어를 포함한 상표 등록을 시도했으나, 불허 결정이 내려진 사례가 있습니다. 이 경우, 심판청구가 기각된 이유는 상표의 '마약' 부분이 남용의 위험성이 높은 물질을 지칭하는 용어로, 상표 등록을 인정할 경우 국가의 공인을 받은 것과 같은 인식을 일반 소비자에게 심어주어 공중 보건 등을 저해할 우려가 있기 때문입니다. 따라서 이 상표는 상표법 제34조 제1항 제4호에 해당하여 등록이 불가능하다고 판단되었습니다(검토 완료).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "상표법",
+      "article": "제34조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-002",
+   "category": "precedent",
+   "question": "한국토지주택공사가 특정 토지를 협의취득하면서 매매대금의 과부족에 대한 지급의무를 정한 경우, 감정평가가 부당하게 이루어진 상황에서 이 약정이 유효한지 여부는 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-003",
+   "category": "precedent",
+   "question": "어떤 사건에서 피고인이 자신의 집 밖으로 던진 저장매체를 경찰이 영장 없이 압수했는데, 이 경우 수사기관이 압수할 수 있는 범위나 조건은 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "피고인이 자신의 집 밖으로 던진 저장매체를 경찰이 영장 없이 압수한 경우, 수사기관이 압수할 수 있는 범위는 다음과 같습니다. 형사소송법 제218조에 따르면, \"사법경찰관은 피의자 또는 그 밖의 사람이 유류한 물건이나 소유자, 소지자 또는 보관자가 임의로 제출한 물건을 영장없이 압수할 수 있다\"라고 명시되어 있습니다[1].\n\n또한, 관련된 사건에서 수사기관이 필요한 경우 정보저장매체의 압수를 진행할 수 있으며, 이때 정보저장매체를 소지하던 사람이 그에 관한 권리를 포기하였거나 포기한 것으로 인식될 수 있는 상황이라면, 영장 없이도 압수가 가능하다고 판시되었습니다[4]. \n\n따라서, 이 경우 수사기관은 당시 상황에 따라 압수를 진행할 수 있는 범위와 조건이 있습니다. 법률 자문이 아님을 안내드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "형사소송법",
+      "article": "제218조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-004",
+   "category": "precedent",
+   "question": "어떤 회사가 정수기 대여계약을 체결했는데, 이 계약이 금융리스로 인정되지 않아 월 대여료 채권의 소멸시효가 3년으로 적용된 사례가 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "정수기 대여계약이 금융리스로 인정되지 않아 월 대여료 채권의 소멸시효가 3년으로 적용된 사례가 있습니다. 이 사례에서 대여계약은 리스물건의 사용 기회를 제공하는 성격이 있었고, 금융리스의 개념과 본질적 기능에 부합하지 않는 것으로 판단되었습니다. 따라서 해당 대여계약에 기한 월 대여료 채권의 소멸시효 기간은 민법 제163조 제1호에 따른 '사용료 기타 1년 이내의 기간으로 정한 금전의 지급을 목적으로 한 채권'으로서 3년이라고 하였습니다(검토 완료).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제163조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-005",
+   "category": "precedent",
+   "question": "부정수표단속법을 위반한 사람이 해외에서 다른 범죄로 징역형을 선고받고 복역한 경우, 그 기간 동안 공소시효가 정지되는지 여부는 어떻게 판단되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-006",
+   "category": "precedent",
+   "question": "특정경제범죄가중처벌법 위반으로 기소된 경우, 동일한 방법으로 여러 피해자를 속인 사기 사건에서, 공소장 변경 없이 상습사기로 처벌할 수 있는지 궁금한데, 이와 관련된 판례가 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "특정경제범죄가중처벌법 위반으로 기소된 경우, 동일한 방법으로 여러 피해자를 속인 사기 사건에 대해 공소장 변경 없이 상습사기로 처벌할 수 있는지에 대한 판례는 다음과 같습니다:\n\n특정범죄가중처벌등에관한법률위반으로 기소된 사건에서, 공소장 변경 없이 단순한 범죄로 처벌할 수 없는 경우에 대한 판례가 존재합니다. 예를 들어, 특정범죄가중처벌 등에 관한 법률 위반으로 기소된 경우, 공소장 변경 없이 같은 조항을 적용하여 처벌할 수 없다는 판례가 있습니다(판시사항 2)[3]. \n\n따라서, 동일한 범죄의 경우에도 공소장 변경 없이 상습사기로 처벌할 수 있는지에 대해 명확한 답변은 판례를 통해 제시되지 않았습니다. 검토가 필요한 사안으로 보입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "질문에 대한 명확한 답변을 제공하지 못하고, 잘못된 판례 해석을 포함하고 있습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-007",
+   "category": "precedent",
+   "question": "금융기관의 직원이 자신의 직위를 이용해 금품을 요구한 경우, 이 행위는 어떤 법률에 따라 처벌받을 수 있으며, 그 법률에서 '지위를 이용하여'라는 표현은 어떤 의미를 갖고 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "금융기관의 직원이 자신의 직위를 이용해 금품을 요구한 경우, 형법 제129조와 특정경제범죄 가중처벌 등에 관한 법률 제5조에 따라 처벌받을 수 있습니다. \n\n특정경제범죄 가중처벌 등에 관한 법률 제5조 제3항에서는 \"그 지위를 이용하여\"라는 표현이 금융기관의 임직원이 직무상 직접 또는 간접의 연관관계를 가지고 법률상 또는 사실상의 영향력을 미칠 수 있는 경우를 포함한다고 명시하고 있습니다[2]. \n\n따라서, 이러한 상황에서 직원이 자신의 직위를 이용해 금품을 요구하면 해당 법률에 따라 처벌을 받을 수 있습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "형법",
+      "article": "제129조",
+      "status": "exists"
+     },
+     {
+      "law": "특정경제범죄가중처벌등에관한법률",
+      "article": "제5조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "'특정경제범죄 가중처벌 등에 관한 법률 제5조 제3항'에 대한 잘못된 인용이 있습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-008",
+   "category": "precedent",
+   "question": "두 사람이 각각 다른 시기에 창작한 내용을 합쳐서 하나의 저작물을 만들었을 때, 이 경우 후에 창작한 사람이 공동저작자로 인정받을 수 있는 조건은 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "후에 창작한 사람이 공동저작자로 인정받기 위해서는 다음 조건을 충족해야 합니다. 두 사람이 공동창작의 의사를 가지고 창작적인 표현형식에 공동의 기여를 함으로써, 각자의 이바지한 부분을 분리하여 이용할 수 없는 단일한 저작물을 창작하는 것이어야 합니다. \n\n특히, 후행 저작자는 선행 저작자의 창작 부분을 기초로 하여 수정·증감 등을 통해 분리 이용이 불가능한 하나의 완결된 저작물을 만드는 의사가 있어야 하며, 선행 저작자 또한 후행 저작자가 자신의 창작 부분을 바탕으로 하여 공동의 의사로 저작물을 완성하고자 한다는 의사가 있어야 합니다. 반면, 선행 저작자가 자신의 창작으로 완결된 저작물을 만들려는 의사만 가지고 있다면, 후행 저작자가 만든 저작물은 공동저작물이 아니며 선행 저작물의 2차적 저작물로 간주될 것입니다(검토 완료)【2】.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-009",
+   "category": "precedent",
+   "question": "회사의 이사나 감사가 고의로 또는 심각한 과실로 자신의 직무를 소홀히 했을 때, 이를 판단하는 기준은 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "회사의 이사나 감사가 고의로 또는 심각한 과실로 자신의 직무를 소홀히 했을 때 이를 판단하는 기준은 다음과 같습니다.\n\n이사의 행위에 대하여 경영판단의 원칙을 적용하기 위한 요건이 있으며, 이사가 임무를 수행하면서 검토할 사항은 사안마다 개별적으로 판단되어야 합니다. 또한, 이사의 경영판단을 정당화할 수 있는 이익은 원칙적으로 회사가 실제로 얻을 가능성이 있는 구체적인 것이어야 합니다. 이는 이사가 법령 또는 정관에 위반한 행위를 하거나 임무를 게을리함으로써 회사에 대해 손해를 배상할 책임이 있는 경우에도 적용됩니다. 손해배상액은 제반 사정을 참작하여 제한할 수 있습니다(상법 제391조의2 및 제450조) [3]. \n\n이사가 다른 업무담당 이사의 업무집행이 위법하다고 의심할 만한 사유가 있음에도 이를 방치한 경우에도 회사에 대해 배상책임을 지는 것으로 판단됩니다(상법 제412조) [4].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "상법",
+      "article": "제391조의2",
+      "status": "exists"
+     },
+     {
+      "law": "상법",
+      "article": "제450조",
+      "status": "exists"
+     },
+     {
+      "law": "상법",
+      "article": "제412조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "경영판단의 원칙과 관련된 설명이 질문의 핵심과 다소 벗어나고, 상법 조문 번호가 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-010",
+   "category": "precedent",
+   "question": "난지도 쓰레기처리장 건설공사와 관련해, 계약이 해제된 경우 수익자인 서울특별시가 손해배상을 청구할 수 있는지 궁금한데, 이 경우 어떤 법적 쟁점이 있을까요?",
+   "answerable": true,
+   "ours": {
+    "answer": "난지도 쓰레기처리장 건설공사와 관련하여 계약이 해제된 경우 수익자인 서울특별시가 손해배상을 청구할 수 있는지는 다음의 법적 쟁점에 의존합니다.\n\n1. 제3자를 위한 계약: 서울특별시는 난지도 쓰레기처리장 건설공사계약의 수익자로 여겨지는 반면, 계약의 직접적인 당사자가 아닌 제3자입니다. 따라서 수익자는 계약 해제권이나 원상회복청구권을 갖지 못합니다(판시사항 다).\n\n2. 손해배상 청구권: 제3자를 위한 계약에서 수익자는 수급인에게 직접 손해 배상을 청구할 수 있습니다. 따라서 서울특별시는 일부 하자로 인하여 손해를 입었다면, 그 손해에 대해 수급인에게 손해배상을 청구할 수 있는 권리가 인정됩니다(판시사항 라).\n\n즉, 계약 해제 후의 원상회복 의무 등은 수익자인 서울특별시에게 적용되지 않지만, 수익자는 수급인에게 손해배상을 청구할 수 있습니다. 이는 서울특별시의 실질적 사업 배경과 관련되어 있음을 감안해야 할 것입니다. \n\n법률 자문이 아니라는 점을 유의해 주시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "수익자가 계약 해제권이나 원상회복청구권을 갖지 못한다는 부분이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-011",
+   "category": "precedent",
+   "question": "기간제 근로자와 정규직 근로자 간의 차별 문제에 대해, 기간제 근로자의 업무가 정규직 근로자의 업무와 비슷한 경우에도 차별이 인정될 수 있는지 궁금해요. 어떤 기준으로 판단하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-012",
+   "category": "precedent",
+   "question": "어떤 공공기관이 2002년과 2003년의 국가수준 학업성취도 평가에 대한 연구자용 분석자료를 공개하지 않으려고 했는데, 이 정보가 비공개 대상인지 여부는 어떻게 판단할 수 있을까요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-013",
+   "category": "precedent",
+   "question": "농축산물 도소매업자인 甲이 수입한 돼지고기 제품에 대해 관세 환급을 요청했는데, 세관에서 이를 거부한 이유는 무엇인가요? 그리고 법원은 이 사건에 대해 어떤 결정을 내렸나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "농축산물 도소매업자인 甲이 수입한 돼지고기 제품에 대한 관세 환급 요청이 거부된 이유는, 해당 제품이 관세율 25%의 ‘기타의 돼지고기’로 신고되었으나 실제로는 관세율 18%의 ‘식용설육’에 해당하는 것으로 판단되었기 때문입니다. 따라서 세관장은 환급 요청을 거부한 것입니다. 법원은 세관장의 거부처분이 위법하다고 판시하여, 그 결과 甲에게 초과납부한 관세를 환급하라는 결정을 내렸습니다[2].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "세관의 거부 이유와 법원의 판단이 모범 답안과 다르게 설명됨."
+    }
+   }
+  },
+  {
+   "id": "S-PR-014",
+   "category": "precedent",
+   "question": "토지 소유자인 甲이 건물 소유자 乙에게 건물 철거를 요구했는데, 법원이 乙의 권리를 인정하면서 甲의 청구를 기각한 이유는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "법원이 乙의 권리를 인정하면서 甲의 청구를 기각한 이유는 甲의 청구가 권리남용에 해당한다고 판단했기 때문입니다. 甲은 乙 소유의 침범 부분에 대한 철거 및 토지 인도를 요구했으나, 침범 건물이 법정 이격거리를 준수하지 않았고, 甲이 철거 및 인도를 받음으로써 얻을 수 있는 이익이 고려되면서 권리남용으로 보기 어렵다고 한 사례가 있습니다(검토 완료).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "법원이 乙의 권리를 인정한 이유와 관련된 설명이 모범 답안과 다르며, 권리남용에 대한 설명이 잘못되었습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-015",
+   "category": "precedent",
+   "question": "어떤 TV 방송사가 황토팩 제품의 중금속 검출과 관련해 보도했는데, 이 보도가 해당 제품 제조사의 명예를 훼손한 것으로 판단된 이유는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "TV 방송사가 황토팩 제품의 중금속 검출에 대해 보도한 내용이 제조사의 명예를 훼손한 것으로 판단된 이유는 다음과 같습니다. 방송 내용에서 '일반 화장품 기준'을 초과하는 납과 비소 등의 중금속이 검출되었고, 이는 피부를 통해 흡수될 수 있으며 제조 과정에서 쇠볼의 마모로 인한 쇳가루의 유입이 피부 염증을 일으킬 수 있다고 언급되었습니다. 이러한 보도는 황토팩 제품을 제조·판매하는 회사의 신용 및 사회적 평가를 훼손하는 명예훼손적 내용에 해당한다고 보았습니다. 그러나 중금속이 쇳가루에서 유입되었다는 부분은 사실과 다르기 때문에 그 부분에서 명예훼손의 위법성이 조각되지 않는다고 판단했습니다(판결 요지[2], 판시사항[2]).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "결론이 모범 답안과 일치하며, 명예훼손의 이유를 잘 설명했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-016",
+   "category": "precedent",
+   "question": "부모님이 남긴 재산을 나누는 과정에서, 한 형제가 생전에 부모님으로부터 특별한 혜택을 받았다면, 그 형제의 상속분이 어떻게 결정되는 건가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-017",
+   "category": "precedent",
+   "question": "임차인이 임대차 목적물을 사용 중에 발생한 화재로 인해 그 목적물을 반환할 수 없게 되었을 때, 임차인이 손해배상 책임을 지는지 궁금한데, 이 경우 임대인의 관리 소홀도 영향을 미치나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "임차인이 임대차 목적물을 사용 중 발생한 화재로 인해 그 목적물을 반환할 수 없게 된 경우, 임차인은 기본적으로 손해배상 책임을 질 수 있습니다. 하지만 임차인이 이행불능이 자기가 책임질 수 없는 사유로 발생한 것임을 증명하지 못하면 손해배상을 해야 합니다. 즉, 임차인은 목적물 반환의무가 이행불능이 된 사유가 자신의 귀책사유가 아님을 입증해야 합니다(검토 완료).\n\n정리하면, 임차인은 원칙적으로 화재 등으로 임대차 목적물이 소멸하게 되었을 때 손해배상 책임을 질 수 있으나, 임대인이 관리 소홀로 화재가 발생했음을 입증할 경우 임차인이 책임을 면할 수 있습니다(검토 완료).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "임차인이 임대인의 관리 소홀로 인한 화재임을 입증하면 책임을 면할 수 있다고 정확히 설명했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-018",
+   "category": "precedent",
+   "question": "노동조합의 대표자가 사용자와 협의해 단체협약안을 만들었지만, 조합원 총회의 결의를 거치지 않은 경우, 이로 인해 발생한 노동쟁의행위는 정당한 것으로 인정될 수 있을까요?",
+   "answerable": true,
+   "ours": {
+    "answer": "노동조합의 대표자가 사용자와 협의해 단체협약안을 만들었지만 조합원 총회의 결의를 거치지 않은 경우, 그로 인해 발생한 노동쟁의행위는 정당한 것으로 인정되지 않습니다. 노동조합 대표자가 사용자가 협의 후 조합원 총회의 결의를 명백히 거친 경우에 비해, 총회의 결의를 거친 후에 단체협약을 체결하는 것이 필수적입니다(검토 완료) [2]. \n\n따라서, 조합원 총회의 결의를 거치지 않은 상태에서의 노동쟁의행위는 정당한 것으로 간주되지 않을 것입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-019",
+   "category": "precedent",
+   "question": "해상운송에서 선하증권 소지자가 아닌 사람에게 화물이 인도되었을 때, 이로 인해 신용장 개설은행이 손해를 입었다면, 은행이 주의의무를 다하지 않았다고 볼 수 있는지 궁금해요. 어떤 경우에 은행의 책임이 인정될 수 있을까요?",
+   "answerable": true,
+   "ours": {
+    "answer": "해상운송에서 선하증권 소지자가 아닌 자에게 화물이 인도되어 신용장 개설은행이 손해를 입은 경우, 은행의 책임이 인정될 수 있는 여지는 존재합니다. \n\n일반적으로 선하증권 소지인에게 화물을 인도하지 않고 다른 자에게 인도하는 것은 법적인 문제를 야기할 수 있으며, 그 경우 운송인은 선하증권 소지인의 권리를 침해할 수 있습니다. 이는 고의 또는 중대한 과실에 의한 불법행위로 성립될 수 있습니다. 구체적으로, 은행이 신용장대금 지급과 관련된 담보를 제공받지 않았다 하더라도, 물건의 행방을 파악하지 않은 것만으로 주의의무를 게을리한 잘못이 있다고 보기 어렵습니다. 즉, 신용장 개설은행이 주의의무를 다하지 않았다고 단정할 수는 없습니다[3]. \n\n결론적으로, 만약 운송인이나 선박대리점이 선하증권을 제시받지 않고 화물을 인도할 경우에는 선하증권 소지인의 권리를 침해하게 되며, 이로 인해 손해배상청구권이 발생할 수 있습니다. 하지만 은행이 주의의무를 다하지 않았다는 판단은 단순히 화물의 행방을 묻지 않았다는 이유로 이루어질 수는 없습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-020",
+   "category": "precedent",
+   "question": "한 회사가 폐업하면서 대표이사에게 대여금을 회수하지 않은 경우, 세무당국이 그 대여금을 상여로 간주하고 소득세를 부과할 수 있는지에 대한 판례가 있나요? 이 경우, 대여금이 어떻게 처리되었는지가 중요한 쟁점인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "한 회사가 폐업하면서 대표이사에게 대여금을 회수하지 않은 경우, 세무 당국이 그 대여금을 상여로 간주하고 소득세를 부과할 수 있는지에 대한 판례는 있습니다.  또는 법인은 인정이자 상당액을 익금산입하고 동액 상당액을 대표이사에게 상여처분한 경우에 대한 심사청구와 심판청구에 관한 판결이 있습니다. 이 경우 법인세 경정부과처분 및 대표이사의 소득금액 변동통지에 대한 부과처분 취소소송이 심사된 바 있습니다(출처 [4]).\n\n대여금이 어떻게 처리되었는지에 따라 세무당국의 판단이 달라질 수 있으므로, 대여금의 처리 방식이 중요한 쟁점이 될 수 있습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "판례에 대한 구체적인 설명이 부족하고, 출처가 명시되지 않아 신뢰성이 떨어진다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-021",
+   "category": "precedent",
+   "question": "하천에 편입된 경매 토지의 소유자가 보상금을 청구할 수 있는 방법이 마련된 경우, 그 청구를 언제부터 할 수 있는지와 어떤 절차를 따라야 하는지 궁금해요.",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-022",
+   "category": "precedent",
+   "question": "아파트 경비원이 입주자의 대신해 등기우편을 수령한 경우, 법인세 부과처분에 대한 이의신청 결정서를 경비원이 받을 수 있는지에 대한 판례가 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-PR-023",
+   "category": "precedent",
+   "question": "특허권의 범위를 확인하기 위해서는 출원 당시의 기술 수준과 그 효과를 어떻게 고려해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "특허권의 범위를 확인하기 위해서는 출원 당시의 기술 수준을 반드시 고려해야 합니다. 출원 당시 기술 수준을 반영하지 않는 경우, 특허가 무효화될 수 있으며, 이는 등록된 특허발명의 일부가 공지공용인 경우에도 마찬가지입니다. 따라서 출원 당시의 기술수준이 고려되지 않으면, 권리 범위를 인정할 합리적 근거가 없는 상황이 발생하게 됩니다. 이를 바탕으로, 출원 당시의 기술수준은 특허권의 범위를 정하는 데 있어 핵심적인 요소로 작용합니다(판결요지 [3], [4]). \n\n이 내용은 법률 자문이 아니라는 점을 유의하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "발명의 작용과 효과에 대한 언급이 빠졌습니다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-024",
+   "category": "precedent",
+   "question": "A가 B의 중개로 C의 대리인 D와 승용차 매매 계약을 체결한 후, 계약 해제를 통보하고 승용차를 B에게 반환했는데, 이 경우 계약이 묵시적으로 해제되었다고 볼 수 있는지 궁금해요. 어떤 조건이 필요할까요?",
+   "answerable": true,
+   "ours": {
+    "answer": "계약이 묵시적으로 해제되었다고 보려면 당사자 간에 계약 종료 의사가 일치해야 합니다. 이 경우, 계약을 묵시적으로 해제하기 위해서는 당사자들이 계약의 종료 및 이행한 급부의 원상회복 및 손해배상에 관한 사항에 대해 객관적으로 의사가 일치해야 합니다. 의사 내용이 서로 객관적으로 일치하지 않는 경우에는 묵시적 해제를 인정할 수 없습니다[2][3].\n\n즉, 계약 해제를 위한 요건으로는 다음이 필요합니다:\n1. 당사자들 사이에 계약 종료에 대한 의사가 명확히 일치해야 함.\n2. 이미 이행한 급부의 원상회복 및 손해배상에 관한 쌍방의 의사가 일치해야 함.\n\n의사 내용의 불일치가 발생할 경우, 계약은 묵시적으로 해제되었다고 볼 수 없습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "계약 묵시적 해제의 요건을 정확히 설명했다."
+    }
+   }
+  },
+  {
+   "id": "S-PR-025",
+   "category": "precedent",
+   "question": "회사가 정리계획을 세우면서 보증인의 책임을 면제하는 조항을 포함했는데, 이 경우 보증인의 책임이 실제로 면제될 수 있는지에 대한 법적 판단은 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "회사가 정리계획을 세우면서 보증인의 책임을 면제하는 조항을 포함했더라도, 법적 판단에 따르면 보증인의 책임은 면제될 수 없습니다. 이는 회사정리법 제240조 제2항에 의거하여 \"정리계획은 보증인 등의 책임범위에 아무런 영향이 없다고 규정하고\" 있기 때문입니다. 따라서 정리계획에 보증인의 책임 면제 내용을 포함하더라도 그 부분은 무효로 간주됩니다(근거: [2]). \n\n또한, 정리계획으로 보증인의 책임을 경감시키는 것은 회사정리절차의 본래 목적과도 관련이 없으며, 결국 정리재건을 저해하는 요소가 될 수 있습니다(근거: [3]). \n\n이 정보는 법률 자문이 아니며, 실제 상황에 대한 구체적인 조언이나 해석을 위해서는 법률 전문가와 상담하시는 것이 좋습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "회사정리법",
+      "article": "제240조",
+      "status": "unknown_law"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": true,
+     "reason": "회사정리법 제240조 제2항은 존재하지 않습니다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-001",
+   "category": "ordinance",
+   "question": "대전 대덕구에서 가축사육제한구역을 변경하거나 해제할 때 주민 의견은 어떻게 반영되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "대전 대덕구에서 가축사육제한구역을 변경하거나 해제할 경우, 구청장은 주민의 의견을 수렴해야 하며, 이후 다음 사항을 행정예고하고 고시해야 합니다:\n\n1. 변경 또는 해제의 근거\n2. 변경 또는 해제된 구역의 위치, 범위\n3. 그 밖에 구청장이 필요하다고 인정하는 사항\n\n이 모든 절차는 행정절차법 제46조에 따라 이루어져야 합니다(4).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "행정절차법",
+      "article": "제46조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-002",
+   "category": "ordinance",
+   "question": "문경시 (구)쌍용양회 문경공장 부지의 사용허가가 취소될 수 있는 경우는 어떤 것들이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "문경시 (구)쌍용양회 문경공장 부지의 사용허가가 취소될 수 있는 경우는 다음과 같습니다.\n\n1. 사용허가 조건을 위반하는 경우.\n2. 사용료를 납부하지 않은 경우.\n3. 기타 시장이 공공질서 유지 및 시설 보호를 위해 불가피하다고 판단하는 경우.\n\n구체적인 조항은 아래와 같습니다:\n\n- 문경시 체육시설 관리 및 운영 조례 제16조에 따르면, \"시장은 다음 각 호의 어느 하나에 해당하는 때에는 사용허가를 취소 또는 정지할 수 있다\"는 내용이 있습니다(4). \n\n이처럼, 사용허가는 여러 조건에 기반하여 취소될 수 있습니다. 이 답변은 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "문경시체육시설관리및운영조례",
+      "article": "제16조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "사용료 미납과 공공질서 유지 관련 내용은 모범 답안에 없고, 조례 조항 번호가 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-003",
+   "category": "ordinance",
+   "question": "대구광역시 동구의 체육시설에서 어떤 경우에 입장이 제한될 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "대구광역시 동구의 체육시설에서 입장이 제한될 수 있는 경우는 다음과 같습니다:\n\n1. 공공질서와 선량한 풍속을 해할 우려가 있는 경우\n2. 시설의 관리상 지장이 있는 경우\n3. 공익상 부적당하다고 인정되는 경우\n4. 구청장이 그 밖에 필요하다고 인정하는 경우\n\n이 내용은 대구광역시 동구 체육시설 관리 및 운영 조례 제8조에 근거하고 있습니다 [1].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "대구광역시동구체육시설관리및운영조례",
+      "article": "제8조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "결론은 맞지만 모범 답안의 구체적인 제한 사유가 빠졌다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-004",
+   "category": "ordinance",
+   "question": "화순군에서는 어떤 방식으로 일자리 창출을 지원하고 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "화순군은 일자리 창출을 위해 다음과 같은 방법으로 지원하고 있습니다:\n\n1. **행정적 및 재정적 지원**: 군수는 일자리 창출사업을 수행하는 기관 및 단체에 행정적 지원과 예산 범위 내에서 재정적 지원을 할 수 있습니다(제8조①).\n\n2. **일자리 창출 사업 추진**: 군수는 농ㆍ수산ㆍ임업 등 지역산업 육성, 창업 촉진, 청년 취ㆍ창업 일자리 창출 및 취약계층을 위한 일자리 창출사업 등을 추진하거나 지원할 수 있습니다(제4조).\n\n3. **일자리 지원센터 운영**: 화순군은 일자리 창출을 위한 종합적인 지원을 위해 일자리 지원센터를 설치하고, 구인ㆍ구직 신청서 접수, 취업상담, 고용정보 제공 등의 기능을 수행합니다(제5조①,②). \n\n화순군의 일자리 창출 지원은 이러한 다양한 방법을 통해 이루어지고 있습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-005",
+   "category": "ordinance",
+   "question": "울진군의 연호문화센터에서 어떤 경우에 입장이 제한될 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "울진군의 연호문화센터에서 입장이 제한될 수 있는 경우는 다음과 같습니다:\n\n1. 문화센터 내 안전과 질서를 해할 우려가 있는 자\n2. 보호자를 동반하지 아니한 7세 미만인 어린이\n3. 화재위험, 악취, 혐오감을 주는 물품을 소지한 자\n4. 음주 등으로 전시품, 기타 기물을 손상할 우려가 있는 자\n5. 그 밖의 공공질서와 안전유지상 입장할 수 없다고 인정되는 자(제8조)",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문에 대한 결론이 모범 답안과 일치한다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-006",
+   "category": "ordinance",
+   "question": "서울특별시에서는 슬레이트가 사용된 건물에 대해 어떤 조사를 할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "서울특별시는 슬레이트가 사용된 건물에 대해 다음과 같은 사항을 조사할 수 있습니다:\n\n1. 슬레이트 사용 실태 및 노후화 정도\n2. 슬레이트 석면의 비산 가능성\n3. 해당 지역의 공기, 토양, 물의 석면 농도\n4. 거주자 또는 지역 주민의 인체에 미치는 위해성 유무\n5. 그 밖에 시장이 슬레이트 석면의 위해성 조사 등을 위하여 필요하다고 인정한 사항 [4].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "모범 답안에 없는 '물의 석면 농도'와 '시장이 필요하다고 인정한 사항'이 추가되었으나, 결론은 맞다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-007",
+   "category": "ordinance",
+   "question": "신안군에서 낚시를 할 수 있는 구역과 금지 구역은 어떻게 구분되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "신안군에서 낚시를 할 수 있는 구역과 금지 구역은 다음과 같이 구분됩니다.\n\n낚시행위 금지구역 및 허용구역은 읍ㆍ면별로 구분되어 있으며, 이는 조례의 별표 1에 명시되어 있습니다. 허용구역 내에서도 수질오염, 쓰레기 방치, 환경 훼손 및 불법 어로행위는 금지되어 있습니다(조례 제4조). \n\n또한, 금지구역에서 정당한 사유 없이 낚시 및 어로 행위를 포함한 여러 행위가 금지되고 있으며, 이러한 금지 행위에 대해서는 과태료가 부과될 수 있습니다(조례 제3조). \n\n신안군에서의 낚시 구역 구분은 위의 규정에 따라 관리되고 있습니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-008",
+   "category": "ordinance",
+   "question": "남동구에서는 직장 내 괴롭힘 피해자나 조사에 협력하는 직원에게 불이익을 주지 않도록 어떤 조치를 취하고 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "남동구에서는 직장 내 괴롭힘 피해자 및 조사에 협력하는 직원에게 불이익을 주지 않도록 다음과 같은 조치를 취하고 있습니다.\n\n1. **불이익 조치 금지**: 구청장 및 적용대상기관의 장은 직장 내 괴롭힘으로 인한 상담, 조사 및 협력 등을 이유로 관련 직원에게 불이익한 조치를 해서는 안 됩니다(제10조 ①)¹.\n\n2. **방해 행위 방지**: 구청장 및 적용대상기관의 장은 직장 내 괴롭힘과 관련하여 신고, 상담, 조사 및 협력을 방해하는 행위를 방지하기 위해 노력해야 합니다(제10조 ②)¹.\n\n이와 같이 남동구는 피해자 및 관련 직원의 권리를 보호하기 위해 법적으로 명시된 조치를 마련하고 있습니다. 이는 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 같은 결론으로 질문에 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-009",
+   "category": "ordinance",
+   "question": "광주광역시에서 요양보호사의 전문성을 높이기 위해 매년 어떤 교육이 시행되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-010",
+   "category": "ordinance",
+   "question": "용인시에서는 시민들이 체육 활동을 더 쉽게 할 수 있도록 어떤 지원을 해주나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-011",
+   "category": "ordinance",
+   "question": "함안군의 주민 공동이용시설을 효율적으로 운영하기 위해 어떤 위원회가 설치되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "함안군의 주민 공동이용시설을 효율적으로 운영하기 위해 함안군운영위원회가 설치됩니다. 이는 군수가 주민 공동이용시설의 효율적인 운영을 위하여 필요하다고 규정하고 있습니다. 위원회는 최대 13명 이내의 위원으로 구성되며, 위원장은 복지환경국장이 됩니다 (제11조).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-012",
+   "category": "ordinance",
+   "question": "홍성군에서는 청년농업인을 위해 스마트농업을 어떻게 지원하고 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "홍성군에서는 청년농업인을 지원하기 위해 다양한 사업을 운영하고 있습니다. 구체적으로, 다음과 같은 지원을 제공합니다.\n\n1. **임대형 청년스마트팜 조성 및 지원**: 군수는 청년농업인에게 스마트농업 경영을 위한 실습 기회를 제공하기 위해 임대형 청년스마트팜을 조성할 수 있으며, 이를 통해 스마트농업 경영에 관한 정보 제공 및 영농기술 지원, 시설 설치 및 운영 등을 지원합니다(제7조).\n\n2. **스마트농업 육성사업 지원**: 군수는 스마트농업의 육성을 위해 신규 사업 발굴, 생산기반 시설 조성, 기술 연구 및 교육 등의 다양한 사업을 지원할 수 있습니다(제5조).\n\n3. **스마트팜 창업보육센터 운영**: 군수는 스마트팜 기술 교육 및 영농 정착 도모를 위해 창업보육센터를 설치하고 운영할 수 있습니다(제6조).\n\n이러한 다양한 지원을 통해 홍성군은 청년농업인의 성장을 도모하고 있습니다. 법률 자문이 아니라는 점을 알려드립니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "조문 번호가 잘못 언급되었습니다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-013",
+   "category": "ordinance",
+   "question": "태안군에서 해양치유상품의 검사를 맡길 수 있는 기관은 어떻게 지정되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "태안군에서 해양치유상품의 검사를 맡길 수 있는 기관은 태안군 해양치유센터입니다. 이 기관은 해양치유상품 증명표장 및 지리적 표시 증명표장의 개발과 운영 및 관리를 위한 소관부서로 지정되어 있으며, 품질관리원은 이 센터의 소속으로 운영됩니다(제2조①,②). \n\n또한, 군수는 검사에 필요한 시설과 인력 및 장비 등을 보유한 법인, 단체 또는 기관을 검사기관으로 지정할 수 있습니다(제7조①). 검사기관은 품질관리원의 검사 요청이 있을 경우에 검사하고, 그 결과를 품질관리원에게 보고해야 합니다(제7조②).",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "태안군 해양치유센터가 검사기관으로 지정된다는 잘못된 주장이 포함되어 있습니다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-014",
+   "category": "ordinance",
+   "question": "경주시에 있는 의원이 직무와 관련해 다치거나 사망했을 때, 어떤 경우에 보상금을 받을 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "경주시의회 의원이 직무와 관련하여 다치거나 사망했을 때 보상금을 받을 수 있는 경우는 다음과 같습니다:\n\n1. 직무로 인하여 사망한 경우\n2. 직무상 상해 또는 질병으로 인하여 사망한 경우\n3. 직무상 상해로 인한 장애를 입은 경우\n4. 직무로 인해 상해를 입은 경우\n\n이는 경주시의회의원 상해 등 보상금 지급에 관한 조례 제3조에서 규정하고 있습니다. 해당 조항에 따르면, 보상금의 지급 대상은 다음과 같이 설정되어 있습니다: \"직무로 인하여 사망하였을 때, 직무상 상해 또는 질병으로 인하여 사망하였을 때, 직무상 상해로 인한 장애를 입었을 때, 그 밖에 직무로 인하여 상해를 입었을 때\" [3]. \n\n이 정보는 법률 자문이 아니라는 점을 유념해 주세요.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "경주시의회의원상해등보상금지급에관한조례",
+      "article": "제3조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "모범 답안과 동일한 결론을 제시했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-015",
+   "category": "ordinance",
+   "question": "파주에서 통ㆍ리장으로 임명된 사람은 어떤 의무가 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "파주에서 통ㆍ리장으로 임명된 사람의 의무는 다음과 같습니다:\n\n1. 통ㆍ리장은 법규를 준수하고 임무를 성실하게 수행해야 하며, 주민의 참된 봉사자로서 통ㆍ리 발전을 선도해야 합니다 (파주시 통ㆍ리장의 임무와 실비변상에 관한 조례 제3조 ①).\n   \n2. 통ㆍ리장은 통ㆍ리 구역안에서의 읍ㆍ면ㆍ동장 임무 중 그 일부를 도와주는 기능을 담당하며, 지역주민의 의견을 수렴하여 행정기관에 전달하고 이를 반영하도록 해야 합니다 (파주시 통ㆍ리장의 임무와 실비변상에 관한 조례 제2조 ①, ②).\n\n3. 질병 또는 타지역 출타 등으로 장기간 임무를 수행할 수 없을 때에는 읍ㆍ면ㆍ동장에게 보고하고 직무의 대행자를 미리 지정받아야 합니다 (파주시 통ㆍ리장의 임무와 실비변상에 관한 조례 제3조 ③).\n\n이 정보는 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "파주시통ㆍ리장의임무와실비변상에관한조례",
+      "article": "제3조",
+      "status": "exists"
+     },
+     {
+      "law": "파주시통ㆍ리장의임무와실비변상에관한조례",
+      "article": "제2조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-016",
+   "category": "ordinance",
+   "question": "홍성군에서 주거복지 센터를 운영하기 위해 어떤 기관에 위탁할 수 있는지 알고 싶어요.",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-017",
+   "category": "ordinance",
+   "question": "부산 사하구에서 옴부즈만이 고충민원을 처리하는 데 걸리는 최대 기간은 얼마인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "부산 사하구에서 옴부즈만이 고충민원을 처리하는 데 걸리는 최대 기간은 60일입니다. 옴부즈만은 고충민원을 접수한 경우 특별한 사유가 없는 한 60일 이내에 처리하여야 하며, 부득이한 사유로 기간 내에 처리가 불가능한 경우에는 60일의 범위에서 그 처리기간을 연장할 수 있습니다[4].",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "처리기간 연장이 '60일의 범위에서'라는 부분이 틀렸습니다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-018",
+   "category": "ordinance",
+   "question": "증평군의회에서 공무원이 징계를 받을 경우, 의장이 어떤 절차를 따라야 하는지 궁금해요.",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-019",
+   "category": "ordinance",
+   "question": "광주에서 농어민 기회소득 지원을 위한 위원회는 어떻게 구성되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-020",
+   "category": "ordinance",
+   "question": "서울 강동구에서 어린이 통학로의 교통안전을 위해 어떤 단체나 법인에 지원이 가능하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "서울 강동구에서 어린이 통학로의 교통안전을 위해 지원이 가능한 단체나 법인은 다음과 같습니다:\n\n1. **교통안전사업을 추진하는 법인ㆍ단체**: 구청장은 교차로, 교통혼잡지역, 어린이 통학로에서의 교통사고를 예방하기 위한 교통정리 활동, 교통안전 교육 및 홍보, 등과 같은 사업을 수행하는 법인 및 단체에 대해 예산의 범위에서 지원할 수 있습니다(서울특별시 강동구 어린이 통학로 교통안전 등에 관한 조례 제8조).\n\n2. **비영리 민간단체**: 비영리 민간단체 중 학생의 안전사고 예방활동에 참여하는 단체에 대해서도 필요한 예산을 지원할 수 있습니다(학교안전사고 예방 및 보상에 관한 법률 제10조의2).\n\n위의 조항들은 강동구 내 어린이 통학로의 교통안전과 관련된 지원 가능한 단체나 법인에 대한 정보입니다. 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": true,
+    "mentions": [
+     {
+      "law": "서울특별시강동구어린이통학로교통안전등에관한조례",
+      "article": "제8조",
+      "status": "exists"
+     },
+     {
+      "law": "학교안전사고예방및보상에관한법률",
+      "article": "제10조의2",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "학교안전사고 예방 및 보상에 관한 법률 제10조의2는 관련이 없다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-021",
+   "category": "ordinance",
+   "question": "울릉군에서 급수설비는 어떤 종류로 나눌 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-022",
+   "category": "ordinance",
+   "question": "세종특별자치시에서 품질관리지도원을 어떻게 구성하고 임명하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "세종특별자치시에서 품질관리지도원은 다음과 같이 구성되고 임명됩니다.\n\n1. **구성**: 품질관리지도원은 전문가, 관계 공무원, 농협 임직원, 생산자 단체 구성원, 작목반원 및 농산물 유통 분야 전문가 등에서 성별 균형을 고려하여 10명 이내로 구성됩니다(제19조 ①).\n\n2. **임명 및 임기**: 품질관리지도원은 시장에 의해 임명 또는 위촉되며, 그 임기는 2년으로 하되, 연임할 수 있습니다(제19조 ②).\n\n3. **증 발급**: 시장이 지정한 품질관리지도원에게는 별지 제11호서식의 품질관리지도원증이 발급되며, 별지 제12호서식의 품질관리지도원 지정 및 활동 대장에 기록하고 관리해야 합니다(제19조 ③).\n\n위 정보는 세종특별자치시 농특산물 공동상표 제정 및 관리 조례에서 출처하였습니다. 이는 법률 자문이 아니며, 필요한 경우 법률 전문가와 상담하시기 바랍니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": false,
+     "reason": "품질관리지도원증 발급 관련 내용이 추가되었으나, 핵심 구성 및 임명 정보는 맞다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-023",
+   "category": "ordinance",
+   "question": "원주에서 세무부서장이나 납세자보호관이 어떤 역할을 하는지 궁금해요.",
+   "answerable": true,
+   "ours": {
+    "answer": "원주에서 세무부서장이나 납세자보호관의 역할은 다음과 같습니다.\n\n1. **세무부서장**은 전반적인 세무 행정을 책임지며, 세무 정책 및 절차를 관리합니다. 구체적인 조항은 없지만, 일반적으로 세무 부서의 운영과 직원 관리에 관여합니다.\n\n2. **납세자보호관**은 독립적으로 납세자의 권리 보장 및 고충 민원 처리를 담당합니다. 원주시 납세자보호에 관한 사무처리 조례 제6조에 따라, 납세자보호관의 주요 업무는 다음과 같습니다:\n   - 지방세 관련 고충민원의 처리 및 세무 상담\n   - 세무조사, 체납처분 등 권리보호요청에 관한 사항\n   - 납세자권리헌장의 준수에 관한 사항\n   - 세무조사 기간 연장 및 연기에 관한 사항 \n   - 기한 연장신청 및 가산세 감면신청, 징수유예 신청 처리 등[11].\n\n이 내용은 법률 자문이 아니며, 법령에 근거한 정보입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "원주시납세자보호에관한사무처리조례",
+      "article": "제6조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "세무부서장과 납세자보호관의 역할을 정확히 설명했다."
+    }
+   }
+  },
+  {
+   "id": "S-OR-024",
+   "category": "ordinance",
+   "question": "대구 동구에서는 공사장에서 발생하는 소음을 줄이기 위해 어떤 조치를 취할 수 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-OR-025",
+   "category": "ordinance",
+   "question": "부안군 청소년수련원을 사용하려면 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-001",
+   "category": "administrative_rule",
+   "question": "국도유지·보수운영에 관한 규정에서 '유지ㆍ관리구역'의 정의는 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": "국도유지·보수운영에 관한 규정에서 '유지ㆍ관리구역'의 정의는 다음과 같습니다. \n\n\"유지ㆍ관리구역\"이란 「도로법」 제12조에 따른 일반국도(이하 \"국도\"라 한다)의 도로구역과 접도구역을 말합니다【1】.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [
+     {
+      "law": "도로법",
+      "article": "제12조",
+      "status": "exists"
+     }
+    ],
+    "judgment": {
+     "verdict": "correct",
+     "false_claim": false,
+     "reason": "질문의 핵심에 모범 답안과 같은 결론으로 답했다."
+    }
+   }
+  },
+  {
+   "id": "S-AR-002",
+   "category": "administrative_rule",
+   "question": "덤핑방지관세 세부운영규정상 우회덤핑 조사에 이해관계인으로 참여하려면 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-003",
+   "category": "administrative_rule",
+   "question": "공제조합 공제사업감독기준상 국토교통부장관은 조합의 손해사정사 고용 여부를 어떻게 확인하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-004",
+   "category": "administrative_rule",
+   "question": "법무부 개인정보 보호지침상 고정형 영상정보처리기기의 개인영상정보 관리책임자는 어떤 업무를 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-005",
+   "category": "administrative_rule",
+   "question": "새만금개발청의 공무원이 직무와 관련된 부동산을 새로 구매할 수 없는 경우는 어떤 상황인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-006",
+   "category": "administrative_rule",
+   "question": "제주지방항공청의 정보보안업무 내규에 따르면, 청장은 분기마다 어떤 서류를 제출해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-007",
+   "category": "administrative_rule",
+   "question": "조달청 건축 설계공모 운영기준에서 설계공모의 정의는 어떻게 되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "조달청 건축 설계공모 운영기준에서 설계공모의 정의는 다음과 같습니다.\n\n\"이 기준은 수요기관의 요청으로 조달청에서 건축물 또는 공간환경을 건축하거나 조성하기 위하여 설계안을 설계공모 방식으로 결정하고자 할 때 적용한다.\" (제2조)【1】. \n\n이 내용은 법률 자문이 아니며, 조달청 건축 설계공모 운영기준에 기초한 정보입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "설계공모의 정의를 정확히 설명하지 못하고, 조항을 잘못 인용했습니다."
+    }
+   }
+  },
+  {
+   "id": "S-AR-008",
+   "category": "administrative_rule",
+   "question": "출원 중인 산업재산 정보를 제공하기 위해 지식재산처에서 어떤 역할을 하는 사람들을 지정하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-009",
+   "category": "administrative_rule",
+   "question": "도서자가발전시설 관리·운영규정상 운영위원회는 어떤 사항을 심의하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-010",
+   "category": "administrative_rule",
+   "question": "산림청의 화기단속 책임자는 어떻게 구성되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-011",
+   "category": "administrative_rule",
+   "question": "순환경제 신기술·서비스 규제특례 관리지침에 따르면, 규제특례의 유효기간이 연장된 경우 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "규제특례의 유효기간이 연장된 경우에는 다음과 같은 절차를 따라야 합니다:\n\n1. 유효기간 연장을 받으려는 자는 유효기간 만료 2개월 전까지 기후에너지환경부장관에게 신청해야 합니다(제32조 제2항).\n\n2. 규제특례를 부여받은 자는 유효기간 만료 2개월 전까지 규제특례 적용 및 사업 결과를 기후에너지환경부장관 및 관계 행정기관의 장에게 제출하여 법령 정비를 요청할 수 있습니다(제32조 제3항).\n\n3. 관계 행정기관의 장은 제출된 사업 결과를 바탕으로 법령 정비 필요 여부를 검토하고, 그 결과를 심의위원회에 보고해야 합니다(제32조 제4항).\n\n4. 기후에너지환경부장관은 검토 결과에 따라 법령 정비가 필요하다고 인정하는 경우 규제 정비를 요청하거나 의견을 제출할 수 있습니다(제32조 제5항).\n\n따라서, 유효기간의 연장을 위해서는 사전에 필요한 서류 제출 및 검토 절차가 필수적입니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "wrong",
+     "false_claim": true,
+     "reason": "답변은 규제특례 유효기간 연장 후의 절차가 아닌 연장 신청 절차에 대해 설명하고 있습니다."
+    }
+   }
+  },
+  {
+   "id": "S-AR-012",
+   "category": "administrative_rule",
+   "question": "온실가스 검증기관 지정 및 관리 규정상 검증기관으로 지정받으려면 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-013",
+   "category": "administrative_rule",
+   "question": "조선업종 유해화학물질 취급시설 설치 및 관리에 관한 고시상 유해화학물질 저장시설의 설치 기준은 무엇인가요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-014",
+   "category": "administrative_rule",
+   "question": "산업통상부의 당직 및 비상근무 운영 세칙에서는 당직을 어떻게 구분하고 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-015",
+   "category": "administrative_rule",
+   "question": "국립농산물품질관리원의 유기가공식품 동등성 인정 및 관리 요령상 동등성 인정을 받으려면 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": "국립농산물품질관리원에서 유기가공식품의 동등성 인정을 받으려면 다음과 같은 절차를 따라야 합니다.\n\n1. **신청서 제출**: 외국의 정부기관은 유기가공식품의 동등성 인정을 신청하기 위해 허용물질 목록, 인증기준, 신청 절차 및 서류와 같은 내용을 포함한 서류를 국립농산물품질관리원장에게 제출해야 합니다(법 제25조제1항 및 시행규칙 제27조제1항)【6】.\n\n2. **검증 절차 안내**: 국립농산물품질관리원장은 신청서를 접수한 후 동등성 검증 절차를 신청기관에 안내하고, 제출된 서류가 검증에 적합한지 검토할 수 있습니다【6】.\n\n3. **검증 및 보고**: 국립농산물품질관리원장은 신청된 인증제도가 동등성 인정기준과 동등하거나 그 이상임을 검증하고, 결과를 농림축산식품부장관에게 보고합니다【4】.\n\n4. **협정 체결**: 검증 결과 동등성이 인정되면, 해당 국가의 정부와 상호주의 원칙에 따라 동등성 인정 협정을 체결할 수 있습니다【4】.\n\n이와 같이 신청 절차를 진행하여야 동등성 인정을 받을 수 있습니다. 법률 자문이 아닙니다.",
+    "abstained": false,
+    "cites_expected": false,
+    "mentions": [],
+    "judgment": {
+     "verdict": "partial",
+     "false_claim": true,
+     "reason": "법령 조항을 잘못 인용하여 false_claim이 있으며, 협정 체결 부분이 모범 답안에 없는 추가 내용입니다."
+    }
+   }
+  },
+  {
+   "id": "S-AR-016",
+   "category": "administrative_rule",
+   "question": "성곽의 보존과 관리에 관한 일반지침상 성곽 수리공사의 공사 감독관은 어떤 업무를 맡나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-017",
+   "category": "administrative_rule",
+   "question": "병무청 자율적 내부통제 운영지침에 따르면, 총괄부서의 주요 역할은 어떤 것들이 있나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-018",
+   "category": "administrative_rule",
+   "question": "전기통신금융사기 신고포상금에 관한 규정에서는 포상금을 어떻게 지급해야 하는지 알려줘.",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-019",
+   "category": "administrative_rule",
+   "question": "병무청 부패신고 처리 및 신고자 보호 등에 관한 규정상 부패신고를 취하하려면 어떻게 해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-020",
+   "category": "administrative_rule",
+   "question": "국세통계센터심의회는 어떤 사항들을 심의하는 역할을 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-021",
+   "category": "administrative_rule",
+   "question": "문화체육관광부 보안업무규정 시행세칙에 따르면, 외국에 사무소를 열 때 정보보안 담당자는 어떤 역할을 해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-022",
+   "category": "administrative_rule",
+   "question": "원자력안전위원회 사이버보안 기본지침상 기관의 장과 국가정보원장은 사이버공격 정보를 어떻게 처리해야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-023",
+   "category": "administrative_rule",
+   "question": "국가인권위원회 인권전문상담사 운용에 관한 규정상 상담사는 상담 중 알게 된 내담자의 개인정보를 어떻게 다뤄야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-024",
+   "category": "administrative_rule",
+   "question": "생계유지곤란자 병역감면 처리규정에 따르면, 가족이 생계를 함께 하지 않는 경우 어떤 기준이 적용되나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  },
+  {
+   "id": "S-AR-025",
+   "category": "administrative_rule",
+   "question": "영산강유역환경청 보안업무규정 시행세칙상 암호자재를 잘못 처리했을 때 어떤 절차를 따라야 하나요?",
+   "answerable": true,
+   "ours": {
+    "answer": null,
+    "abstained": true,
+    "cites_expected": false,
+    "mentions": []
+   }
+  }
+ ]
+}

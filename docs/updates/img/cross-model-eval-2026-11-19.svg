@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img" aria-labelledby="title desc">
+<title id="title">11-16 평가를 세 모델로 다시 한 결과</title>
+<desc id="desc">GPT-6.2 Sol, Gemini 4 Neon, Claude Sonnet 5.5 각각으로 진흥과 모델 단독을 비교. 답변에서 근거로 확인된 주장 비율은 진흥 87.4, 94.8, 93.3퍼센트, 단독 70.0, 74.6, 58.3퍼센트. 계약서 27회 중 정확히 맞춘 횟수는 진흥 24, 27, 27회, 단독 0, 26, 9회.</desc>
+<defs><style>text{font-family:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#183126}.head{font-size:19px;font-weight:700}.sub{font-size:13px;fill:#57665d}.ptitle{font-size:15px;font-weight:700}.val{font-size:13px;font-weight:700}.valm{font-size:13px;font-weight:700;fill:#57665d}.axis{font-size:11px;fill:#758279}.model{font-size:13px;font-weight:700}.small{font-size:11.5px;fill:#34473d}.note{font-size:12px;fill:#57665d}.legend{font-size:13px}</style></defs>
+<rect width="980" height="470" rx="18" fill="#f7faf7"/>
+<text x="28" y="36" class="head">11-16 평가를 세 모델로 다시 한 결과</text>
+<text x="28" y="58" class="sub">2026-11-19 · 모델마다 진흥(검색·근거 확인 + 그 모델)과 같은 모델 단독을 비교</text>
+<rect x="640" y="24" width="14" height="14" rx="3" fill="#2f7d4a"/><text x="660" y="36" class="legend">진흥 + 모델</text>
+<rect x="770" y="24" width="14" height="14" rx="3" fill="#b9c7bc"/><text x="790" y="36" class="legend">모델 단독</text>
+
+<!-- Left panel: answers -->
+<rect x="24" y="74" width="458" height="320" rx="13" fill="#fff" stroke="#c8ddca"/>
+<text x="40" y="100" class="ptitle">답변: 근거 원문으로 확인된 주장 비율</text>
+<g stroke="#e3ece4" stroke-width="1"><line x1="64" y1="120" x2="464" y2="120"/><line x1="64" y1="225" x2="464" y2="225"/></g>
+<line x1="64" y1="330" x2="464" y2="330" stroke="#9fb2a4" stroke-width="1.2"/>
+<text x="58" y="124" text-anchor="end" class="axis">100%</text><text x="58" y="229" text-anchor="end" class="axis">50%</text><text x="58" y="334" text-anchor="end" class="axis">0%</text>
+<!-- GPT -->
+<rect x="86.7" y="146.5" width="40" height="183.5" rx="3" fill="#2f7d4a"/><text x="106.7" y="140.5" text-anchor="middle" class="val">87.4</text>
+<rect x="134.7" y="183" width="40" height="147" rx="3" fill="#b9c7bc"/><text x="154.7" y="177" text-anchor="middle" class="valm">70.0</text>
+<text x="106.7" y="347" text-anchor="middle" class="small">오답 6</text><text x="154.7" y="347" text-anchor="middle" class="small">오답 6</text>
+<text x="130.7" y="368" text-anchor="middle" class="model">GPT-6.2 Sol</text>
+<!-- Gemini -->
+<rect x="220" y="130.9" width="40" height="199.1" rx="3" fill="#2f7d4a"/><text x="240" y="124.9" text-anchor="middle" class="val">94.8</text>
+<rect x="268" y="173.3" width="40" height="156.7" rx="3" fill="#b9c7bc"/><text x="288" y="167.3" text-anchor="middle" class="valm">74.6</text>
+<text x="240" y="347" text-anchor="middle" class="small">오답 1</text><text x="288" y="347" text-anchor="middle" class="small">오답 6</text>
+<text x="264" y="368" text-anchor="middle" class="model">Gemini 4 Neon</text>
+<!-- Claude -->
+<rect x="353.3" y="134.1" width="40" height="195.9" rx="3" fill="#2f7d4a"/><text x="373.3" y="128.1" text-anchor="middle" class="val">93.3</text>
+<rect x="401.3" y="207.6" width="40" height="122.4" rx="3" fill="#b9c7bc"/><text x="421.3" y="201.6" text-anchor="middle" class="valm">58.3</text>
+<text x="373.3" y="347" text-anchor="middle" class="small">오답 6</text><text x="421.3" y="347" text-anchor="middle" class="small">오답 19</text>
+<text x="397.3" y="368" text-anchor="middle" class="model">Claude Sonnet 5.5</text>
+<text x="40" y="386" class="axis">생활 법률 질문 30개 · 주장 정답 수 ÷ 주장 수</text>
+
+<!-- Right panel: contracts -->
+<rect x="498" y="74" width="458" height="320" rx="13" fill="#fff" stroke="#c8ddca"/>
+<text x="514" y="100" class="ptitle">계약서: 정확히 맞춘 횟수 (27회 중)</text>
+<g stroke="#e3ece4" stroke-width="1"><line x1="538" y1="120" x2="938" y2="120"/><line x1="538" y1="190" x2="938" y2="190"/><line x1="538" y1="260" x2="938" y2="260"/></g>
+<line x1="538" y1="330" x2="938" y2="330" stroke="#9fb2a4" stroke-width="1.2"/>
+<text x="532" y="124" text-anchor="end" class="axis">27</text><text x="532" y="194" text-anchor="end" class="axis">18</text><text x="532" y="264" text-anchor="end" class="axis">9</text><text x="532" y="334" text-anchor="end" class="axis">0</text>
+<!-- GPT -->
+<rect x="560.7" y="143.3" width="40" height="186.7" rx="3" fill="#2f7d4a"/><text x="580.7" y="137.3" text-anchor="middle" class="val">24</text>
+<rect x="608.7" y="327" width="40" height="3" fill="#b9c7bc"/><text x="628.7" y="321" text-anchor="middle" class="valm">0</text>
+<text x="580.7" y="347" text-anchor="middle" class="small">경고 0</text><text x="628.7" y="347" text-anchor="middle" class="small">경고 37</text>
+<text x="604.7" y="368" text-anchor="middle" class="model">GPT-6.2 Sol</text>
+<!-- Gemini -->
+<rect x="694" y="120" width="40" height="210" rx="3" fill="#2f7d4a"/><text x="714" y="114" text-anchor="middle" class="val">27</text>
+<rect x="742" y="127.8" width="40" height="202.2" rx="3" fill="#b9c7bc"/><text x="762" y="121.8" text-anchor="middle" class="valm">26</text>
+<text x="714" y="347" text-anchor="middle" class="small">경고 0</text><text x="762" y="347" text-anchor="middle" class="small">경고 1</text>
+<text x="738" y="368" text-anchor="middle" class="model">Gemini 4 Neon</text>
+<!-- Claude -->
+<rect x="827.3" y="120" width="40" height="210" rx="3" fill="#2f7d4a"/><text x="847.3" y="114" text-anchor="middle" class="val">27</text>
+<rect x="875.3" y="260" width="40" height="70" rx="3" fill="#b9c7bc"/><text x="895.3" y="254" text-anchor="middle" class="valm">9</text>
+<text x="847.3" y="347" text-anchor="middle" class="small">경고 0</text><text x="895.3" y="347" text-anchor="middle" class="small">경고 27</text>
+<text x="871.3" y="368" text-anchor="middle" class="model">Claude Sonnet 5.5</text>
+<text x="514" y="386" class="axis">공단 답변 기준 계약서 9건 × 3회 · 경고 = 기준 밖 조항에 낸 불필요한 경고</text>
+
+<text x="28" y="420" class="note">· 답변 채점: solar-pro4가 주장마다 법령·판례 원문과 대조. 사람 검수 없음, 모델마다 1회 실행. 진흥은 30문항 중 2~5문항에 답하지 않음.</text>
+<text x="28" y="440" class="note">· GPT 진흥은 중개수수료 조항(KC-05)을 3회 모두 놓침. Gemini는 단독으로도 계약서를 거의 맞혀 차이가 작음.</text>
+<text x="28" y="460" class="note">· 자세한 표와 한계: docs/updates/2026-11-19-cross-model-eval.md</text>
+</svg>

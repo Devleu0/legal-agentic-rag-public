@@ -1,0 +1,309 @@
+{
+ "evaluation": "agreement of two judges on the same claims",
+ "as_of": "2026-11-26",
+ "method": "Cohen's kappa and Gwet's AC1 over correct, wrong, unverifiable; question-level bootstrap, 2000 draws, seed 20261126",
+ "models": [
+  {
+   "answer_model": "gpt-6.2-sol",
+   "judges": [
+    "solar-pro4",
+    "claude-haiku-5-5"
+   ],
+   "first": "data/eval/reports/claims_gpt-6.2-sol_20261125_024429.json",
+   "second": "data/eval/klac/reports/claims_haiku_on_gpt-6.2-sol.json",
+   "all": {
+    "claims": 1045,
+    "agreement": 0.8517,
+    "kappa": 0.5291,
+    "ac1": 0.8243,
+    "correct_vs_wrong": 0.0478,
+    "table": {
+     "correct": {
+      "correct": 779,
+      "wrong": 45,
+      "unverifiable": 77
+     },
+     "wrong": {
+      "correct": 5,
+      "wrong": 7,
+      "unverifiable": 6
+     },
+     "unverifiable": {
+      "correct": 19,
+      "wrong": 3,
+      "unverifiable": 104
+     }
+    },
+    "agreement_ci95": [
+     0.8291,
+     0.8737
+    ],
+    "kappa_ci95": [
+     0.4609,
+     0.5928
+    ],
+    "ac1_ci95": [
+     0.7958,
+     0.8522
+    ],
+    "correct_vs_wrong_ci95": [
+     0.0349,
+     0.0622
+    ]
+   },
+   "by_system": {
+    "ours": {
+     "claims": 574,
+     "agreement": 0.8902,
+     "kappa": 0.449,
+     "ac1": 0.8783,
+     "correct_vs_wrong": 0.0436,
+     "table": {
+      "correct": {
+       "correct": 481,
+       "wrong": 24,
+       "unverifiable": 30
+      },
+      "wrong": {
+       "correct": 1,
+       "wrong": 1,
+       "unverifiable": 1
+      },
+      "unverifiable": {
+       "correct": 7,
+       "wrong": 0,
+       "unverifiable": 29
+      }
+     },
+     "agreement_ci95": [
+      0.8616,
+      0.9165
+     ],
+     "kappa_ci95": [
+      0.3176,
+      0.565
+     ],
+     "ac1_ci95": [
+      0.8456,
+      0.9082
+     ],
+     "correct_vs_wrong_ci95": [
+      0.0246,
+      0.0669
+     ]
+    },
+    "alone": {
+     "claims": 471,
+     "agreement": 0.8047,
+     "kappa": 0.5441,
+     "ac1": 0.7522,
+     "correct_vs_wrong": 0.0531,
+     "table": {
+      "correct": {
+       "correct": 298,
+       "wrong": 21,
+       "unverifiable": 47
+      },
+      "wrong": {
+       "correct": 4,
+       "wrong": 6,
+       "unverifiable": 5
+      },
+      "unverifiable": {
+       "correct": 12,
+       "wrong": 3,
+       "unverifiable": 75
+      }
+     },
+     "agreement_ci95": [
+      0.7731,
+      0.8372
+     ],
+     "kappa_ci95": [
+      0.4731,
+      0.611
+     ],
+     "ac1_ci95": [
+      0.7087,
+      0.7951
+     ],
+     "correct_vs_wrong_ci95": [
+      0.0349,
+      0.0719
+     ]
+    }
+   }
+  },
+  {
+   "answer_model": "gemini-4-neon",
+   "judges": [
+    "solar-pro4",
+    "claude-haiku-5-5"
+   ],
+   "first": "data/eval/reports/claims_gemini-4-neon_20261125_030401.json",
+   "second": "data/eval/klac/reports/claims_haiku_on_gemini-4-neon.json",
+   "all": {
+    "claims": 1196,
+    "agreement": 0.8645,
+    "kappa": 0.6371,
+    "ac1": 0.8336,
+    "correct_vs_wrong": 0.0502,
+    "table": {
+     "correct": {
+      "correct": 852,
+      "wrong": 51,
+      "unverifiable": 58
+     },
+     "wrong": {
+      "correct": 9,
+      "wrong": 18,
+      "unverifiable": 8
+     },
+     "unverifiable": {
+      "correct": 21,
+      "wrong": 15,
+      "unverifiable": 164
+     }
+    },
+    "agreement_ci95": [
+     0.8418,
+     0.8873
+    ],
+    "kappa_ci95": [
+     0.5806,
+     0.6928
+    ],
+    "ac1_ci95": [
+     0.8027,
+     0.8625
+    ],
+    "correct_vs_wrong_ci95": [
+     0.0362,
+     0.0653
+    ]
+   },
+   "by_system": {
+    "ours": {
+     "claims": 624,
+     "agreement": 0.8958,
+     "kappa": 0.4525,
+     "ac1": 0.885,
+     "correct_vs_wrong": 0.0513,
+     "table": {
+      "correct": {
+       "correct": 533,
+       "wrong": 27,
+       "unverifiable": 17
+      },
+      "wrong": {
+       "correct": 5,
+       "wrong": 3,
+       "unverifiable": 4
+      },
+      "unverifiable": {
+       "correct": 5,
+       "wrong": 7,
+       "unverifiable": 23
+      }
+     },
+     "agreement_ci95": [
+      0.8711,
+      0.9188
+     ],
+     "kappa_ci95": [
+      0.3365,
+      0.5539
+     ],
+     "ac1_ci95": [
+      0.8554,
+      0.9118
+     ],
+     "correct_vs_wrong_ci95": [
+      0.0322,
+      0.0736
+     ]
+    },
+    "alone": {
+     "claims": 572,
+     "agreement": 0.8304,
+     "kappa": 0.6642,
+     "ac1": 0.7735,
+     "correct_vs_wrong": 0.049,
+     "table": {
+      "correct": {
+       "correct": 319,
+       "wrong": 24,
+       "unverifiable": 41
+      },
+      "wrong": {
+       "correct": 4,
+       "wrong": 15,
+       "unverifiable": 4
+      },
+      "unverifiable": {
+       "correct": 16,
+       "wrong": 8,
+       "unverifiable": 141
+      }
+     },
+     "agreement_ci95": [
+      0.7901,
+      0.867
+     ],
+     "kappa_ci95": [
+      0.5913,
+      0.7337
+     ],
+     "ac1_ci95": [
+      0.7171,
+      0.8239
+     ],
+     "correct_vs_wrong_ci95": [
+      0.0313,
+      0.0694
+     ]
+    }
+   }
+  }
+ ],
+ "total": {
+  "claims": 2241,
+  "agreement": 0.8585,
+  "kappa": 0.592,
+  "ac1": 0.8291,
+  "correct_vs_wrong": 0.0491,
+  "table": {
+   "correct": {
+    "correct": 1631,
+    "wrong": 96,
+    "unverifiable": 135
+   },
+   "wrong": {
+    "correct": 14,
+    "wrong": 25,
+    "unverifiable": 14
+   },
+   "unverifiable": {
+    "correct": 40,
+    "wrong": 18,
+    "unverifiable": 268
+   }
+  },
+  "agreement_ci95": [
+   0.8411,
+   0.8746
+  ],
+  "kappa_ci95": [
+   0.5445,
+   0.6334
+  ],
+  "ac1_ci95": [
+   0.8069,
+   0.8494
+  ],
+  "correct_vs_wrong_ci95": [
+   0.0394,
+   0.0593
+  ]
+ }
+}

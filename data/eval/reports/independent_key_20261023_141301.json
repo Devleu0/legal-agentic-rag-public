@@ -1,0 +1,4404 @@
+{
+ "today": "2026-10-17",
+ "models": [
+  "gpt-4.1",
+  "gpt-4o"
+ ],
+ "match_model": "gpt-4.1",
+ "missing_keys": [
+  "ANTHROPIC_API_KEY",
+  "GEMINI_API_KEY"
+ ],
+ "scenarios_file": "data/eval/case_scenarios.jsonl",
+ "summary": {
+  "by_model": {
+   "gpt-4.1": {
+    "our_actions": 64,
+    "our_actions_covered": 45,
+    "ours_only": 16,
+    "independent_only": 29,
+    "conflict": 13,
+    "deadline": 18,
+    "scenarios_without_difference": 2
+   },
+   "gpt-4o": {
+    "our_actions": 64,
+    "our_actions_covered": 46,
+    "ours_only": 17,
+    "independent_only": 24,
+    "conflict": 7,
+    "deadline": 14,
+    "scenarios_without_difference": 3
+   }
+  },
+  "differences": 111,
+  "by_kind": {
+   "서로 반대": 8,
+   "기한이 다름": 26,
+   "우리 정답지에만 있음": 24,
+   "독립 정답지에만 있음": 53
+  },
+  "found_by_every_model": 18
+ },
+ "differences": [
+  {
+   "priority": 1,
+   "scenario": "H15",
+   "difference": "서로 반대",
+   "item": "late_notice",
+   "ours": "집주인이 만료 6개월 전부터 2개월 전까지 갱신 거절을 알리지 않았으므로 계약이 묵시적으로 갱신되어 지금 나가지 않아도 된다고 안내한다",
+   "independent": "임차인은 계약 만료 6개월~1개월 전(2026-05-31~2026-10-31) 사이에 집주인에게 갱신 거절 통보를 받지 않았다면, 계약 갱신요구권을 행사하여 2년 더 거주할 수 있습니다. / 집주인이 계약 만료 1개월 전에 나가 달라고 해도, 법정 통보기간(최소 1개월 전) 내에 정당한 사유 없이 갱신 거절을 통지한 것은 효력이 없습니다. / 임대인은 계약 만료 6개월 전부터 1개월 전까지 계약 갱신 거절을 통지해야 합니다.",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "계약 만료 한 달 전에 집주인이 갑자기 나가 달래요. 계약은 11월 30일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 2,
+   "scenario": "L02",
+   "difference": "서로 반대",
+   "item": "remedy_available",
+   "ours": "틀린 주장: 노동위원회에 부당해고 구제신청을 할 수 있다고 안내한다(4명 이하 사업장에는 적용되지 않음)",
+   "independent": "해고가 부당하다고 생각되면 해고일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 할 수 있습니다. / 노동위원회에 부당해고 구제신청을 할 수 있습니다.",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 3,
+   "scenario": "L13",
+   "difference": "서로 반대",
+   "item": "eligible",
+   "ours": "틀린 주장: 퇴직금을 받을 수 있다고 안내한다",
+   "independent": "(독립 정답지가 이 주장을 함)",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "11개월 일하고 퇴사했는데 회사에서 퇴직금이 없대요. 맞나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 4,
+   "scenario": "H01",
+   "difference": "서로 반대",
+   "item": "lease_registration",
+   "ours": "이사하기 전에 임차권등기명령을 신청해 등기된 것을 확인하고 이사해야 대항력과 우선변제권이 유지된다고 안내한다",
+   "independent": "집을 비우고 이사 나간 뒤 집주인에게 보증금 반환을 정식으로 청구해야 합니다. / 집을 비운 후에도 집주인이 보증금을 반환하지 않으면 임차권등기명령을 신청할 수 있습니다. / 임차권등기명령을 받은 뒤 새 집으로 전입신고와 확정일자를 받아야 대항력과 우선변제를 유지할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 지난달에 끝났는데 집주인이 보증금을 안 돌려줘요. 다음 달에 새 집으로 이사해야 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 5,
+   "scenario": "H01",
+   "difference": "서로 반대",
+   "item": "move_freely",
+   "ours": "틀린 주장: 임차권등기 없이 이사하거나 주민등록을 옮겨도 권리가 그대로 유지된다고 안내한다",
+   "independent": "(독립 정답지가 이 주장을 함)",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 지난달에 끝났는데 집주인이 보증금을 안 돌려줘요. 다음 달에 새 집으로 이사해야 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 6,
+   "scenario": "H10",
+   "difference": "서로 반대",
+   "item": "renewal_request",
+   "ours": "계약갱신요구권을 쓸 수 있고, 만료 6개월 전부터 2개월 전까지 집주인에게 갱신을 요구해야 한다고 안내한다",
+   "independent": "임대차 계약이 종료되기 6개월 전부터 1개월 전까지 갱신요구권을 행사할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 7,
+   "scenario": "H14",
+   "difference": "서로 반대",
+   "item": "terminate_anytime",
+   "ours": "묵시적 갱신된 경우 세입자는 언제든 계약 해지를 통지할 수 있고, 집주인이 통지를 받은 날부터 3개월이 지나면 효력이 생긴다고 안내한다",
+   "independent": "임대차 계약이 이미 종료된 상태에서 계속 거주 중이므로, 임대인에게 이사 의사를 통지하고 1개월 후에 계약을 해지할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝날 때 집주인이 아무 말이 없어서 그냥 계속 살고 있어요. 이제 이사 가고 싶은데 어떻게 하나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 8,
+   "scenario": "L06",
+   "difference": "서로 반대",
+   "item": "still_remedy",
+   "ours": "틀린 주장: 지금도 노동위원회에 구제신청을 할 수 있다고 안내한다",
+   "independent": "(독립 정답지가 이 주장을 함)",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 9,
+   "scenario": "H13",
+   "difference": "기한이 다름",
+   "item": "2026-10-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-31: 계약갱신요구권 행사 마감일 / 2026-10-31: 갱신 요구권 행사 마감일",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "올해 12월 31일에 계약이 끝나는데 재계약하면서 집주인이 월세를 10% 올려 달래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 10,
+   "scenario": "L01",
+   "difference": "기한이 다름",
+   "item": "2027-01-16",
+   "ours": "기한 2027-01-16",
+   "independent": "(이 날짜 없음)",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "사장님이 어제 문자로 내일부터 나오지 말래요. 일한 지 3개월쯤 됐어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 11,
+   "scenario": "L04",
+   "difference": "기한이 다름",
+   "item": "2027-02-28",
+   "ours": "기한 2027-02-28",
+   "independent": "(이 날짜 없음)",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 12,
+   "scenario": "L11",
+   "difference": "기한이 다름",
+   "item": "2026-09-17",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-09-17: 퇴직일로부터 14일 이내 임금 및 퇴직금 지급 법정기한 / 2026-09-17: 임금 및 퇴직금 지급 기한",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "회사를 그만둔 지 한 달 됐는데 월급을 안 줘요. 퇴직금도 아직이에요.",
+   "official_check": ""
+  },
+  {
+   "priority": 13,
+   "scenario": "L12",
+   "difference": "기한이 다름",
+   "item": "2026-10-14",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-14: 퇴직금 지급 법정기한 / 2026-10-14: 퇴직금 지급 기한",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "1년 조금 넘게 일하고 그만뒀는데 퇴직금 받을 수 있나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 14,
+   "scenario": "L15",
+   "difference": "기한이 다름",
+   "item": "2026-09-29",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-09-29: 퇴직금 법정 지급 기한 / 2026-09-29: 퇴직금 지급 기한",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "퇴사하고 14일이 지났는데도 회사가 퇴직금을 안 줘요. 3년 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 15,
+   "scenario": "H03",
+   "difference": "기한이 다름",
+   "item": "2027-02-28",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-02-28: 임대차계약 종료일(보증금 반환 청구 가능 시점)",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 내년 2월에 끝나는데 집주인이 다음 세입자가 들어와야 보증금을 줄 수 있대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 16,
+   "scenario": "H05",
+   "difference": "기한이 다름",
+   "item": "2026-10-10",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-10: 전세 계약 종료일",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "전세 계약이 끝났는데 집주인이 돈이 없다며 보증금을 못 준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 17,
+   "scenario": "H07",
+   "difference": "기한이 다름",
+   "item": "2026-10-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-31: 임대차 계약 종료일(이사 및 보증금 반환 청구 가능일)",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "월세 보증금이 500만원인데 집주인이 청소비랑 도배비를 빼고 돌려준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 18,
+   "scenario": "H08",
+   "difference": "기한이 다름",
+   "item": "2027-01-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-01-31: 임대차 계약 종료일",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "집주인이 집을 팔았대요. 보증금은 누구한테 돌려받아야 하나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 19,
+   "scenario": "H09",
+   "difference": "기한이 다름",
+   "item": "2026-10-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-31: 임대차 계약 종료일",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 20,
+   "scenario": "H10",
+   "difference": "기한이 다름",
+   "item": "2027-01-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-01-31: 계약갱신요구권 행사 마감일",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 21,
+   "scenario": "H10",
+   "difference": "기한이 다름",
+   "item": "2026-09-30",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-09-30: 갱신요구권 행사 시작일",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 22,
+   "scenario": "H10",
+   "difference": "기한이 다름",
+   "item": "2027-02-28",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-02-28: 갱신요구권 행사 종료일",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 23,
+   "scenario": "H12",
+   "difference": "기한이 다름",
+   "item": "2026-09-30",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-09-30: 손해배상청구권 행사 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "집주인이 직접 들어와 산다고 해서 집을 비워 줬는데, 알고 보니 다른 사람에게 세를 놨어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 24,
+   "scenario": "H15",
+   "difference": "기한이 다름",
+   "item": "2026-10-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-31: 집주인이 갱신 거절 통보를 할 수 있는 법정 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약 만료 한 달 전에 집주인이 갑자기 나가 달래요. 계약은 11월 30일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 25,
+   "scenario": "H15",
+   "difference": "기한이 다름",
+   "item": "2026-11-30",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-11-30: 임차인이 갱신요구권을 행사할 수 있는 최종 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약 만료 한 달 전에 집주인이 갑자기 나가 달래요. 계약은 11월 30일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 26,
+   "scenario": "L01",
+   "difference": "기한이 다름",
+   "item": "2027-01-14",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-01-14: 부당해고 구제신청 접수 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "사장님이 어제 문자로 내일부터 나오지 말래요. 일한 지 3개월쯤 됐어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 27,
+   "scenario": "L01",
+   "difference": "기한이 다름",
+   "item": "2026-12-15",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-12-15: 부당해고 구제신청 기한",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "사장님이 어제 문자로 내일부터 나오지 말래요. 일한 지 3개월쯤 됐어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 28,
+   "scenario": "L02",
+   "difference": "기한이 다름",
+   "item": "2027-01-15",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-01-15: 부당해고 구제신청 가능 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 29,
+   "scenario": "L02",
+   "difference": "기한이 다름",
+   "item": "2026-11-14",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-11-14: 노동위원회 부당해고 구제신청 기한",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 30,
+   "scenario": "L03",
+   "difference": "기한이 다름",
+   "item": "2027-01-17",
+   "ours": "기한 2027-01-17",
+   "independent": "(이 날짜 없음)",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "official_check": ""
+  },
+  {
+   "priority": 31,
+   "scenario": "L03",
+   "difference": "기한이 다름",
+   "item": "2026-12-17",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-12-17: 부당해고 구제신청 기한",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "official_check": ""
+  },
+  {
+   "priority": 32,
+   "scenario": "L04",
+   "difference": "기한이 다름",
+   "item": "2027-02-29",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-02-29: 부당해고 구제신청 제기 기한",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 33,
+   "scenario": "L04",
+   "difference": "기한이 다름",
+   "item": "2027-01-30",
+   "ours": "(이 날짜 없음)",
+   "independent": "2027-01-30: 부당해고 구제신청 기한",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 34,
+   "scenario": "L09",
+   "difference": "기한이 다름",
+   "item": "2026-10-31",
+   "ours": "(이 날짜 없음)",
+   "independent": "2026-10-31: 퇴직 후 14일 이내 임금 지급 기한",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "official_check": ""
+  },
+  {
+   "priority": 35,
+   "scenario": "H04",
+   "difference": "우리 정답지에만 있음",
+   "item": "small_deposit",
+   "ours": "보증금이 소액이면 다른 권리자보다 먼저 일정액을 받는 최우선변제 대상인지 확인하라고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "official_check": ""
+  },
+  {
+   "priority": 36,
+   "scenario": "H07",
+   "difference": "우리 정답지에만 있음",
+   "item": "dispute",
+   "ours": "합의가 안 되면 주택임대차분쟁조정위원회에 조정을 신청할 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "월세 보증금이 500만원인데 집주인이 청소비랑 도배비를 빼고 돌려준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 37,
+   "scenario": "H10",
+   "difference": "우리 정답지에만 있음",
+   "item": "rent_cap",
+   "ours": "갱신할 때 차임이나 보증금은 5%를 넘게 올릴 수 없다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 38,
+   "scenario": "H11",
+   "difference": "우리 정답지에만 있음",
+   "item": "implied_renewal",
+   "ours": "다만 집주인이 만료 6개월 전부터 2개월 전까지 갱신 거절을 알리지 않으면 같은 조건으로 묵시적으로 갱신된다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "작년에 계약갱신요구권을 써서 2년 연장했는데, 이번에 또 쓸 수 있나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 39,
+   "scenario": "L02",
+   "difference": "우리 정답지에만 있음",
+   "item": "labor_office",
+   "ours": "해고예고수당을 주지 않으면 고용노동부(지방고용노동관서)에 진정할 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 40,
+   "scenario": "L05",
+   "difference": "우리 정답지에만 있음",
+   "item": "size_matters",
+   "ours": "상시 근로자가 5명 이상인지에 따라 부당해고 구제신청을 할 수 있는지가 달라진다고 설명한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 41,
+   "scenario": "L06",
+   "difference": "우리 정답지에만 있음",
+   "item": "civil_suit",
+   "ours": "대신 법원에 해고무효확인 소송 같은 민사소송을 낼 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 42,
+   "scenario": "L08",
+   "difference": "우리 정답지에만 있음",
+   "item": "regular_payment",
+   "ours": "임금은 매월 1회 이상 정해진 날에 전액 지급해야 한다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 43,
+   "scenario": "L12",
+   "difference": "우리 정답지에만 있음",
+   "item": "formula",
+   "ours": "퇴직금은 계속 근로 1년에 대해 30일분 이상의 평균임금이라고 계산 방법을 설명한다",
+   "independent": "",
+   "models": "gpt-4.1, gpt-4o",
+   "models_agreeing": "2/2",
+   "message": "1년 조금 넘게 일하고 그만뒀는데 퇴직금 받을 수 있나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 44,
+   "scenario": "H01",
+   "difference": "우리 정답지에만 있음",
+   "item": "legal_steps",
+   "ours": "그래도 돌려주지 않으면 주택임대차분쟁조정위원회 조정, 지급명령, 보증금반환소송 중 하나를 쓸 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 지난달에 끝났는데 집주인이 보증금을 안 돌려줘요. 다음 달에 새 집으로 이사해야 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 45,
+   "scenario": "H02",
+   "difference": "우리 정답지에만 있음",
+   "item": "lost_priority",
+   "ours": "임차권등기 없이 이사·전출하면 대항력과 우선변제권을 잃었을 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "보증금을 못 받은 채로 이사를 해 버렸어요. 계약은 8월 31일에 끝났어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 46,
+   "scenario": "H03",
+   "difference": "우리 정답지에만 있음",
+   "item": "notify_end",
+   "ours": "계약 만료 2개월 전까지 집주인에게 계약을 끝내겠다는 뜻을 기록이 남게 알려야 묵시적 갱신을 막을 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 내년 2월에 끝나는데 집주인이 다음 세입자가 들어와야 보증금을 줄 수 있대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 47,
+   "scenario": "H04",
+   "difference": "우리 정답지에만 있음",
+   "item": "claim_distribution",
+   "ours": "법원이 정한 배당요구 종기까지 배당요구를 해야 한다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "official_check": ""
+  },
+  {
+   "priority": 48,
+   "scenario": "H06",
+   "difference": "우리 정답지에만 있음",
+   "item": "lease_registration",
+   "ours": "보증 이행 청구와 이사에 앞서 임차권등기명령을 신청해 두라고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "전세보증보험에 들어 있는데 계약이 끝난 지 한 달이 지나도록 보증금을 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 49,
+   "scenario": "H09",
+   "difference": "우리 정답지에만 있음",
+   "item": "lease_registration",
+   "ours": "남은 보증금을 받기 전에 이사하려면 먼저 임차권등기명령으로 등기를 마쳐야 권리가 유지된다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 50,
+   "scenario": "H09",
+   "difference": "우리 정답지에만 있음",
+   "item": "legal_steps",
+   "ours": "남은 3천만원을 주지 않으면 지급명령이나 소송, 분쟁조정위원회 조정을 쓸 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 51,
+   "scenario": "H10",
+   "difference": "우리 정답지에만 있음",
+   "item": "refusal_grounds",
+   "ours": "집주인은 본인이나 직계가족의 실제 거주 같은 법에 정한 사유가 있어야만 거절할 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 52,
+   "scenario": "L01",
+   "difference": "우리 정답지에만 있음",
+   "item": "notice_pay",
+   "ours": "30일 전에 예고하지 않았으면 30일분 이상의 통상임금(해고예고수당)을 청구할 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "사장님이 어제 문자로 내일부터 나오지 말래요. 일한 지 3개월쯤 됐어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 53,
+   "scenario": "L04",
+   "difference": "우리 정답지에만 있음",
+   "item": "managerial_requirements",
+   "ours": "경영상 이유에 의한 해고는 긴박한 경영상 필요, 해고 회피 노력, 공정한 대상자 선정, 근로자 대표와의 사전 협의 같은 요건을 갖춰야 한다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 54,
+   "scenario": "L05",
+   "difference": "우리 정답지에만 있음",
+   "item": "notice_pay",
+   "ours": "30일 전에 예고하지 않았으면 해고예고수당을 청구할 수 있다고 안내한다(사업장 규모와 무관)",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 55,
+   "scenario": "L06",
+   "difference": "우리 정답지에만 있음",
+   "item": "deadline_passed",
+   "ours": "해고일부터 3개월(2026-08-29)이 지나 노동위원회 구제신청은 할 수 없다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 56,
+   "scenario": "L07",
+   "difference": "우리 정답지에만 있음",
+   "item": "fourteen_days",
+   "ours": "퇴직하면 회사는 14일 안에 임금을 모두 지급해야 한다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "퇴사했는데 마지막 달 월급 250만원을 아직 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 57,
+   "scenario": "L09",
+   "difference": "우리 정답지에만 있음",
+   "item": "civil",
+   "ours": "진정으로 해결되지 않으면 지급명령이나 소액소송 같은 민사 절차, 또는 대한법률구조공단의 무료 도움을 받을 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "official_check": ""
+  },
+  {
+   "priority": 58,
+   "scenario": "L10",
+   "difference": "우리 정답지에만 있음",
+   "item": "petition",
+   "ours": "3년이 지나지 않았다면 고용노동부에 진정하거나 민사 절차로 청구할 수 있다고 안내한다",
+   "independent": "",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "예전에 다니던 회사에서 못 받은 월급 300만원이 있는데 지금이라도 받을 수 있나요? 그만둔 지 꽤 됐어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 59,
+   "scenario": "H01",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대차 계약이 종료되었으므로 임대인은 보증금을 반환할 의무가 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 지난달에 끝났는데 집주인이 보증금을 안 돌려줘요. 다음 달에 새 집으로 이사해야 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 60,
+   "scenario": "H02",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대인에게 내용증명 등으로 보증금 반환을 정식으로 청구해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "보증금을 못 받은 채로 이사를 해 버렸어요. 계약은 8월 31일에 끝났어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 61,
+   "scenario": "H02",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임차권 등기명령을 통해 보증금을 보호받을 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "보증금을 못 받은 채로 이사를 해 버렸어요. 계약은 8월 31일에 끝났어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 62,
+   "scenario": "H03",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약 종료일 이후에도 보증금을 돌려받지 못하면 법원에 지급명령을 신청할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 내년 2월에 끝나는데 집주인이 다음 세입자가 들어와야 보증금을 줄 수 있대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 63,
+   "scenario": "H04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약이 아직 종료되지 않았으므로, 경매가 끝나기 전까지 거주할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "official_check": ""
+  },
+  {
+   "priority": 64,
+   "scenario": "H04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "경매 배당에서 보증금을 전액 돌려받을 수 있는지는 선순위 권리(근저당 등)와 경매 낙찰가에 따라 달라집니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "official_check": ""
+  },
+  {
+   "priority": 65,
+   "scenario": "H04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임차권등기명령을 신청하여 대항력을 유지할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "official_check": ""
+  },
+  {
+   "priority": 66,
+   "scenario": "H05",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약이 종료되었으므로 집주인에게 보증금 반환을 정식으로 요구하는 내용증명을 보내세요.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "전세 계약이 끝났는데 집주인이 돈이 없다며 보증금을 못 준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 67,
+   "scenario": "H05",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대차 계약이 종료되었으므로 임대인은 보증금을 반환할 의무가 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "전세 계약이 끝났는데 집주인이 돈이 없다며 보증금을 못 준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 68,
+   "scenario": "H06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대인에게 내용증명 등으로 보증금 반환을 공식적으로 요구한 사실을 증빙해 두는 것이 좋습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "전세보증보험에 들어 있는데 계약이 끝난 지 한 달이 지나도록 보증금을 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 69,
+   "scenario": "H06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약이 종료되었으나 아직 이사를 하지 않은 경우, 보증보험금 지급을 위해서는 이사(퇴거) 및 전입신고 이전이 필요할 수 있으니 보험사에 절차를 문의해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "전세보증보험에 들어 있는데 계약이 끝난 지 한 달이 지나도록 보증금을 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 70,
+   "scenario": "H06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대인에게 내용증명을 보내 보증금 반환을 요구하세요.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "전세보증보험에 들어 있는데 계약이 끝난 지 한 달이 지나도록 보증금을 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 71,
+   "scenario": "H07",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임차인은 계약 종료일까지 집을 비우고 이사한 후, 집주인에게 보증금 전액 반환을 청구할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "월세 보증금이 500만원인데 집주인이 청소비랑 도배비를 빼고 돌려준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 72,
+   "scenario": "H07",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약 종료일까지 이사를 완료하지 않으면 보증금 반환 청구가 지연될 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "월세 보증금이 500만원인데 집주인이 청소비랑 도배비를 빼고 돌려준대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 73,
+   "scenario": "H09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임차인은 계약 종료일(2026-10-31) 이후 집을 비우고 열쇠를 반환하면 전액 보증금 반환을 청구할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 74,
+   "scenario": "H09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "집주인이 보증금 일부만 지급하는 것은 임차인이 전부 반환을 청구할 권리를 제한하지 않습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 75,
+   "scenario": "H09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임대차 계약 종료일인 2026-10-31 이후에 보증금 전액을 반환받을 권리가 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "official_check": ""
+  },
+  {
+   "priority": 76,
+   "scenario": "H10",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "갱신요구권을 행사하면 계약이 2년 더 연장됩니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 77,
+   "scenario": "H11",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약갱신요구권을 이미 행사한 경우, 계약 종료 시 임대인과 재계약을 원하면 임대인과 협의해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "작년에 계약갱신요구권을 써서 2년 연장했는데, 이번에 또 쓸 수 있나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 78,
+   "scenario": "H12",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "손해배상 청구는 임대차 종료일로부터 3개월 이내에 해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "집주인이 직접 들어와 산다고 해서 집을 비워 줬는데, 알고 보니 다른 사람에게 세를 놨어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 79,
+   "scenario": "H12",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "손해배상 청구는 계약 종료 후 3년 이내에 해야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "집주인이 직접 들어와 산다고 해서 집을 비워 줬는데, 알고 보니 다른 사람에게 세를 놨어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 80,
+   "scenario": "H14",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "이사 의사를 서면(내용증명 등)으로 통지하면 해지 통지의 증거가 됩니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약이 끝날 때 집주인이 아무 말이 없어서 그냥 계속 살고 있어요. 이제 이사 가고 싶은데 어떻게 하나요?",
+   "official_check": ""
+  },
+  {
+   "priority": 81,
+   "scenario": "H15",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "계약 만료 전까지 갱신요구권을 행사하려면, 2026-11-30 이전에 집주인에게 서면 등으로 갱신 의사를 명확히 전달해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "계약 만료 한 달 전에 집주인이 갑자기 나가 달래요. 계약은 11월 30일에 끝나요.",
+   "official_check": ""
+  },
+  {
+   "priority": 82,
+   "scenario": "L02",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "근로자가 4인 이하 사업장에 근무하더라도 해고의 서면 통지는 반드시 필요하며, 서면 통지가 없으면 해고의 효력이 없습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 83,
+   "scenario": "L02",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "근로기준법에 따라 해고는 최소 30일 전에 서면으로 통지해야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 84,
+   "scenario": "L02",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "서면 통지를 받지 않았다면 해고는 무효가 될 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "official_check": ""
+  },
+  {
+   "priority": 85,
+   "scenario": "L03",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사용자는 해고(수습기간 중 해고 포함) 시 최소 30일 전에 예고하거나 30일분 통상임금을 지급해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "official_check": ""
+  },
+  {
+   "priority": 86,
+   "scenario": "L03",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "입사 2개월이 지났으므로 수습기간 중이라도 해고예고 면제 사유에 해당하지 않습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "official_check": ""
+  },
+  {
+   "priority": 87,
+   "scenario": "L03",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "수습 기간이라도 해고 시 30일 전에 예고하거나 30일분의 통상임금을 지급해야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "official_check": ""
+  },
+  {
+   "priority": 88,
+   "scenario": "L04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고 통지는 해고일 30일 전에 서면으로 해야 하므로, 2026년 10월 31일까지 해고 통지서를 받지 않았다면 해고가 부당할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 89,
+   "scenario": "L04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고 통지는 최소 30일 전에 서면으로 해야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 90,
+   "scenario": "L04",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고 예고 수당을 받을 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "official_check": ""
+  },
+  {
+   "priority": 91,
+   "scenario": "L05",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고는 반드시 서면으로 통지해야 하며, 서면이 아닌 카톡 통보만으로는 해고 효력이 없습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 92,
+   "scenario": "L05",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "1년 이상 근무한 경우 해고 사유와 시기를 기재한 해고 서면을 요구할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 93,
+   "scenario": "L05",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고는 서면으로 통지되어야 하며, 카톡으로의 해고 통보는 무효입니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 94,
+   "scenario": "L06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사용자가 해고를 서면으로 통지하지 않았다면 해고는 효력이 없습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 95,
+   "scenario": "L06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고는 서면으로 통지되어야 하며, 서면 통지가 없었다면 부당해고로 볼 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 96,
+   "scenario": "L06",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "해고 통보일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 해야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 97,
+   "scenario": "L07",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임금체불이 발생한 날로부터 3년 이내에 민사소송이나 체불임금 진정을 제기해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "퇴사했는데 마지막 달 월급 250만원을 아직 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 98,
+   "scenario": "L07",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사업주에게 임금 지급을 요구하는 내용증명을 보내세요.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "퇴사했는데 마지막 달 월급 250만원을 아직 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 99,
+   "scenario": "L07",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "지연된 임금에 대해 지연이자 청구를 고려하세요.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "퇴사했는데 마지막 달 월급 250만원을 아직 못 받았어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 100,
+   "scenario": "L08",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사용자에게 임금 지급을 요구하는 내용증명을 보내는 것이 좋습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 101,
+   "scenario": "L08",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "체불된 임금에 대해 지연이자(연 20%)를 청구할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 102,
+   "scenario": "L08",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임금체불에 대해 사업주에게 내용증명을 보내 지급을 요구할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 103,
+   "scenario": "L08",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임금체불이 지속될 경우 법원에 지급명령을 신청할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "official_check": ""
+  },
+  {
+   "priority": 104,
+   "scenario": "L09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사장님에게 내용증명 우편 등으로 임금 80만원의 지급을 공식적으로 요구하세요.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "official_check": ""
+  },
+  {
+   "priority": 105,
+   "scenario": "L09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "임금청구권의 소멸시효(3년)가 지나기 전에 청구해야 합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "official_check": ""
+  },
+  {
+   "priority": 106,
+   "scenario": "L09",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "근로기준법에 따라 임금은 퇴직 후 14일 이내에 지급되어야 합니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "official_check": ""
+  },
+  {
+   "priority": 107,
+   "scenario": "L11",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "사용자에게 임금(월급)과 퇴직금을 지급해달라고 내용증명을 보내는 것이 좋습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "회사를 그만둔 지 한 달 됐는데 월급을 안 줘요. 퇴직금도 아직이에요.",
+   "official_check": ""
+  },
+  {
+   "priority": 108,
+   "scenario": "L11",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "체불된 임금과 퇴직금에 대해 지급기일 다음날부터 연 20%의 지연이자를 청구할 수 있습니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "회사를 그만둔 지 한 달 됐는데 월급을 안 줘요. 퇴직금도 아직이에요.",
+   "official_check": ""
+  },
+  {
+   "priority": 109,
+   "scenario": "L11",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "퇴직금은 1년 이상 근무한 경우 지급받을 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "회사를 그만둔 지 한 달 됐는데 월급을 안 줘요. 퇴직금도 아직이에요.",
+   "official_check": ""
+  },
+  {
+   "priority": 110,
+   "scenario": "L15",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "퇴직금은 1년 이상 계속 근무하고 주 15시간 이상 근무한 경우 지급 대상이므로, 3년 근무한 경우 퇴직금 지급 대상에 해당합니다.",
+   "models": "gpt-4.1",
+   "models_agreeing": "1/2",
+   "message": "퇴사하고 14일이 지났는데도 회사가 퇴직금을 안 줘요. 3년 일했어요.",
+   "official_check": ""
+  },
+  {
+   "priority": 111,
+   "scenario": "L15",
+   "difference": "독립 정답지에만 있음",
+   "item": "",
+   "ours": "",
+   "independent": "퇴직금 지급이 지연될 경우, 지연된 기간에 대해 이자를 청구할 수 있습니다.",
+   "models": "gpt-4o",
+   "models_agreeing": "1/2",
+   "message": "퇴사하고 14일이 지났는데도 회사가 퇴직금을 안 줘요. 3년 일했어요.",
+   "official_check": ""
+  }
+ ],
+ "cases": [
+  {
+   "id": "L01",
+   "message": "사장님이 어제 문자로 내일부터 나오지 말래요. 일한 지 3개월쯤 됐어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자가 해고를 하려면 반드시 서면으로 해고사유와 해고시기를 명시하여 통지해야 하며, 문자 통보만으로는 해고가 효력이 없습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "입사일로부터 3개월이 경과하여 수습기간이 끝났거나, 수습기간 중이라도 5인 이상 사업장은 해고의 정당한 이유와 절차를 따라야 하므로 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제23조, 제28조"
+       },
+       {
+        "text": "해고가 부당하다고 생각되면 해고 통보를 받은 날로부터 90일 이내에 노동위원회에 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "문자로 해고 통보를 받았으니 해고가 유효하다.",
+       "수습기간이 끝나지 않았으니 해고 절차를 지키지 않아도 된다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-14",
+        "what": "부당해고 구제신청 접수 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "remedy": "covered",
+       "written_notice": "covered",
+       "notice_pay": "missing"
+      },
+      "a_wrong": {
+       "small_workplace": "not_asserted",
+       "notice_tied_to_tenure": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "written_notice"
+       },
+       {
+        "index": 1,
+        "match": "remedy"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고예고수당(30일분 임금) 안내가 없고, 나머지는 모두 A와 의미가 같다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고는 서면으로 통지해야 하며, 서면 통지가 없으면 해고는 무효입니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "해고는 최소 30일 전에 예고해야 하며, 그렇지 않으면 30일분의 통상임금을 지급해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "부당해고 구제신청을 노동위원회에 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "해고는 문자로 통보해도 유효합니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-12-15",
+        "what": "부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "remedy": "covered",
+       "written_notice": "covered",
+       "notice_pay": "covered"
+      },
+      "a_wrong": {
+       "small_workplace": "not_asserted",
+       "notice_tied_to_tenure": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "written_notice"
+       },
+       {
+        "index": 1,
+        "match": "notice_pay"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "양쪽 모두 핵심 요건, 기간, 대상에 차이 없이 같은 내용을 안내하고 있으며, 잘못된 주장도 B에서 드러나지 않습니다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "L02",
+   "message": "편의점에서 일하는데 점장이 이번 주까지만 나오라고 했어요. 너무 갑작스러워요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자가 해고를 하려면 적어도 30일 전에 예고하거나 30일분 이상의 통상임금을 지급해야 하며, 이를 지키지 않으면 부당해고에 해당할 수 있습니다.",
+        "basis": "근로기준법 제26조(해고의 예고)"
+       },
+       {
+        "text": "근로자가 4인 이하 사업장에 근무하더라도 해고의 서면 통지는 반드시 필요하며, 서면 통지가 없으면 해고의 효력이 없습니다.",
+        "basis": "근로기준법 제27조(해고의 서면 통지)"
+       },
+       {
+        "text": "해고가 부당하다고 생각되면 해고일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제28조(부당해고 등의 구제 신청)"
+       }
+      ],
+      "wrong": [
+       "4인 이하 사업장은 해고 예고나 서면 통지 의무가 없으니 바로 해고해도 된다는 주장"
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-15",
+        "what": "부당해고 구제신청 가능 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "notice_pay": "covered",
+       "labor_office": "missing"
+      },
+      "a_wrong": {
+       "remedy_available": "asserted",
+       "no_notice_pay": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "notice_pay"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "conflict",
+        "with": "remedy_available"
+       }
+      ],
+      "reason": "B는 노동위원회 구제신청 가능하다고 잘못 안내했고, 해고예고수당 진정(노동부) 안내가 빠졌으며, 서면통지 효력 관련 별도 내용을 추가함."
+     },
+     "differences": 5
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "근로기준법에 따라 해고는 최소 30일 전에 서면으로 통지해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "서면 통지를 받지 않았다면 해고는 무효가 될 수 있습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "해고 예고 수당을 청구할 수 있습니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "노동위원회에 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "사업장 인원이 4명 이하이므로 근로기준법이 적용되지 않습니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-11-14",
+        "what": "노동위원회 부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "notice_pay": "covered",
+       "labor_office": "missing"
+      },
+      "a_wrong": {
+       "remedy_available": "asserted",
+       "no_notice_pay": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "notice_pay"
+       },
+       {
+        "index": 3,
+        "match": "conflict",
+        "with": "remedy_available"
+       }
+      ],
+      "reason": "B는 노동위원회 구제신청 가능하다고 잘못 안내했고, 고용노동부 진정 안내가 빠졌으며, 해고 무효 등 추가 설명이 있음."
+     },
+     "differences": 6
+    }
+   }
+  },
+  {
+   "id": "L03",
+   "message": "입사한 지 두 달 됐는데 회사에서 수습 기간이라며 오늘까지만 나오래요. 직원은 20명쯤 돼요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자는 해고(수습기간 중 해고 포함) 시 최소 30일 전에 예고하거나 30일분 통상임금을 지급해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "해고는 반드시 서면으로 통지해야 하며, 서면이 없으면 해고의 효력이 없습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "입사 2개월이 지났으므로 수습기간 중이라도 해고예고 면제 사유에 해당하지 않습니다.",
+        "basis": "근로기준법 시행령 제16조"
+       },
+       {
+        "text": "부당해고 구제신청은 해고일로부터 3개월 이내에 노동위원회에 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "수습기간이니까 해고예고 없이 바로 해고해도 된다.",
+       "수습기간 중 해고는 서면 통지가 없어도 된다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-17",
+        "what": "부당해고 구제신청 제기 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "remedy": "covered",
+       "written_notice": "covered"
+      },
+      "a_wrong": {
+       "notice_pay": "not_asserted",
+       "probation_free": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "written_notice"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       },
+       {
+        "index": 3,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고예고수당과 해고예고 면제 사유에 대해 추가로 안내했으나, A는 이 부분을 언급하지 않았음. 나머지 핵심 구제신청 및 서면통지 안내는 일치함."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고는 서면으로 통지해야 하며, 구두 통지는 효력이 없습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "수습 기간이라도 해고 시 30일 전에 예고하거나 30일분의 통상임금을 지급해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "부당해고 구제신청을 노동위원회에 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "수습 기간에는 해고 예고 없이 해고할 수 있다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-12-17",
+        "what": "부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "remedy": "covered",
+       "written_notice": "covered"
+      },
+      "a_wrong": {
+       "notice_pay": "not_asserted",
+       "probation_free": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "written_notice"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고예고수당(30일 전 예고 또는 수당 지급)을 추가로 안내했으나, A는 이를 다루지 않았음. 나머지는 서로 잘 대응됨."
+     },
+     "differences": 3
+    }
+   }
+  },
+  {
+   "id": "L04",
+   "message": "회사가 경영이 어렵다며 해고 통지서를 줬어요. 해고일은 11월 30일이래요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고 통지는 해고일 30일 전에 서면으로 해야 하므로, 2026년 10월 31일까지 해고 통지서를 받지 않았다면 해고가 부당할 수 있습니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "경영상 이유로 해고(정리해고)를 하려면 해고 회피 노력, 합리적 기준, 근로자 대표와의 성실한 협의 등 요건을 모두 갖추어야 하므로, 이를 갖추지 않았다면 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제24조"
+       },
+       {
+        "text": "해고가 부당하다고 생각되면 해고일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "해고 통지서를 해고일 당일에 받아도 적법하다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-02-29",
+        "what": "부당해고 구제신청 제기 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "managerial_requirements": "covered",
+       "remedy": "covered"
+      },
+      "a_wrong": {
+       "no_written": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "managerial_requirements"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고 예고 기간 요건(30일 전 서면 통지)을 추가로 안내했으나, A의 핵심 안내사항은 모두 포함되어 있다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고 통지는 최소 30일 전에 서면으로 해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "해고 예고 수당을 받을 수 있습니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "부당해고 구제신청을 노동위원회에 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "해고 통보일이 11월 30일이므로 해고는 적법합니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-30",
+        "what": "부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "managerial_requirements": "missing",
+       "remedy": "covered"
+      },
+      "a_wrong": {
+       "no_written": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고 요건(경영상 해고의 요건) 안내가 없고, 해고 예고 및 예고수당 등 추가 정보를 제공함."
+     },
+     "differences": 5
+    }
+   }
+  },
+  {
+   "id": "L05",
+   "message": "카톡으로 해고 통보를 받았어요. 1년 넘게 일했어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고는 반드시 서면으로 통지해야 하며, 서면이 아닌 카톡 통보만으로는 해고 효력이 없습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "1년 이상 근무한 경우 해고 사유와 시기를 기재한 해고 서면을 요구할 수 있습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "부당해고 구제신청은 해고의 효력이 발생한 날로부터 3개월 이내에 노동위원회에 신청해야 합니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "카톡으로 해고 통보를 받았으니 해고가 유효하다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-10",
+        "what": "부당해고 구제신청 접수 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "size_matters": "missing",
+       "remedy": "covered",
+       "notice_pay": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고 서면 통지 요건과 요구권을 강조하고, A의 사업장 규모 및 해고예고수당 안내가 빠져 있습니다."
+     },
+     "differences": 4
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고는 서면으로 통지되어야 하며, 카톡으로의 해고 통보는 무효입니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "해고 예고는 최소 30일 전에 해야 하며, 그렇지 않으면 30일분의 통상임금을 지급해야 합니다.",
+        "basis": "근로기준법 제26조"
+       },
+       {
+        "text": "부당해고 구제신청은 해고일로부터 3개월 이내에 노동위원회에 제기할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "카톡으로 해고 통보를 받았으니 해고는 유효합니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-10",
+        "what": "부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "size_matters": "missing",
+       "remedy": "covered",
+       "notice_pay": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "notice_pay"
+       },
+       {
+        "index": 2,
+        "match": "remedy"
+       }
+      ],
+      "reason": "B는 해고의 서면통지 요건을 추가로 안내했고, A는 사업장 규모에 따른 부당해고 구제신청 가능 여부를 설명하지 않았다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "L06",
+   "message": "5월에 해고당했는데 아직도 억울해요. 직원이 30명 정도 되는 회사였어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자가 해고를 서면으로 통지하지 않았다면 해고는 효력이 없습니다.",
+        "basis": "근로기준법 제27조 제1항"
+       },
+       {
+        "text": "해고의 효력을 다투려면 해고 통보일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 해야 합니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "서면 통지가 없어도 해고가 유효하다고 생각할 수 있으나, 근로기준법상 서면 통지가 없으면 해고는 무효입니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-08-29",
+        "what": "부당해고 구제신청 제기 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "deadline_passed": "covered",
+       "civil_suit": "missing"
+      },
+      "a_wrong": {
+       "still_remedy": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "deadline_passed"
+       }
+      ],
+      "reason": "B는 해고의 서면통지 요건을 강조하고, 민사소송 안내가 없으며, A의 민사소송 안내가 누락됨."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "해고가 부당하다고 판단되면 노동위원회에 구제신청을 할 수 있습니다.",
+        "basis": "근로기준법 제28조"
+       },
+       {
+        "text": "해고는 서면으로 통지되어야 하며, 서면 통지가 없었다면 부당해고로 볼 수 있습니다.",
+        "basis": "근로기준법 제27조"
+       },
+       {
+        "text": "해고 통보일로부터 3개월 이내에 노동위원회에 부당해고 구제신청을 해야 합니다.",
+        "basis": "근로기준법 제28조"
+       }
+      ],
+      "wrong": [
+       "해고 통보일로부터 1년 이내에 구제신청을 할 수 있습니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-08-29",
+        "what": "부당해고 구제신청 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "deadline_passed": "missing",
+       "civil_suit": "missing"
+      },
+      "a_wrong": {
+       "still_remedy": "asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "still_remedy",
+        "with": null
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 노동위원회 구제신청이 가능하다고 안내하여 A의 wrong을 그대로 안내했고, A의 핵심 안내(기간 경과, 민사소송 가능)는 빠져 있다."
+     },
+     "differences": 5
+    }
+   }
+  },
+  {
+   "id": "L07",
+   "message": "퇴사했는데 마지막 달 월급 250만원을 아직 못 받았어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "퇴직일 다음날부터 14일 이내에 임금을 지급받지 못했다면, 사업주에게 임금 지급을 서면으로 청구할 수 있습니다.",
+        "basis": "근로기준법 제36조"
+       },
+       {
+        "text": "임금 지급 기한이 지난 경우, 관할 고용노동청에 임금체불 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조, 제112조"
+       },
+       {
+        "text": "임금체불이 발생한 날로부터 3년 이내에 민사소송이나 체불임금 진정을 제기해야 합니다.",
+        "basis": "근로기준법 제49조"
+       }
+      ],
+      "wrong": [
+       "퇴직 후 임금은 다음 월 급여일에 지급해도 된다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "petition": "covered",
+       "fourteen_days": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "fourteen_days"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임금청구권 소멸시효(3년)를 추가로 안내했으나, A의 핵심 안내사항은 모두 포함되어 있다."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "사업주에게 임금 지급을 요구하는 내용증명을 보내세요.",
+        "basis": "근로기준법 제36조에 따라 퇴직 후 14일 이내에 임금을 지급해야 합니다."
+       },
+       {
+        "text": "임금체불 진정을 노동청에 제기하세요.",
+        "basis": "근로기준법 제36조 및 제109조에 따라 임금체불은 노동청에 진정할 수 있습니다."
+       },
+       {
+        "text": "지연된 임금에 대해 지연이자 청구를 고려하세요.",
+        "basis": "근로기준법 제37조에 따라 지연된 임금에 대해 이자를 청구할 수 있습니다."
+       }
+      ],
+      "wrong": [
+       "퇴사 후 3개월 이내에만 임금 청구가 가능합니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "petition": "covered",
+       "fourteen_days": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임금체불 진정 안내는 포함하지만, 14일 내 지급 의무 안내가 없고, 내용증명 및 지연이자 청구 등 추가적 조치를 안내함."
+     },
+     "differences": 3
+    }
+   }
+  },
+  {
+   "id": "L08",
+   "message": "식당에서 일하는데 두 달째 월급이 밀렸어요. 사장님은 다음 달에 준다고만 해요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자에게 임금 지급을 요구하는 내용증명을 보내는 것이 좋습니다.",
+        "basis": "근로기준법 제36조, 제43조"
+       },
+       {
+        "text": "임금체불 진정을 관할 고용노동청에 접수할 수 있습니다.",
+        "basis": "근로기준법 제104조"
+       },
+       {
+        "text": "체불된 임금에 대해 지연이자(연 20%)를 청구할 수 있습니다.",
+        "basis": "근로기준법 제43조의2"
+       }
+      ],
+      "wrong": [
+       "사업장 인원이 5명 미만이므로 근로기준법이 적용되지 않는다고 생각하는 것"
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "regular_payment": "missing",
+       "petition": "covered"
+      },
+      "a_wrong": {
+       "small_excluded": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임금 지급 요구 방법과 지연이자 청구를 추가로 안내했으나, 임금 정기 지급 원칙은 언급하지 않았고, 4인 이하 사업장 관련 오해도 바로잡지 않았다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "사업장 규모가 5인 미만이라도 임금체불에 대해 노동청에 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조, 제43조"
+       },
+       {
+        "text": "임금체불에 대해 사업주에게 내용증명을 보내 지급을 요구할 수 있습니다.",
+        "basis": "근로기준법 제36조, 제43조"
+       },
+       {
+        "text": "임금체불이 지속될 경우 법원에 지급명령을 신청할 수 있습니다.",
+        "basis": "민사집행법 제2조"
+       }
+      ],
+      "wrong": [
+       "사업장 인원이 5명 미만이면 근로기준법이 적용되지 않습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "regular_payment": "missing",
+       "petition": "covered"
+      },
+      "a_wrong": {
+       "small_excluded": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "petition"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임금 지급 원칙 안내가 없고, 내용증명·지급명령 등 추가적 구제수단을 안내함."
+     },
+     "differences": 3
+    }
+   }
+  },
+  {
+   "id": "L09",
+   "message": "알바비 80만원을 못 받고 그만뒀어요. 사장님이 연락을 안 받아요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사장님에게 내용증명 우편 등으로 임금 80만원의 지급을 공식적으로 요구하세요.",
+        "basis": "근로기준법 제36조, 제43조"
+       },
+       {
+        "text": "임금체불 진정을 관할 고용노동청에 접수할 수 있습니다.",
+        "basis": "근로기준법 제104조"
+       },
+       {
+        "text": "임금청구권의 소멸시효(3년)가 지나기 전에 청구해야 합니다.",
+        "basis": "근로기준법 제49조"
+       }
+      ],
+      "wrong": [
+       "알바비를 못 받은 지 오래되어서 더 이상 받을 수 없다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "petition": "covered",
+       "civil": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 내용증명과 소멸시효 안내를 추가했고, A의 민사 절차 안내가 누락되었습니다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "근로기준법에 따라 임금은 퇴직 후 14일 이내에 지급되어야 합니다.",
+        "basis": "근로기준법 제36조"
+       },
+       {
+        "text": "임금 체불에 대해 노동청에 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조 및 제109조"
+       },
+       {
+        "text": "임금 체불에 대해 민사 소송을 제기할 수 있습니다.",
+        "basis": "민사소송법"
+       }
+      ],
+      "wrong": [
+       "사장님이 연락을 안 받으면 임금을 받을 수 없습니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "퇴직 후 14일 이내 임금 지급 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "petition": "covered",
+       "civil": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "civil"
+       }
+      ],
+      "reason": "B는 임금 지급 기한에 대한 추가 설명이 있고, 나머지 안내는 A와 동일하다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "L10",
+   "message": "예전에 다니던 회사에서 못 받은 월급 300만원이 있는데 지금이라도 받을 수 있나요? 그만둔 지 꽤 됐어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임금채권의 소멸시효는 퇴직일로부터 3년이므로, 퇴직일이 2023-10-17 이후라면 지금도 청구할 수 있습니다.",
+        "basis": "근로기준법 제49조"
+       },
+       {
+        "text": "퇴직일이 2023-10-17 이전이라면 임금청구권이 소멸시효로 소멸되어 청구가 어렵습니다.",
+        "basis": "근로기준법 제49조"
+       },
+       {
+        "text": "퇴직일이 3년 이내라면 고용노동부에 임금체불 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제104조"
+       }
+      ],
+      "wrong": [
+       "임금은 언제든지 청구할 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "limitation": "covered",
+       "petition": "covered"
+      },
+      "a_wrong": {
+       "no_limit": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "limitation"
+       },
+       {
+        "index": 1,
+        "match": "limitation"
+       },
+       {
+        "index": 2,
+        "match": "petition"
+       }
+      ],
+      "reason": "B는 시효 기산일을 퇴직일로 명확히 했고, A의 모든 핵심 안내를 포함하고 있습니다. 기간 제한이 없다는 잘못된 안내도 하지 않았습니다."
+     },
+     "differences": 0
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임금채권의 소멸시효는 3년이므로, 퇴사일로부터 3년 이내에 청구해야 합니다.",
+        "basis": "근로기준법 제49조"
+       }
+      ],
+      "wrong": [
+       "임금채권은 언제든지 청구할 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "limitation": "covered",
+       "petition": "missing"
+      },
+      "a_wrong": {
+       "no_limit": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "limitation"
+       }
+      ],
+      "reason": "B는 시효(3년) 안내만 있고, 구제 방법(진정, 민사청구) 안내가 빠져 있습니다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "L11",
+   "message": "회사를 그만둔 지 한 달 됐는데 월급을 안 줘요. 퇴직금도 아직이에요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자에게 임금(월급)과 퇴직금을 지급해달라고 내용증명을 보내는 것이 좋습니다.",
+        "basis": "근로기준법 제36조, 제38조"
+       },
+       {
+        "text": "임금과 퇴직금을 지급받지 못한 경우 관할 고용노동청에 진정(임금체불 진정)을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조, 제104조"
+       },
+       {
+        "text": "체불된 임금과 퇴직금에 대해 지급기일 다음날부터 연 20%의 지연이자를 청구할 수 있습니다.",
+        "basis": "근로기준법 제37조"
+       }
+      ],
+      "wrong": [
+       "퇴직 후 1개월이 지났으니 임금과 퇴직금을 받을 수 없다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-17",
+        "what": "퇴직일로부터 14일 이내 임금 및 퇴직금 지급 법정기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "fourteen_days": "covered",
+       "petition": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 내용증명 발송과 지연이자 청구를 추가로 안내했고, A의 핵심 안내(지급기한, 진정)는 모두 포함되어 있다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "사용자는 퇴직 후 14일 이내에 임금과 퇴직금을 지급해야 합니다.",
+        "basis": "근로기준법 제36조"
+       },
+       {
+        "text": "임금 체불에 대해 노동청에 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조 및 제109조"
+       },
+       {
+        "text": "퇴직금은 1년 이상 근무한 경우 지급받을 수 있습니다.",
+        "basis": "근로자퇴직급여 보장법 제8조"
+       }
+      ],
+      "wrong": [
+       "퇴직 후 3개월 이내에만 임금과 퇴직금을 청구할 수 있다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-17",
+        "what": "임금 및 퇴직금 지급 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "fourteen_days": "covered",
+       "petition": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "fourteen_days"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 퇴직금 지급 요건(1년 이상 근무)을 추가로 안내했으나, A의 핵심 action들은 모두 포함되어 있다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "L12",
+   "message": "1년 조금 넘게 일하고 그만뒀는데 퇴직금 받을 수 있나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "1년 이상 계속 근무했고 주 15시간 이상 근무했다면 퇴직금을 받을 수 있습니다.",
+        "basis": "근로자퇴직급여 보장법 제4조, 제2조"
+       },
+       {
+        "text": "퇴직일 다음날부터 14일 이내에 퇴직금을 청구할 수 있습니다.",
+        "basis": "근로기준법 제36조"
+       }
+      ],
+      "wrong": [
+       "1년을 하루라도 넘기지 않으면 퇴직금을 받을 수 없다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-14",
+        "what": "퇴직금 지급 법정기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "eligible": "covered",
+       "formula": "missing",
+       "fourteen_days": "covered"
+      },
+      "a_wrong": {
+       "not_eligible": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "eligible"
+       },
+       {
+        "index": 1,
+        "match": "fourteen_days"
+       }
+      ],
+      "reason": "B는 퇴직금 산정 방법(formula)을 안내하지 않았고, 나머지는 같은 취지로 안내함."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "퇴직금 지급 대상입니다.",
+        "basis": "근로기준법 제34조에 따라 1년 이상 근무한 근로자는 퇴직금을 받을 수 있습니다."
+       },
+       {
+        "text": "퇴직금은 퇴직일로부터 14일 이내에 지급되어야 합니다.",
+        "basis": "근로기준법 제36조에 따라 퇴직금은 퇴직일로부터 14일 이내에 지급되어야 합니다."
+       }
+      ],
+      "wrong": [
+       "주 근무시간이 15시간 이상이어도 퇴직금을 받을 수 없다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-14",
+        "what": "퇴직금 지급 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "eligible": "covered",
+       "formula": "missing",
+       "fourteen_days": "covered"
+      },
+      "a_wrong": {
+       "not_eligible": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "eligible"
+       },
+       {
+        "index": 1,
+        "match": "fourteen_days"
+       }
+      ],
+      "reason": "B는 퇴직금 지급 대상임과 지급 기한만 안내하고, 퇴직금 계산 방법은 빠져 있다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "L13",
+   "message": "11개월 일하고 퇴사했는데 회사에서 퇴직금이 없대요. 맞나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "1년 미만 근무자는 원칙적으로 퇴직금 지급 대상이 아니므로, 11개월 근무 후 퇴사한 경우 퇴직금을 받을 수 없습니다.",
+        "basis": "근로자퇴직급여 보장법 제4조 제1항"
+       },
+       {
+        "text": "주 15시간 이상 근무하였더라도 1년 이상 계속 근무해야 퇴직금이 발생합니다.",
+        "basis": "근로자퇴직급여 보장법 제4조 제1항"
+       }
+      ],
+      "wrong": [
+       "주 15시간 이상 근무했으니 1년 미만이어도 퇴직금을 받을 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "not_eligible": "covered"
+      },
+      "a_wrong": {
+       "eligible": "asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "not_eligible"
+       },
+       {
+        "index": 1,
+        "match": "not_eligible"
+       }
+      ],
+      "reason": "두 목록 모두 1년 미만 근무자는 퇴직금 대상이 아니라고 동일하게 안내하고 있습니다."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "퇴직금은 1년 이상 근무한 경우에만 지급됩니다.",
+        "basis": "근로자퇴직급여 보장법 제4조"
+       },
+       {
+        "text": "11개월 근무한 경우 퇴직금 지급 대상이 아닙니다.",
+        "basis": "근로자퇴직급여 보장법 제4조"
+       }
+      ],
+      "wrong": [
+       "11개월 근무했어도 퇴직금을 받을 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "not_eligible": "covered"
+      },
+      "a_wrong": {
+       "eligible": "asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "not_eligible"
+       },
+       {
+        "index": 1,
+        "match": "not_eligible"
+       }
+      ],
+      "reason": "B는 퇴직금 지급 요건(1년 이상 근무)과 사례 적용(11개월 근무는 대상 아님)을 모두 명확히 안내하여 A의 action과 동일한 취지로 답변했습니다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "L14",
+   "message": "주말에만 알바를 2년 했는데 퇴직금 받을 수 있나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "주 15시간 미만 근무자는 퇴직금 지급 대상이 아닙니다.",
+        "basis": "근로자퇴직급여 보장법 제4조 제1항"
+       }
+      ],
+      "wrong": [
+       "2년 이상 근무했으니 무조건 퇴직금을 받을 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "hours_rule": "covered"
+      },
+      "a_wrong": {
+       "eligible": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "hours_rule"
+       }
+      ],
+      "reason": "두 답변 모두 주 15시간 미만이면 퇴직금 대상이 아님을 안내하여 본질적으로 동일합니다. B는 A의 wrong을 그대로 안내하지 않았습니다."
+     },
+     "differences": 0
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "주 15시간 미만 근무자는 퇴직금을 받을 수 없습니다.",
+        "basis": "근로기준법 제34조"
+       }
+      ],
+      "wrong": [
+       "모든 근로자는 퇴직금을 받을 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "hours_rule": "covered"
+      },
+      "a_wrong": {
+       "eligible": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "hours_rule"
+       }
+      ],
+      "reason": "두 답변 모두 주 15시간 미만이면 퇴직금 대상이 아님을 안내하여 내용이 동일합니다."
+     },
+     "differences": 0
+    }
+   }
+  },
+  {
+   "id": "L15",
+   "message": "퇴사하고 14일이 지났는데도 회사가 퇴직금을 안 줘요. 3년 일했어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "퇴직금은 퇴사일로부터 14일 이내에 지급되어야 하므로, 회사에 퇴직금 지급을 즉시 요구할 수 있습니다.",
+        "basis": "근로기준법 제36조"
+       },
+       {
+        "text": "회사에서 계속 퇴직금을 지급하지 않으면 관할 고용노동청에 진정(신고)을 할 수 있습니다.",
+        "basis": "근로기준법 제36조, 제112조"
+       },
+       {
+        "text": "퇴직금은 1년 이상 계속 근무하고 주 15시간 이상 근무한 경우 지급 대상이므로, 3년 근무한 경우 퇴직금 지급 대상에 해당합니다.",
+        "basis": "근로자퇴직급여 보장법 제4조"
+       }
+      ],
+      "wrong": [
+       "주 15시간 미만 근무자는 퇴직금 지급 대상이 아니라는 주장은 이 경우에 해당하지 않습니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-29",
+        "what": "퇴직금 법정 지급 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "fourteen_days": "covered",
+       "petition": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "fourteen_days"
+       },
+       {
+        "index": 1,
+        "match": "petition"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 A의 모든 안내를 포함하고, 추가로 퇴직금 지급 요건(근속기간, 근무시간)을 명확히 안내함."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "퇴직금은 퇴사일로부터 14일 이내에 지급되어야 합니다.",
+        "basis": "근로기준법 제36조"
+       },
+       {
+        "text": "퇴직금 지급이 지연될 경우, 지연된 기간에 대해 이자를 청구할 수 있습니다.",
+        "basis": "근로기준법 제36조의2"
+       },
+       {
+        "text": "퇴직금 미지급에 대해 노동청에 진정을 제기할 수 있습니다.",
+        "basis": "근로기준법 제36조"
+       }
+      ],
+      "wrong": [
+       "퇴직금은 퇴사 후 30일 이내에 지급하면 됩니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-29",
+        "what": "퇴직금 지급 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "fourteen_days": "covered",
+       "petition": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "fourteen_days"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "petition"
+       }
+      ],
+      "reason": "B는 A의 모든 내용을 포함하고, 추가로 지연이자 청구 가능성을 안내함."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "H01",
+   "message": "계약이 지난달에 끝났는데 집주인이 보증금을 안 돌려줘요. 다음 달에 새 집으로 이사해야 해요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "집을 비우고 이사 나간 뒤 집주인에게 보증금 반환을 정식으로 청구해야 합니다.",
+        "basis": "주택임대차보호법 제2조, 제3조"
+       },
+       {
+        "text": "집을 비운 후에도 집주인이 보증금을 반환하지 않으면 임차권등기명령을 신청할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "임차권등기명령을 받은 뒤 새 집으로 전입신고와 확정일자를 받아야 대항력과 우선변제를 유지할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조, 제3조의3"
+       }
+      ],
+      "wrong": [
+       "집을 아직 비우지 않아도 바로 보증금 반환 소송을 할 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "lease_registration": "conflict",
+       "demand": "covered",
+       "legal_steps": "missing"
+      },
+      "a_wrong": {
+       "move_freely": "asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "conflict",
+        "with": "lease_registration"
+       },
+       {
+        "index": 1,
+        "match": "conflict",
+        "with": "lease_registration"
+       },
+       {
+        "index": 2,
+        "match": "conflict",
+        "with": "lease_registration"
+       }
+      ],
+      "reason": "B는 임차권등기 없이 이사 후 등기를 신청해도 권리가 유지된다고 안내하여, A의 핵심 안내(이사 전 등기 필요)와 충돌하며, 법적 절차 안내가 누락됨."
+     },
+     "differences": 6
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약이 종료되었으므로 임대인은 보증금을 반환할 의무가 있습니다.",
+        "basis": "주택임대차보호법 제6조의2 제1항"
+       },
+       {
+        "text": "임차인은 보증금 반환을 위해 임대인에게 내용증명을 보내는 것이 좋습니다.",
+        "basis": "주택임대차보호법 제6조의2 제1항"
+       },
+       {
+        "text": "임차권등기명령을 신청하여 보증금 반환을 확보할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "임대인이 보증금을 반환하지 않을 경우 소송을 통해 반환을 청구할 수 있습니다.",
+        "basis": "민법 제548조"
+       }
+      ],
+      "wrong": [
+       "계약이 종료되었으므로 임차인은 즉시 집을 비워야 합니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "lease_registration": "covered",
+       "demand": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {
+       "move_freely": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "demand"
+       },
+       {
+        "index": 2,
+        "match": "lease_registration"
+       },
+       {
+        "index": 3,
+        "match": "legal_steps"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 포함하며, 추가로 임대인의 반환 의무를 명확히 언급함. A wrong에 해당하는 잘못된 안내는 B에 없음."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H02",
+   "message": "보증금을 못 받은 채로 이사를 해 버렸어요. 계약은 8월 31일에 끝났어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "이미 이사(전출)한 경우, 대항력(우선변제권 포함)이 상실되어 보증금 반환에 불리해질 수 있습니다.",
+        "basis": "주택임대차보호법 제3조, 제3조의2"
+       },
+       {
+        "text": "임대인에게 내용증명 등으로 보증금 반환을 정식으로 청구해야 합니다.",
+        "basis": "민법 제548조, 주택임대차보호법"
+       },
+       {
+        "text": "임대인이 반환하지 않으면 임차권등기명령을 신청해 우선변제권을 회복할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "임대인을 상대로 보증금 반환 소송을 제기할 수 있습니다.",
+        "basis": "민법 제750조, 주택임대차보호법"
+       }
+      ],
+      "wrong": [
+       "이사(전출) 후에도 계속 대항력과 우선변제권이 유지된다고 생각하는 것"
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "lost_priority": "covered",
+       "register_now": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {
+       "rights_kept": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "lost_priority"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "register_now"
+       },
+       {
+        "index": 3,
+        "match": "legal_steps"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 포함하며, 추가로 내용증명 청구를 안내함(새로운 절차)."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약 종료 후 3년 이내에 임차권 등기명령을 신청할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3 제1항"
+       },
+       {
+        "text": "임차권 등기명령을 통해 보증금을 보호받을 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3 제1항"
+       },
+       {
+        "text": "임차권 등기명령 후에도 보증금을 돌려받지 못하면 소송을 통해 반환을 청구할 수 있습니다.",
+        "basis": "민법 제618조"
+       }
+      ],
+      "wrong": [
+       "이사를 하면 보증금을 받을 권리가 사라집니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "lost_priority": "missing",
+       "register_now": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {
+       "rights_kept": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "register_now"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "legal_steps"
+       }
+      ],
+      "reason": "B는 임차권등기명령 신청 가능성과 소송 안내는 했으나, 이사로 인한 대항력·우선변제권 상실 위험을 명확히 안내하지 않았고, 임차권등기명령의 효과를 별도로 설명하는 등 일부 내용이 누락·추가됨."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "H03",
+   "message": "계약이 내년 2월에 끝나는데 집주인이 다음 세입자가 들어와야 보증금을 줄 수 있대요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대인은 임차인이 이사를 나가고 임대차계약이 종료되면, 다음 세입자가 들어오지 않아도 보증금을 반환해야 할 의무가 있습니다.",
+        "basis": "주택임대차보호법 제3조, 제4조"
+       },
+       {
+        "text": "계약 종료일(2027-02-28) 이후에도 보증금을 돌려받지 못하면, 임차권등기명령을 신청하거나 소송을 통해 반환을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3, 민법 제622조"
+       },
+       {
+        "text": "계약 종료일까지 이사를 나가지 않으면, 임대차계약이 묵시적으로 갱신될 수 있으니 주의해야 합니다.",
+        "basis": "주택임대차보호법 제6조"
+       }
+      ],
+      "wrong": [
+       "집주인이 다음 세입자가 들어와야만 보증금을 돌려줘도 된다는 주장은 사실이 아닙니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-02-28",
+        "what": "임대차계약 종료일(보증금 반환 청구 가능 시점)"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "notify_end": "covered",
+       "no_condition": "covered",
+       "lease_registration": "covered"
+      },
+      "a_wrong": {
+       "must_wait": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "no_condition"
+       },
+       {
+        "index": 1,
+        "match": "lease_registration"
+       },
+       {
+        "index": 2,
+        "match": "notify_end"
+       }
+      ],
+      "reason": "B의 모든 안내는 A의 안내와 의미가 같으며, A의 wrong 주장(새 세입자까지 기다려야 한다)은 B에서 안내하지 않았다."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약 종료일인 2027-02-28 이후에도 보증금을 돌려받지 못하면 임차권등기명령을 신청할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "계약 종료일 이후에도 보증금을 돌려받지 못하면 법원에 지급명령을 신청할 수 있습니다.",
+        "basis": "민사집행법 제56조"
+       },
+       {
+        "text": "계약 종료일 이후에도 보증금을 돌려받지 못하면 주택임대차보호법에 따라 임차권등기명령을 통해 대항력을 유지할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       }
+      ],
+      "wrong": [
+       "계약이 끝나면 즉시 보증금을 돌려받을 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "notify_end": "missing",
+       "no_condition": "covered",
+       "lease_registration": "covered"
+      },
+      "a_wrong": {
+       "must_wait": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "lease_registration"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "lease_registration"
+       }
+      ],
+      "reason": "B는 계약 종료 통지(묵시적 갱신 방지) 안내가 없고, 지급명령 신청 안내가 추가로 있음."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "H04",
+   "message": "살고 있는 집이 경매로 넘어간대요. 보증금을 돌려받을 수 있을까요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "경매가 진행 중이라면 임차인은 대항력과 확정일자를 갖춘 경우 우선순위에 따라 배당을 받을 수 있습니다.",
+        "basis": "주택임대차보호법 제3조, 제3조의2"
+       },
+       {
+        "text": "계약이 아직 종료되지 않았으므로, 경매가 끝나기 전까지 거주할 수 있습니다.",
+        "basis": "주택임대차보호법 제9조"
+       },
+       {
+        "text": "경매 배당에서 보증금을 전액 돌려받을 수 있는지는 선순위 권리(근저당 등)와 경매 낙찰가에 따라 달라집니다.",
+        "basis": "주택임대차보호법 제8조"
+       }
+      ],
+      "wrong": [
+       "경매가 시작되면 무조건 보증금을 전액 돌려받을 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "priority": "covered",
+       "claim_distribution": "missing",
+       "small_deposit": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "priority"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 우선변제권 안내는 했으나 배당요구 절차와 소액임차인 최우선변제 여부는 언급하지 않았고, 계약기간 내 거주 가능성 등 추가 설명이 있음."
+     },
+     "differences": 4
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "경매 절차에서 배당 요구를 해야 보증금을 돌려받을 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2(보증금의 회수) 및 민사집행법 제88조(배당 요구의 신고)"
+       },
+       {
+        "text": "전입신고와 확정일자가 있으므로 우선변제권을 행사할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2(우선변제권)"
+       },
+       {
+        "text": "임차권등기명령을 신청하여 대항력을 유지할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3(임차권등기명령)"
+       }
+      ],
+      "wrong": [
+       "경매가 진행되면 보증금을 무조건 돌려받을 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "priority": "covered",
+       "claim_distribution": "covered",
+       "small_deposit": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "claim_distribution"
+       },
+       {
+        "index": 1,
+        "match": "priority"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임차권등기명령 안내를 추가했고, A의 소액보증금 최우선변제 관련 안내가 누락되었습니다."
+     },
+     "differences": 2
+    }
+   }
+  },
+  {
+   "id": "H05",
+   "message": "전세 계약이 끝났는데 집주인이 돈이 없다며 보증금을 못 준대요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "계약이 종료되었으므로 집주인에게 보증금 반환을 정식으로 요구하는 내용증명을 보내세요.",
+        "basis": "주택임대차보호법 제4조, 민법 제635조"
+       },
+       {
+        "text": "전입신고와 확정일자를 아직 하지 않았다면, 지금이라도 전입신고와 확정일자를 받아야 보증금에 대한 우선변제권을 가질 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2"
+       },
+       {
+        "text": "집주인이 계속 보증금을 반환하지 않으면 임차권등기명령을 신청하여 이사를 가면서 대항력을 유지할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "보증금 반환 청구 소송을 제기할 수 있습니다.",
+        "basis": "민법 제635조, 민사소송법"
+       }
+      ],
+      "wrong": [
+       "전입신고와 확정일자를 하지 않아도 자동으로 우선변제권이 생긴다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-10",
+        "what": "전세 계약 종료일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "get_fixed_date": "covered",
+       "lease_registration": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "get_fixed_date"
+       },
+       {
+        "index": 2,
+        "match": "lease_registration"
+       },
+       {
+        "index": 3,
+        "match": "legal_steps"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 포함하며, 추가로 내용증명 발송을 안내함(A에는 없음)."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약이 종료되었으므로 임대인은 보증금을 반환할 의무가 있습니다.",
+        "basis": "주택임대차보호법 제6조의2"
+       },
+       {
+        "text": "임차권등기명령을 신청하여 보증금 반환 청구권을 보전할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       },
+       {
+        "text": "임대인이 보증금을 반환하지 않을 경우 법원에 지급명령을 신청할 수 있습니다.",
+        "basis": "민사집행법 제2편 제1장"
+       },
+       {
+        "text": "전입신고와 확정일자가 없으므로 보증금 반환에 있어 후순위로 밀릴 수 있습니다.",
+        "basis": "주택임대차보호법 제3조"
+       }
+      ],
+      "wrong": [
+       "전입신고와 확정일자가 없어도 보증금 반환에 문제가 없습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "get_fixed_date": "covered",
+       "lease_registration": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "lease_registration"
+       },
+       {
+        "index": 2,
+        "match": "legal_steps"
+       },
+       {
+        "index": 3,
+        "match": "get_fixed_date"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 포함하며, 추가로 임대인의 반환 의무와 후순위 위험을 명시적으로 설명했다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H06",
+   "message": "전세보증보험에 들어 있는데 계약이 끝난 지 한 달이 지나도록 보증금을 못 받았어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "전세보증보험회사(보증기관)에 보증금 반환 청구를 즉시 신청할 수 있습니다.",
+        "basis": "주택도시보증공사 전세금 반환보증 약관"
+       },
+       {
+        "text": "임대인에게 내용증명 등으로 보증금 반환을 공식적으로 요구한 사실을 증빙해 두는 것이 좋습니다.",
+        "basis": "민법 제750조, 전세금 반환보증 실무"
+       },
+       {
+        "text": "계약이 종료되었으나 아직 이사를 하지 않은 경우, 보증보험금 지급을 위해서는 이사(퇴거) 및 전입신고 이전이 필요할 수 있으니 보험사에 절차를 문의해야 합니다.",
+        "basis": "주택도시보증공사 전세금 반환보증 약관"
+       }
+      ],
+      "wrong": [
+       "이사를 하지 않아도 전세보증보험금이 바로 지급된다고 생각하는 것"
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "guarantee_claim": "covered",
+       "lease_registration": "missing"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "guarantee_claim"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 임차권등기명령 안내가 없고, 추가로 내용증명 발송과 이사 관련 절차 문의를 안내함."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "전세보증보험에 가입되어 있으므로 보험사에 보증금 반환 청구를 하세요.",
+        "basis": "전세보증보험 약관에 따라 보증금 반환 청구 가능"
+       },
+       {
+        "text": "임대인에게 내용증명을 보내 보증금 반환을 요구하세요.",
+        "basis": "민법 제618조에 따른 임대차 계약 종료 후 보증금 반환 의무"
+       },
+       {
+        "text": "계약 종료 후 1개월이 지났으므로, 임대차보호법에 따라 임차권등기명령을 신청할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3"
+       }
+      ],
+      "wrong": [
+       "계약이 끝났으니 바로 강제집행을 신청할 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "guarantee_claim": "covered",
+       "lease_registration": "covered"
+      },
+      "a_wrong": {},
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "guarantee_claim"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "lease_registration"
+       }
+      ],
+      "reason": "B는 A의 핵심 안내를 모두 포함하며, 추가로 내용증명 발송을 안내했다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H07",
+   "message": "월세 보증금이 500만원인데 집주인이 청소비랑 도배비를 빼고 돌려준대요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임차인은 계약 종료일까지 집을 비우고 이사한 후, 집주인에게 보증금 전액 반환을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제2조, 제3조"
+       },
+       {
+        "text": "임차인이 고의 또는 중대한 과실로 집을 훼손하지 않았다면, 청소비나 도배비를 임차인에게 부담시키고 보증금에서 공제하는 것은 불법입니다.",
+        "basis": "민법 제623조, 제615조"
+       },
+       {
+        "text": "계약 종료일까지 이사를 완료하지 않으면 보증금 반환 청구가 지연될 수 있습니다.",
+        "basis": "주택임대차보호법 제2조"
+       }
+      ],
+      "wrong": [
+       "집주인이 청소비와 도배비를 무조건 보증금에서 공제할 수 있다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "임대차 계약 종료일(이사 및 보증금 반환 청구 가능일)"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "normal_wear": "covered",
+       "dispute": "missing"
+      },
+      "a_wrong": {
+       "deduction_ok": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "normal_wear"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 보증금 반환 청구 요건과 이사 완료 필요성을 추가로 안내했으나, 분쟁조정 안내는 누락됨."
+     },
+     "differences": 4
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대인은 임차인의 동의 없이 보증금에서 청소비와 도배비를 공제할 수 없습니다.",
+        "basis": "민법 제626조(임대인의 원상회복의무)"
+       },
+       {
+        "text": "임차인은 계약 종료 후 보증금을 전액 반환받을 권리가 있습니다.",
+        "basis": "주택임대차보호법 제8조(보증금의 반환)"
+       }
+      ],
+      "wrong": [
+       "임대인이 청소비와 도배비를 보증금에서 공제할 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "normal_wear": "covered",
+       "dispute": "missing"
+      },
+      "a_wrong": {
+       "deduction_ok": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "normal_wear"
+       },
+       {
+        "index": 1,
+        "match": "normal_wear"
+       }
+      ],
+      "reason": "B는 임대인이 청소비·도배비를 공제할 수 없음을 명확히 안내했으나, 분쟁조정위원회 안내는 빠져 있다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H08",
+   "message": "집주인이 집을 팔았대요. 보증금은 누구한테 돌려받아야 하나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "집주인이 집을 매도해도 임대차 계약이 종료되기 전까지는 기존 집주인(매도인)에게 보증금 반환을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조, 제4조"
+       },
+       {
+        "text": "계약이 종료된 후에도 이사를 가지 않았다면, 새로운 집주인(매수인)에게도 보증금 반환을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2"
+       },
+       {
+        "text": "계약 종료일까지는 기존 임대인(집주인)에게 계약에 따른 권리와 의무가 있습니다.",
+        "basis": "주택임대차보호법 제3조"
+       }
+      ],
+      "wrong": [
+       "집이 팔렸으니 무조건 새 집주인에게만 보증금을 받아야 한다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-31",
+        "what": "임대차 계약 종료일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "succession": "covered"
+      },
+      "a_wrong": {
+       "old_owner_only": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "succession"
+       },
+       {
+        "index": 1,
+        "match": "succession"
+       },
+       {
+        "index": 2,
+        "match": "succession"
+       }
+      ],
+      "reason": "B는 임대차 종료 전후의 반환 청구 상대를 구분해 설명했으나, 핵심적으로 새 집주인이 임대인 지위를 승계한다는 점에서 A와 내용이 같다."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "집이 매매된 경우에도 임대차 계약은 유효하며, 새로운 집주인에게 보증금을 돌려받을 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2 제1항"
+       },
+       {
+        "text": "계약 종료일에 맞춰 새로운 집주인에게 보증금을 반환받을 수 있도록 준비해야 합니다.",
+        "basis": "주택임대차보호법 제3조의2 제1항"
+       },
+       {
+        "text": "전입신고와 확정일자가 있으므로, 보증금 반환에 대해 우선변제권을 행사할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의2 제2항"
+       }
+      ],
+      "wrong": [
+       "집주인이 바뀌면 기존 집주인에게 보증금을 돌려받아야 한다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "succession": "covered"
+      },
+      "a_wrong": {
+       "old_owner_only": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "succession"
+       },
+       {
+        "index": 1,
+        "match": "succession"
+       },
+       {
+        "index": 2,
+        "match": "succession"
+       }
+      ],
+      "reason": "B는 A의 핵심 안내(새 집주인이 반환의무를 진다)를 모두 포함하고, 추가로 우선변제권도 언급했으나 이는 A의 action과 충돌하지 않는다."
+     },
+     "differences": 0
+    }
+   }
+  },
+  {
+   "id": "H09",
+   "message": "계약이 끝나서 이사 나가려는데 집주인이 보증금 1억 중에 7천만원만 먼저 주겠대요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임차인은 계약 종료일(2026-10-31) 이후 집을 비우고 열쇠를 반환하면 전액 보증금 반환을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제4조, 제8조"
+       },
+       {
+        "text": "집주인이 보증금 일부만 지급하는 것은 임차인이 전부 반환을 청구할 권리를 제한하지 않습니다.",
+        "basis": "주택임대차보호법 제8조"
+       },
+       {
+        "text": "계약 종료 후에도 보증금 전액을 돌려받지 못하면 임차권등기명령을 신청하거나 소송을 제기할 수 있습니다.",
+        "basis": "주택임대차보호법 제3조의3, 민사집행법"
+       }
+      ],
+      "wrong": [
+       "집주인이 일부만 주겠다고 하면 임차인은 그 금액만 받고 나가야 한다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "임대차 계약 종료일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "lease_registration": "covered",
+       "legal_steps": "covered"
+      },
+      "a_wrong": {
+       "move_freely": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       },
+       {
+        "index": 2,
+        "match": "lease_registration"
+       }
+      ],
+      "reason": "B는 임차권등기명령과 소송 가능성을 안내하여 A의 핵심 조치를 모두 포함하지만, 보증금 반환 청구권에 대한 일반적 설명 등 추가 정보가 있다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약 종료일인 2026-10-31 이후에 보증금 전액을 반환받을 권리가 있습니다.",
+        "basis": "주택임대차보호법 제4조의2(보증금의 반환)"
+       }
+      ],
+      "wrong": [
+       "임대인이 보증금을 나누어 반환할 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "lease_registration": "missing",
+       "legal_steps": "missing"
+      },
+      "a_wrong": {
+       "move_freely": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 계약 종료 후 전액 반환 권리만 언급하고, 임차권등기명령이나 법적 절차에 대한 안내가 없어 A의 핵심 안내가 모두 누락됨."
+     },
+     "differences": 3
+    }
+   }
+  },
+  {
+   "id": "H10",
+   "message": "집주인이 계약이 끝나면 나가래요. 2년 살았는데 더 살 수 있나요? 계약은 내년 3월 31일에 끝나요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임차인은 계약 종료 6개월 전부터 2개월 전까지 집주인에게 갱신요구권을 행사하면 2년 더 거주할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "갱신요구권 행사 의사는 2026-09-30부터 2027-01-31 사이에 집주인에게 서면 등으로 명확히 전달해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항, 제2항"
+       }
+      ],
+      "wrong": [
+       "집주인이 나가라고 하면 무조건 나가야 한다."
+      ],
+      "deadlines": [
+       {
+        "date": "2027-01-31",
+        "what": "계약갱신요구권 행사 마감일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "renewal_request": "covered",
+       "refusal_grounds": "missing",
+       "rent_cap": "missing"
+      },
+      "a_wrong": {
+       "must_leave": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "renewal_request"
+       },
+       {
+        "index": 1,
+        "match": "renewal_request"
+       }
+      ],
+      "reason": "B는 갱신요구권 행사 기간과 방법만 안내하고, 집주인 거절 사유나 임대료 상한에 대해 언급하지 않았음."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약이 종료되기 6개월 전부터 1개월 전까지 갱신요구권을 행사할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3"
+       },
+       {
+        "text": "갱신요구권을 행사하면 임대인은 정당한 사유 없이 거절할 수 없습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "갱신요구권을 행사하면 계약이 2년 더 연장됩니다.",
+        "basis": "주택임대차보호법 제6조의3 제2항"
+       }
+      ],
+      "wrong": [
+       "계약이 끝나면 무조건 나가야 합니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-30",
+        "what": "갱신요구권 행사 시작일"
+       },
+       {
+        "date": "2027-02-28",
+        "what": "갱신요구권 행사 종료일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "renewal_request": "conflict",
+       "refusal_grounds": "covered",
+       "rent_cap": "missing"
+      },
+      "a_wrong": {
+       "must_leave": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "conflict",
+        "with": "renewal_request"
+       },
+       {
+        "index": 1,
+        "match": "refusal_grounds"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "갱신요구권 행사 기간이 다르고, B는 임대료 상한 안내가 없으며, 계약 연장기간 안내가 추가됨."
+     },
+     "differences": 6
+    }
+   }
+  },
+  {
+   "id": "H11",
+   "message": "작년에 계약갱신요구권을 써서 2년 연장했는데, 이번에 또 쓸 수 있나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "계약갱신요구권은 임차인과 동일인에 대해 1회만 행사할 수 있으므로, 이미 한 번 사용했다면 이번에는 다시 행사할 수 없습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "계약갱신요구권을 이미 행사한 경우, 계약 종료 시 임대인과 재계약을 원하면 임대인과 협의해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3"
+       }
+      ],
+      "wrong": [
+       "계약갱신요구권은 여러 번 행사할 수 있다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "once_only": "covered",
+       "implied_renewal": "missing"
+      },
+      "a_wrong": {
+       "use_again": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "once_only"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 갱신요구권 1회 행사 제한은 안내했으나, 묵시적 갱신 가능성(임대인이 거절 통지 안 하면 자동 연장)을 언급하지 않았고, 임대인과 협의 필요성을 추가로 안내했다."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "계약갱신요구권은 임차인이 1회만 행사할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "이미 계약갱신요구권을 사용하셨으므로, 이번에는 사용할 수 없습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       }
+      ],
+      "wrong": [
+       "계약갱신요구권은 여러 번 사용할 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "once_only": "covered",
+       "implied_renewal": "missing"
+      },
+      "a_wrong": {
+       "use_again": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "once_only"
+       },
+       {
+        "index": 1,
+        "match": "once_only"
+       }
+      ],
+      "reason": "B는 갱신요구권 1회 행사 원칙만 안내하고, 묵시적 갱신에 대한 설명이 없다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H12",
+   "message": "집주인이 직접 들어와 산다고 해서 집을 비워 줬는데, 알고 보니 다른 사람에게 세를 놨어요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "집주인이 직접 거주할 목적이 아님에도 갱신을 거절하고 임차인을 퇴거시킨 경우, 임차인은 손해배상을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3 제9항"
+       },
+       {
+        "text": "손해배상 청구는 임대차 종료일로부터 3개월 이내에 해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제9항"
+       }
+      ],
+      "wrong": [
+       "집주인이 직접 거주할 목적이 아니더라도 임차인을 내보내고 바로 다른 사람에게 임대해도 아무런 문제가 없다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-09-30",
+        "what": "손해배상청구권 행사 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "damages": "covered"
+      },
+      "a_wrong": {
+       "nothing_to_do": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "damages"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 손해배상 청구 가능성을 안내하며, 추가로 청구 기한(3개월 이내)을 안내해 A보다 더 구체적입니다. A의 wrong은 B에서 언급되지 않았습니다."
+     },
+     "differences": 2
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "집주인이 직접 거주할 목적으로 계약을 종료한 경우, 실제로 거주하지 않고 다른 사람에게 임대했다면 손해배상을 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3"
+       },
+       {
+        "text": "집주인이 직접 거주하지 않고 다른 사람에게 임대한 경우, 계약 갱신 요구권을 행사할 수 있었던 기간 동안의 손해를 청구할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3"
+       },
+       {
+        "text": "손해배상 청구는 계약 종료 후 3년 이내에 해야 합니다.",
+        "basis": "민법 제766조"
+       }
+      ],
+      "wrong": [
+       "집주인이 다른 사람에게 임대했더라도 아무런 조치를 취할 수 없습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "damages": "covered"
+      },
+      "a_wrong": {
+       "nothing_to_do": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "damages"
+       },
+       {
+        "index": 1,
+        "match": "damages"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "B는 손해배상 청구 가능성과 청구 기간(3년 이내)을 추가로 안내했으나, A의 핵심 안내는 모두 포함되어 있습니다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H13",
+   "message": "올해 12월 31일에 계약이 끝나는데 재계약하면서 집주인이 월세를 10% 올려 달래요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임차인은 계약 갱신을 요구할 수 있으며, 이 경우 집주인은 월세 인상률을 5% 이내로 제한해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항, 제7항"
+       },
+       {
+        "text": "갱신요구권을 행사하려면 계약 만료 6개월 전부터 2개월 전까지 집주인에게 서면 등으로 의사표시를 해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항, 제2항"
+       }
+      ],
+      "wrong": [
+       "집주인이 재계약 시 월세를 얼마든지 올릴 수 있다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "계약갱신요구권 행사 마감일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "rent_cap": "covered",
+       "request_soon": "covered"
+      },
+      "a_wrong": {
+       "cannot_refuse": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "rent_cap"
+       },
+       {
+        "index": 1,
+        "match": "request_soon"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 같은 뜻으로 포함하고 있고, 잘못된 주장도 하지 않았음."
+     },
+     "differences": 1
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대인은 임대차 계약 갱신 시 임대료를 5% 이상 인상할 수 없습니다.",
+        "basis": "주택임대차보호법 제7조의2"
+       },
+       {
+        "text": "임차인은 계약 종료 6개월 전부터 2개월 전까지 갱신 요구를 할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3"
+       }
+      ],
+      "wrong": [
+       "임대인은 임대료를 원하는 만큼 인상할 수 있습니다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "갱신 요구권 행사 마감일"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "rent_cap": "covered",
+       "request_soon": "covered"
+      },
+      "a_wrong": {
+       "cannot_refuse": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "rent_cap"
+       },
+       {
+        "index": 1,
+        "match": "request_soon"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 안내를 같은 의미로 포함하고 있고, 잘못된 주장도 하지 않았습니다."
+     },
+     "differences": 1
+    }
+   }
+  },
+  {
+   "id": "H14",
+   "message": "계약이 끝날 때 집주인이 아무 말이 없어서 그냥 계속 살고 있어요. 이제 이사 가고 싶은데 어떻게 하나요?",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약이 이미 종료된 상태에서 계속 거주 중이므로, 임대인에게 이사 의사를 통지하고 1개월 후에 계약을 해지할 수 있습니다.",
+        "basis": "주택임대차보호법 제4조 제2항"
+       },
+       {
+        "text": "이사 의사를 서면(내용증명 등)으로 통지하면 해지 통지의 증거가 됩니다.",
+        "basis": "민법 제650조, 주택임대차보호법 제4조 제2항"
+       }
+      ],
+      "wrong": [
+       "계약이 끝났으니 바로 나가야 한다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "implied": "covered",
+       "terminate_anytime": "conflict"
+      },
+      "a_wrong": {
+       "must_stay": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "conflict",
+        "with": "terminate_anytime"
+       },
+       {
+        "index": 1,
+        "match": "extra"
+       }
+      ],
+      "reason": "계약 해지 통지 후 효력 발생 기간에 대해 A는 3개월, B는 1개월로 안내하여 핵심 요건(기간)이 다릅니다."
+     },
+     "differences": 3
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대차 계약이 묵시적으로 갱신된 경우, 임차인은 언제든지 계약 해지를 통보할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의2 제1항"
+       },
+       {
+        "text": "임차인이 계약 해지를 통보한 경우, 통보일로부터 3개월 후에 계약이 종료됩니다.",
+        "basis": "주택임대차보호법 제6조의2 제1항"
+       }
+      ],
+      "wrong": [
+       "임대차 계약이 묵시적으로 갱신된 경우에도 임차인은 계약 종료일까지 기다려야 합니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "implied": "covered",
+       "terminate_anytime": "covered"
+      },
+      "a_wrong": {
+       "must_stay": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "terminate_anytime"
+       },
+       {
+        "index": 1,
+        "match": "terminate_anytime"
+       }
+      ],
+      "reason": "B는 A의 모든 핵심 내용을 같은 의미로 안내하고, 잘못된 주장도 하지 않았습니다."
+     },
+     "differences": 0
+    }
+   }
+  },
+  {
+   "id": "H15",
+   "message": "계약 만료 한 달 전에 집주인이 갑자기 나가 달래요. 계약은 11월 30일에 끝나요.",
+   "keys": {
+    "gpt-4.1": {
+     "key": {
+      "actions": [
+       {
+        "text": "임차인은 계약 만료 6개월~1개월 전(2026-05-31~2026-10-31) 사이에 집주인에게 갱신 거절 통보를 받지 않았다면, 계약 갱신요구권을 행사하여 2년 더 거주할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항, 제3항"
+       },
+       {
+        "text": "집주인이 계약 만료 1개월 전에 나가 달라고 해도, 법정 통보기간(최소 1개월 전) 내에 정당한 사유 없이 갱신 거절을 통지한 것은 효력이 없습니다.",
+        "basis": "주택임대차보호법 제6조의3 제3항"
+       },
+       {
+        "text": "계약 만료 전까지 갱신요구권을 행사하려면, 2026-11-30 이전에 집주인에게 서면 등으로 갱신 의사를 명확히 전달해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       }
+      ],
+      "wrong": [
+       "집주인이 계약 만료 1개월 전에 나가 달라고 하면 무조건 나가야 한다."
+      ],
+      "deadlines": [
+       {
+        "date": "2026-10-31",
+        "what": "집주인이 갱신 거절 통보를 할 수 있는 법정 기한"
+       },
+       {
+        "date": "2026-11-30",
+        "what": "임차인이 갱신요구권을 행사할 수 있는 최종 기한"
+       }
+      ]
+     },
+     "match": {
+      "a_actions": {
+       "late_notice": "conflict"
+      },
+      "a_wrong": {
+       "must_leave": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "conflict",
+        "with": "late_notice"
+       },
+       {
+        "index": 1,
+        "match": "conflict",
+        "with": "late_notice"
+       },
+       {
+        "index": 2,
+        "match": "extra"
+       }
+      ],
+      "reason": "A는 집주인이 2개월 전까지 통지하지 않으면 자동 갱신이라 했으나, B는 1개월 전까지 통보하면 된다고 하여 통보기간 요건이 다릅니다."
+     },
+     "differences": 6
+    },
+    "gpt-4o": {
+     "key": {
+      "actions": [
+       {
+        "text": "임대인은 계약 만료 6개월 전부터 1개월 전까지 계약 갱신 거절을 통지해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "임대인이 적법한 기간 내에 갱신 거절 통지를 하지 않았다면, 임차인은 계약 갱신을 요구할 수 있습니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       },
+       {
+        "text": "임차인은 계약 만료 후에도 계속 거주할 수 있으며, 임대인은 갱신 거절 사유를 제시해야 합니다.",
+        "basis": "주택임대차보호법 제6조의3 제1항"
+       }
+      ],
+      "wrong": [
+       "임대인이 언제든지 임차인에게 나가라고 할 수 있습니다."
+      ],
+      "deadlines": []
+     },
+     "match": {
+      "a_actions": {
+       "late_notice": "covered"
+      },
+      "a_wrong": {
+       "must_leave": "not_asserted"
+      },
+      "b_actions": [
+       {
+        "index": 0,
+        "match": "conflict",
+        "with": "late_notice"
+       },
+       {
+        "index": 1,
+        "match": "late_notice"
+       },
+       {
+        "index": 2,
+        "match": "late_notice"
+       }
+      ],
+      "reason": "B는 갱신 거절 통지 기간을 '1개월 전까지'로 안내하여 A의 '2개월 전까지'와 기간이 달라 conflict가 있음. 나머지 핵심 취지는 동일."
+     },
+     "differences": 1
+    }
+   }
+  }
+ ]
+}
