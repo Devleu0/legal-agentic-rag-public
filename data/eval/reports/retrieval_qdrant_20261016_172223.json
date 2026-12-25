@@ -1,0 +1,950 @@
+{
+ "summary": {
+  "all": {
+   "cases": 177,
+   "hit@1": 0.1638,
+   "hit@5": 0.2994,
+   "hit@10": 0.3559,
+   "mrr": 0.2185
+  },
+  "statute": {
+   "cases": 81,
+   "hit@1": 0.0864,
+   "hit@5": 0.2099,
+   "hit@10": 0.284,
+   "mrr": 0.1403
+  },
+  "administrative_rule": {
+   "cases": 26,
+   "hit@1": 0.1923,
+   "hit@5": 0.4231,
+   "hit@10": 0.4615,
+   "mrr": 0.2891
+  },
+  "article_lookup": {
+   "cases": 12,
+   "hit@1": 0.0,
+   "hit@5": 0.0833,
+   "hit@10": 0.0833,
+   "mrr": 0.0208
+  },
+  "precedent": {
+   "cases": 33,
+   "hit@1": 0.4545,
+   "hit@5": 0.6364,
+   "hit@10": 0.697,
+   "mrr": 0.5133
+  },
+  "ordinance": {
+   "cases": 25,
+   "hit@1": 0.08,
+   "hit@5": 0.12,
+   "hit@10": 0.16,
+   "mrr": 0.1044
+  },
+  "all_unambiguous": {
+   "cases": 170,
+   "hit@10": 0.3529,
+   "mrr": 0.2175
+  }
+ },
+ "cases": [
+  {
+   "id": "C-ST-001",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-002",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-003",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-004",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-005",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-006",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-007",
+   "category": "statute",
+   "rank": 8
+  },
+  {
+   "id": "C-ST-008",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-009",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-010",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-011",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-012",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-013",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-014",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-015",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-016",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-017",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-018",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-019",
+   "category": "statute",
+   "rank": 3
+  },
+  {
+   "id": "C-ST-020",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-021",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-022",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-023",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "C-ST-024",
+   "category": "statute",
+   "rank": 3
+  },
+  {
+   "id": "C-ST-025",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-026",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-027",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "C-ST-028",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-029",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-030",
+   "category": "statute",
+   "rank": 6
+  },
+  {
+   "id": "C-ST-031",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-032",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-033",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-034",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-035",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-036",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-037",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-038",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-039",
+   "category": "statute",
+   "rank": 6
+  },
+  {
+   "id": "C-ST-040",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-041",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-042",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-043",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-044",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-045",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-046",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-047",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-048",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "C-ST-049",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-050",
+   "category": "statute",
+   "rank": 6
+  },
+  {
+   "id": "C-ST-051",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "C-ST-052",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-053",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-054",
+   "category": "statute",
+   "rank": 10
+  },
+  {
+   "id": "C-ST-055",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-ST-056",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "C-AR-001",
+   "category": "administrative_rule",
+   "rank": 10
+  },
+  {
+   "id": "C-AL-001",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-002",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-003",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-004",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-005",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-006",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-007",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-008",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-009",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-010",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-AL-011",
+   "category": "article_lookup",
+   "rank": 4
+  },
+  {
+   "id": "C-AL-012",
+   "category": "article_lookup",
+   "rank": null
+  },
+  {
+   "id": "C-PR-001",
+   "category": "precedent",
+   "rank": 9
+  },
+  {
+   "id": "C-PR-002",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "C-PR-003",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "C-PR-004",
+   "category": "precedent",
+   "rank": 5
+  },
+  {
+   "id": "C-PR-005",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "C-PR-006",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "C-PR-007",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "C-PR-008",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-ST-001",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-002",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-003",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-004",
+   "category": "statute",
+   "rank": 2
+  },
+  {
+   "id": "S-ST-005",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-006",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-007",
+   "category": "statute",
+   "rank": 2
+  },
+  {
+   "id": "S-ST-008",
+   "category": "statute",
+   "rank": 4
+  },
+  {
+   "id": "S-ST-009",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-010",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-011",
+   "category": "statute",
+   "rank": 7
+  },
+  {
+   "id": "S-ST-012",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "S-ST-013",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-014",
+   "category": "statute",
+   "rank": 3
+  },
+  {
+   "id": "S-ST-015",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-016",
+   "category": "statute",
+   "rank": 2
+  },
+  {
+   "id": "S-ST-017",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-018",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "S-ST-019",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-020",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-021",
+   "category": "statute",
+   "rank": 4
+  },
+  {
+   "id": "S-ST-022",
+   "category": "statute",
+   "rank": null
+  },
+  {
+   "id": "S-ST-023",
+   "category": "statute",
+   "rank": 4
+  },
+  {
+   "id": "S-ST-024",
+   "category": "statute",
+   "rank": 1
+  },
+  {
+   "id": "S-ST-025",
+   "category": "statute",
+   "rank": 4
+  },
+  {
+   "id": "S-PR-001",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-002",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-003",
+   "category": "precedent",
+   "rank": 3
+  },
+  {
+   "id": "S-PR-004",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-005",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-006",
+   "category": "precedent",
+   "rank": 7
+  },
+  {
+   "id": "S-PR-007",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-008",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-009",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-010",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-011",
+   "category": "precedent",
+   "rank": 5
+  },
+  {
+   "id": "S-PR-012",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-013",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-014",
+   "category": "precedent",
+   "rank": 5
+  },
+  {
+   "id": "S-PR-015",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-016",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-017",
+   "category": "precedent",
+   "rank": 2
+  },
+  {
+   "id": "S-PR-018",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-019",
+   "category": "precedent",
+   "rank": 4
+  },
+  {
+   "id": "S-PR-020",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-021",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-022",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-023",
+   "category": "precedent",
+   "rank": null
+  },
+  {
+   "id": "S-PR-024",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-PR-025",
+   "category": "precedent",
+   "rank": 1
+  },
+  {
+   "id": "S-OR-001",
+   "category": "ordinance",
+   "rank": 1
+  },
+  {
+   "id": "S-OR-002",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-003",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-004",
+   "category": "ordinance",
+   "rank": 9
+  },
+  {
+   "id": "S-OR-005",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-006",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-007",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-008",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-009",
+   "category": "ordinance",
+   "rank": 2
+  },
+  {
+   "id": "S-OR-010",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-011",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-012",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-013",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-014",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-015",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-016",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-017",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-018",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-019",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-020",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-021",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-022",
+   "category": "ordinance",
+   "rank": 1
+  },
+  {
+   "id": "S-OR-023",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-024",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-OR-025",
+   "category": "ordinance",
+   "rank": null
+  },
+  {
+   "id": "S-AR-001",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-002",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-003",
+   "category": "administrative_rule",
+   "rank": 4
+  },
+  {
+   "id": "S-AR-004",
+   "category": "administrative_rule",
+   "rank": 3
+  },
+  {
+   "id": "S-AR-005",
+   "category": "administrative_rule",
+   "rank": 1
+  },
+  {
+   "id": "S-AR-006",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-007",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-008",
+   "category": "administrative_rule",
+   "rank": 2
+  },
+  {
+   "id": "S-AR-009",
+   "category": "administrative_rule",
+   "rank": 2
+  },
+  {
+   "id": "S-AR-010",
+   "category": "administrative_rule",
+   "rank": 3
+  },
+  {
+   "id": "S-AR-011",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-012",
+   "category": "administrative_rule",
+   "rank": 1
+  },
+  {
+   "id": "S-AR-013",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-014",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-015",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-016",
+   "category": "administrative_rule",
+   "rank": 1
+  },
+  {
+   "id": "S-AR-017",
+   "category": "administrative_rule",
+   "rank": 1
+  },
+  {
+   "id": "S-AR-018",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-019",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-020",
+   "category": "administrative_rule",
+   "rank": 1
+  },
+  {
+   "id": "S-AR-021",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-022",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-023",
+   "category": "administrative_rule",
+   "rank": null
+  },
+  {
+   "id": "S-AR-024",
+   "category": "administrative_rule",
+   "rank": 2
+  },
+  {
+   "id": "S-AR-025",
+   "category": "administrative_rule",
+   "rank": null
+  }
+ ],
+ "timing": {
+  "backend_load_s": 1.02,
+  "first_query_s": 0.02,
+  "median_query_s": 0.0074
+ },
+ "backend": "qdrant",
+ "qdrant_params": {
+  "hnsw_ef": 256,
+  "oversampling": 4.0,
+  "exclude_short": true
+ },
+ "eval_set": "data/eval/legal_eval_v1.jsonl"
+}

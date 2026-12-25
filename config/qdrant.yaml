@@ -1,0 +1,15 @@
+# Local Qdrant server for the legal chunk index.
+# Start: tools\qdrant\qdrant.exe --config-path config\qdrant.yaml
+log_level: INFO
+telemetry_disabled: true
+
+storage:
+  storage_path: ./data/qdrant/storage
+  snapshots_path: ./data/qdrant/snapshots
+  # Payloads are read from disk; the chunk text itself lives in the SQLite chunk store.
+  on_disk_payload: true
+
+service:
+  host: 127.0.0.1
+  http_port: 6333
+  grpc_port: 6334

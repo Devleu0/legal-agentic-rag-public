@@ -1,0 +1,29 @@
+{
+  "evaluation": "heldout answer claims against legal source texts",
+  "questions": 30,
+  "method": "Extract legal claims from each system answer, provide the relevant statute and precedent texts for comparison, and classify each claim as correct, wrong, or unverifiable. No web search.",
+  "judge_provider": "Timely",
+  "systems": {
+    "jinheung": {
+      "claims": 312,
+      "correct": 298,
+      "wrong": 5,
+      "unverifiable": 9,
+      "missing_sources": 1,
+      "upper_bound_if_all_unverifiable_are_correct": "307/312 (98.4%)"
+    },
+    "claude_baseline": {
+      "claims": 315,
+      "correct": 216,
+      "wrong": 26,
+      "unverifiable": 73,
+      "missing_sources": 5,
+      "upper_bound_if_all_unverifiable_are_correct": "289/315 (91.7%)"
+    }
+  },
+  "caveats": [
+    "Claims are nested within 30 answers and are not independent observations.",
+    "Source retrieval was incomplete for some claims and the missing-source counts differ between systems.",
+    "Automated classifications have not been confirmed by independent human legal review."
+  ]
+}

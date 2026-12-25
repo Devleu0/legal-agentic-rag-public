@@ -1,0 +1,420 @@
+{
+ "evaluation": "paired significance of ours against the same model alone, question as the unit",
+ "as_of": "2026-11-26",
+ "method": {
+  "unit": "question; pairs are the questions both systems answered",
+  "cases_from": 1,
+  "primary": "correct_rate and wrong_per_answer for every model, Holm-corrected together",
+  "test": "paired permutation (label swap within a question), 20000 draws, two-sided",
+  "interval": "question-level bootstrap, 10000 draws, 95% percentile",
+  "secondary": "any_wrong_mcnemar, correct_rate_without_unverifiable, mean_question_correct_rate, by_source, pooled, heterogeneity, withheld sensitivity, power; not corrected",
+  "seed": 20261126
+ },
+ "caveats": [
+  "The tests cover sampling over questions only: judge error is checked apart (judge agreement), not inside the intervals.",
+  "One run per system: run-to-run variation of the answering models is not in the intervals.",
+  "Questions ours withheld are left out of the pairs; the withheld section shows how far that could move the result."
+ ],
+ "models": [
+  {
+   "claims_report": "data/eval/klac/reports/claims_haiku_on_gpt-6.2-sol.json",
+   "answer_model": "gpt-6.2-sol",
+   "judge_model": "claude-haiku-5-5",
+   "questions": 80,
+   "paired": 74,
+   "measures": {
+    "correct_rate": {
+     "ours": 0.8519,
+     "alone": 0.6811,
+     "difference": 0.1708,
+     "ci95": [
+      0.1161,
+      0.2233
+     ],
+     "p": 4.999750012499375e-05,
+     "p_mc_se": 5e-05,
+     "p_holm": 0.000199990000499975
+    },
+    "wrong_per_answer": {
+     "ours": 0.3378,
+     "alone": 0.4054,
+     "difference": -0.0676,
+     "ci95": [
+      -0.2568,
+      0.1216
+     ],
+     "p": 0.5856207189640518,
+     "p_mc_se": 0.003483,
+     "p_holm": 1.0
+    },
+    "correct_rate_without_unverifiable": {
+     "ours": 0.9514,
+     "alone": 0.9088,
+     "difference": 0.0425,
+     "ci95": [
+      0.0088,
+      0.0797
+     ],
+     "p": 0.014949252537373132,
+     "p_mc_se": 0.000858
+    },
+    "mean_question_correct_rate": {
+     "ours": 0.8523,
+     "alone": 0.688,
+     "difference": 0.1643,
+     "ci95": [
+      0.1108,
+      0.2165
+     ],
+     "p": 4.999750012499375e-05,
+     "p_mc_se": 5e-05
+    }
+   },
+   "any_wrong_mcnemar": {
+    "only_ours_wrong": 5,
+    "only_alone_wrong": 12,
+    "p": 0.143463134765625
+   },
+   "questions_for_80pct_power": {
+    "correct_rate": 15,
+    "wrong_per_answer": 1118
+   },
+   "withheld": {
+    "withheld_questions": 6,
+    "ours_as_alone": {
+     "correct_rate": {
+      "difference": 0.165,
+      "p": 0.0001999600079984003
+     },
+     "wrong_per_answer": {
+      "difference": -0.0625,
+      "p": 0.5672865426914617
+     }
+    },
+    "tipping_point": {
+     "correct_rate": null,
+     "wrong_per_answer": {
+      "k": 0,
+      "difference": -0.0625,
+      "p": 0.5584883023395321
+     }
+    }
+   },
+   "by_source": {
+    "공단 사례": {
+     "paired": 35,
+     "correct_rate": {
+      "ours": 0.8314,
+      "alone": 0.6884,
+      "difference": 0.143,
+      "ci95": [
+       0.0757,
+       0.207
+      ],
+      "p": 9.99950002499875e-05,
+      "p_mc_se": 7.1e-05
+     },
+     "wrong_per_answer": {
+      "ours": 0.2571,
+      "alone": 0.4286,
+      "difference": -0.1714,
+      "ci95": [
+       -0.4,
+       0.0286
+      ],
+      "p": 0.22788860556972151,
+      "p_mc_se": 0.002966
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9602,
+      "alone": 0.908,
+      "difference": 0.0522,
+      "ci95": [
+       0.0128,
+       0.1015
+      ],
+      "p": 0.004199790010499475,
+      "p_mc_se": 0.000457
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8331,
+      "alone": 0.7007,
+      "difference": 0.1324,
+      "ci95": [
+       0.0694,
+       0.1963
+      ],
+      "p": 0.000199990000499975,
+      "p_mc_se": 0.0001
+     }
+    },
+    "AI 질문": {
+     "paired": 39,
+     "correct_rate": {
+      "ours": 0.869,
+      "alone": 0.6741,
+      "difference": 0.1949,
+      "ci95": [
+       0.1139,
+       0.2773
+      ],
+      "p": 9.99950002499875e-05,
+      "p_mc_se": 7.1e-05
+     },
+     "wrong_per_answer": {
+      "ours": 0.4103,
+      "alone": 0.3846,
+      "difference": 0.0256,
+      "ci95": [
+       -0.2564,
+       0.3077
+      ],
+      "p": 1.0,
+      "p_mc_se": 0.0
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9444,
+      "alone": 0.9096,
+      "difference": 0.0348,
+      "ci95": [
+       -0.0167,
+       0.0896
+      ],
+      "p": 0.20978951052447378,
+      "p_mc_se": 0.002879
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8696,
+      "alone": 0.6767,
+      "difference": 0.1929,
+      "ci95": [
+       0.1144,
+       0.2722
+      ],
+      "p": 0.000199990000499975,
+      "p_mc_se": 0.0001
+     }
+    }
+   }
+  },
+  {
+   "claims_report": "data/eval/klac/reports/claims_haiku_on_gemini-4-neon.json",
+   "answer_model": "gemini-4-neon",
+   "judge_model": "claude-haiku-5-5",
+   "questions": 80,
+   "paired": 68,
+   "measures": {
+    "correct_rate": {
+     "ours": 0.8687,
+     "alone": 0.6109,
+     "difference": 0.2578,
+     "ci95": [
+      0.2071,
+      0.3087
+     ],
+     "p": 4.999750012499375e-05,
+     "p_mc_se": 5e-05,
+     "p_holm": 0.000199990000499975
+    },
+    "wrong_per_answer": {
+     "ours": 0.5441,
+     "alone": 0.6324,
+     "difference": -0.0882,
+     "ci95": [
+      -0.3676,
+      0.1912
+     ],
+     "p": 0.6057197140142992,
+     "p_mc_se": 0.003456,
+     "p_holm": 1.0
+    },
+    "correct_rate_without_unverifiable": {
+     "ours": 0.9354,
+     "alone": 0.8757,
+     "difference": 0.0597,
+     "ci95": [
+      0.0153,
+      0.1075
+     ],
+     "p": 0.0066496675166241685,
+     "p_mc_se": 0.000575
+    },
+    "mean_question_correct_rate": {
+     "ours": 0.8642,
+     "alone": 0.6256,
+     "difference": 0.2386,
+     "ci95": [
+      0.186,
+      0.2915
+     ],
+     "p": 4.999750012499375e-05,
+     "p_mc_se": 5e-05
+    }
+   },
+   "any_wrong_mcnemar": {
+    "only_ours_wrong": 16,
+    "only_alone_wrong": 19,
+    "p": 0.7358788008568808
+   },
+   "questions_for_80pct_power": {
+    "correct_rate": 6,
+    "wrong_per_answer": 1382
+   },
+   "withheld": {
+    "withheld_questions": 10,
+    "ours_as_alone": {
+     "correct_rate": {
+      "difference": 0.2327,
+      "p": 0.0001999600079984003
+     },
+     "wrong_per_answer": {
+      "difference": -0.0769,
+      "p": 0.6202759448110378
+     }
+    },
+    "tipping_point": {
+     "correct_rate": null,
+     "wrong_per_answer": {
+      "k": 0,
+      "difference": -0.1282,
+      "p": 0.3857228554289142
+     }
+    }
+   },
+   "by_source": {
+    "공단 사례": {
+     "paired": 29,
+     "correct_rate": {
+      "ours": 0.855,
+      "alone": 0.5721,
+      "difference": 0.2829,
+      "ci95": [
+       0.1899,
+       0.3724
+      ],
+      "p": 4.999750012499375e-05,
+      "p_mc_se": 5e-05
+     },
+     "wrong_per_answer": {
+      "ours": 0.6207,
+      "alone": 0.6207,
+      "difference": 0.0,
+      "ci95": [
+       -0.5172,
+       0.4828
+      ],
+      "p": 1.0,
+      "p_mc_se": 0.0
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9256,
+      "alone": 0.8759,
+      "difference": 0.0498,
+      "ci95": [
+       -0.0344,
+       0.1393
+      ],
+      "p": 0.2279386030698465,
+      "p_mc_se": 0.002966
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8517,
+      "alone": 0.5866,
+      "difference": 0.2651,
+      "ci95": [
+       0.1692,
+       0.3581
+      ],
+      "p": 4.999750012499375e-05,
+      "p_mc_se": 5e-05
+     }
+    },
+    "AI 질문": {
+     "paired": 39,
+     "correct_rate": {
+      "ours": 0.8789,
+      "alone": 0.6423,
+      "difference": 0.2365,
+      "ci95": [
+       0.1817,
+       0.2888
+      ],
+      "p": 4.999750012499375e-05,
+      "p_mc_se": 5e-05
+     },
+     "wrong_per_answer": {
+      "ours": 0.4872,
+      "alone": 0.641,
+      "difference": -0.1538,
+      "ci95": [
+       -0.4615,
+       0.1795
+      ],
+      "p": 0.4409279536023199,
+      "p_mc_se": 0.003511
+     },
+     "correct_rate_without_unverifiable": {
+      "ours": 0.9426,
+      "alone": 0.8756,
+      "difference": 0.067,
+      "ci95": [
+       0.0188,
+       0.115
+      ],
+      "p": 0.0047997600119994,
+      "p_mc_se": 0.000489
+     },
+     "mean_question_correct_rate": {
+      "ours": 0.8736,
+      "alone": 0.6547,
+      "difference": 0.2189,
+      "ci95": [
+       0.1562,
+       0.2781
+      ],
+      "p": 4.999750012499375e-05,
+      "p_mc_se": 5e-05
+     }
+    }
+   }
+  }
+ ],
+ "pooled": {
+  "correct_rate": {
+   "difference": 0.2143,
+   "ci95": [
+    0.1755,
+    0.2525
+   ],
+   "p": 4.999750012499375e-05,
+   "p_mc_se": 5e-05,
+   "heterogeneity": {
+    "gpt-6.2-sol - gemini-4-neon": {
+     "difference": -0.087,
+     "ci95": [
+      -0.1555,
+      -0.0179
+     ]
+    }
+   }
+  },
+  "wrong_per_answer": {
+   "difference": -0.0779,
+   "ci95": [
+    -0.2586,
+    0.0932
+   ],
+   "p": 0.3824308784560772,
+   "p_mc_se": 0.003436,
+   "heterogeneity": {
+    "gpt-6.2-sol - gemini-4-neon": {
+     "difference": 0.0207,
+     "ci95": [
+      -0.2985,
+      0.332
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,3622 @@
+{
+ "summary": {
+  "threshold": 0.45,
+  "answerable_cases": 20,
+  "found_rate": 1.0,
+  "answered_when_found": 0.75,
+  "answered_when_missed": null,
+  "unanswerable_withheld": null,
+  "by_category": {
+   "klac": {
+    "cases": 10,
+    "found": 1.0,
+    "withheld": 0.4
+   },
+   "statute": {
+    "cases": 10,
+    "found": 1.0,
+    "withheld": 0.1
+   }
+  },
+  "gate0": {
+   "everyday_found": "20/20",
+   "statute_found": "10/10",
+   "found_and_answered": "15/20",
+   "answered_when_missed": "0/0",
+   "unanswerable_withheld": "0/0",
+   "article_lookup_withheld": "0/0"
+  },
+  "labels": {
+   "sufficient": 5,
+   "moderate": 10,
+   "insufficient": 5,
+   "on_confirmed_floor": 6
+  },
+  "verify_failed": 0,
+  "cost_krw": 528,
+  "model_calls": 57,
+  "answers": {
+   "answered": 15,
+   "naming_articles": "15/15",
+   "with_unsupported_before_rewrite": "0/15",
+   "with_unsupported": "0/15",
+   "with_unsupported_when_found": "0/15",
+   "mentions": 40,
+   "mentions_by_status": {
+    "source": 36,
+    "mentioned": 4,
+    "unsupported": 0
+   }
+  }
+ },
+ "rewrite": true,
+ "verify": true,
+ "answer": true,
+ "models": {
+  "rewrite": "gpt-6.2-sol",
+  "verify": "gpt-6.2-sol",
+  "answer": "gpt-6.2-sol"
+ },
+ "redacted": "공단(KLAC) 상담 사례의 질문과 바꿔 쓴 검색어를 해시로 바꿈(D-54). 원본은 data/eval/klac/reports/(커밋 안 함)",
+ "cases": [
+  {
+   "id": "H2-AI-031",
+   "category": "statute",
+   "question": "길에 떨어져 있던 휴대폰을 주웠는데 주인을 찾아 주지 않고 제가 그냥 쓰고 있어요. 이것도 죄가 되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.2502,
+   "assessment": {
+    "trust_score": 0.2502,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.0383,
+    "distinctiveness": 0.3628,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "low_relevance",
+      "similarity": 0.4596
+     },
+     {
+      "code": "no_article"
+     },
+     {
+      "code": "not_verified",
+      "checked": 10
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.2502,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "가장 가까운 문서의 유사도가 낮습니다 (0.46).",
+     "질문을 풀어 짚은 조문 중 질문과 가까운 것이 없습니다.",
+     "검토한 자료 10건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.25가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.4596,
+     "authority": "precedent",
+     "title": "절도(인정된죄명:폭력행위등처벌에관한법률위반)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4278,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4233,
+     "authority": "precedent",
+     "title": "마약류관리에관한법률위반(향정)",
+     "article": ""
+    },
+    {
+     "similarity": 0.3841,
+     "authority": "administrative_rule",
+     "title": "국세청 「국세 체납관리단」 운영 규정",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.372,
+     "authority": "statute",
+     "title": "비밀보호규칙",
+     "article": "제41조"
+    },
+    {
+     "similarity": 0.3563,
+     "authority": "administrative_rule",
+     "title": "경찰 정보화업무 관리규칙",
+     "article": "제48조"
+    },
+    {
+     "similarity": 0.3308,
+     "authority": "statute",
+     "title": "공직선거관리규칙",
+     "article": "제25조의5"
+    },
+    {
+     "similarity": 0.3289,
+     "authority": "statute",
+     "title": "국유재산법",
+     "article": "제70조"
+    },
+    {
+     "similarity": 0.3277,
+     "authority": "statute",
+     "title": "도로교통법 시행령",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.3272,
+     "authority": "statute",
+     "title": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행령",
+     "article": "제14조의5"
+    }
+   ],
+   "graph_count": 12,
+   "interpretation": {
+    "query": "길에서 주운 휴대전화를 반환하거나 제출하지 않고 개인적으로 사용하는 행위가 점유이탈물횡령죄에 해당하는가?",
+    "articles": [
+     "형법 제360조",
+     "유실물법 제1조",
+     "유실물법 제9조"
+    ],
+    "laws": [
+     "형법",
+     "유실물법"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "82682436fa1cfa0ac08888d7062e5da5abf67c4e97553a8d53251e114cb15589",
+     "2c3b180e0a8cbb8481ef2ce109bed70d747904726655c4b425f9c6ead996413b",
+     "d8f42694ff0bd27c6e40d6cbb20c279f7f35b627f3e02a419d811481d06b61d9",
+     "79819a3a7e18d39af081f6064dcdfaf6cab9701112fd417519a2614abcc77237",
+     "ffe0f8612d4235d469a7b6d8be5c3109fcb3521c1d0231dd47676f0626803e3b",
+     "7f48bbbb491ec6e07cd4841f5dbce5b5a79ed38ac2a109f80eb603e7173cf183",
+     "dbe5dd286fbf5116bcbbef40815c636c542baed474468356b86724fda73f3c7f",
+     "19d6575ebca88098ae5399978a409c1e091fedf473f614d1406ae46d984504c9",
+     "4af119c03401fb91bcc34a9677b6f0b93116732c83cee45384c8cc54ff88ec67",
+     "e36d69c6584172f5c32aec6553e6b99c2f2a6f0a8820bf344bf2bd5fc759c796"
+    ],
+    "quotes": {},
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "유실물법 제1조 (0.262)",
+    "유실물법 제9조 (0.195)",
+    "형법 제360조 (0.130)"
+   ],
+   "scoped": [
+    "형법 제335조 (0.285)",
+    "형법 제142조 (0.279)",
+    "형법 제141조 (0.188)",
+    "형법 제165조 (0.159)"
+   ],
+   "answer": null,
+   "answer_source_ids": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-012",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:f9c508a3a9647a63]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8254,
+   "assessment": {
+    "trust_score": 0.8254,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.806,
+    "distinctiveness": 0.471,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6515,
+     "authority": "precedent",
+     "title": "임대차보증금반환등·건물명도",
+     "article": ""
+    },
+    {
+     "similarity": 0.6115,
+     "authority": "precedent",
+     "title": "건물명도·손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.6044,
+     "authority": "precedent",
+     "title": "건물명도·손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.596,
+     "authority": "statute",
+     "title": "상가건물 임대차보호법",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.588,
+     "authority": "statute",
+     "title": "주택임대차보호법 시행령",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.5844,
+     "authority": "statute",
+     "title": "상가건물 임대차보호법",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.582,
+     "authority": "statute",
+     "title": "상가건물 임대차보호법 시행령",
+     "article": "제6조"
+    },
+    {
+     "similarity": 0.5719,
+     "authority": "statute",
+     "title": "주택임대차보호법",
+     "article": "제3조의3"
+    },
+    {
+     "similarity": 0.5668,
+     "authority": "ordinance",
+     "title": "서울특별시 서대문구 전세사기 피해예방 및 피해자 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5612,
+     "authority": "ordinance",
+     "title": "서울특별시 은평구 임대차보증금 반환보증 보증료 지원 조례",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5475,
+     "authority": "administrative_rule",
+     "title": "재외공관 청사·관저·직원주택 임차 및 재외공무원 정착지원 등에 관한 규정",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5327,
+     "authority": "ordinance",
+     "title": "대구광역시 달성군 농기계 임대사업 운영 조례",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5294,
+     "authority": "ordinance",
+     "title": "서울특별시 주택임차인 전세보증금 반환보증 보증료 지원 조례",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5277,
+     "authority": "ordinance",
+     "title": "청송군 농기계 임대사업 및 농작업 대행사업 운영 조례",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.5031,
+     "authority": "administrative_rule",
+     "title": "공공주택사업자의 전세사기피해주택 매입 업무처리지침",
+     "article": "제9조"
+    }
+   ],
+   "graph_count": 27,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:303d3d1bf938caa4]",
+    "articles": [
+     "주택임대차보호법 제3조의3",
+     "주택임대차보호법 제8조",
+     "주택임대차보호법 시행령 제11조",
+     "주택임대차보호법 시행령 제10조"
+    ],
+    "laws": [
+     "주택임대차보호법",
+     "주택임대차보호법 시행령"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3"
+    ],
+    "checked": [
+     "0c9d6a951fce9ca4e66182f4856b3e9795e2f5e61b2ad88fae7d119602e6f309",
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3",
+     "90725c24d30c6eebd75706c8af23bcf4fb14b93ef33d73e01f4742717d2deaef",
+     "a79fd4bf531f20c75ea9df99799746e93e8d325a17e3f954b191c4fe192e77fe",
+     "ecd49da4fb30e04194aafa67d96dbe0fcb97ee08ed84105e3dc33d3e61b6adb6",
+     "b8653e8b17a8c07fd8aa6151820869ddd7d4bb629faef72d9f76da585614e6e2",
+     "93a7d4b4321c32592ceebed8fe58ce54de04cd2e3dda0a147b7c1783f4e6481d",
+     "d5cf0f111fc8f809845d7e690540239e3b7d5e5e55067d76464f1e233ee17073",
+     "67efb0790745629ffa8e6eff8ff628fdbf7c90fb89aabdb860003264e100974b",
+     "9d3ab04a3ed7a76020f951508486106b919c15e3baf2637e43d6dfa6b47c515e"
+    ],
+    "quotes": {
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3": "임차권등기명령의 집행에 따른 임차권등기가 끝난 주택(임대차의 목적이 주택의 일부분인 경우에는 해당 부분으로 한정한다)을 그 이후에 임차한 임차인은 제8조에 따른 우선변제를 받을 권리가 없다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "주택임대차보호법 시행령 제10조 (0.588)",
+    "주택임대차보호법 제3조의3 (0.572)",
+    "주택임대차보호법 제8조 (0.570)",
+    "주택임대차보호법 시행령 제11조 (0.545)"
+   ],
+   "scoped": [
+    "주택임대차보호법 제3조의2 (0.505)",
+    "주택임대차보호법 제7조 (0.482)",
+    "주택임대차보호법 제3조의5 (0.450)",
+    "주택임대차보호법 제7조의2 (0.424)"
+   ],
+   "answer": "**결론** 아니요. 乙은 丙이 임차권등기명령(임대차가 끝났는데도 보증금을 돌려받지 못한 세입자가 법원에 임차권을 등기해 달라고 신청하는 절차)에 따라 등기를 마친 뒤 그 주택을 빌렸으므로, 보증금이 5,000만원이어도 최우선변제(보증금 중 일정액을 담보권자보다 먼저 돌려받는 것)를 받을 수 없습니다. 따라서 이 권리로 丙보다 먼저 보증금을 받을 수 없으며, 서울의 보증금 기준을 충족하더라도 결과는 달라지지 않습니다. [2][3][4]\n\n**내 경우 달라지는 조건** 丙의 임대차가 주택의 일부에만 해당했다면, 나중에 빌린 세입자의 최우선변제권을 배제하는 규정도 그 부분에만 적용됩니다. 乙이 등기 대상이 아닌 다른 부분을 빌렸다면, 丙의 등기만으로 최우선변제권이 배제되지는 않습니다. [2]\n\n**근거**\n- 주택임대차보호법 제3조의3 제6항: “임차권등기명령의 집행에 따른 임차권등기가 끝난 주택(임대차의 목적이 주택의 일부분인 경우에는 해당 부분으로 한정한다)을 그 이후에 임차한 임차인은 제8조에 따른 우선변제를 받을 권리가 없다.” [2]\n- 주택임대차보호법 제8조 제1항: “임차인은 보증금 중 일정액을 다른 담보물권자(擔保物權者)보다 우선하여 변제받을 권리가 있다.” [3]\n\n제공된 자료에 근거한 설명이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "0c9d6a951fce9ca4e66182f4856b3e9795e2f5e61b2ad88fae7d119602e6f309",
+    "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3",
+    "90725c24d30c6eebd75706c8af23bcf4fb14b93ef33d73e01f4742717d2deaef",
+    "a79fd4bf531f20c75ea9df99799746e93e8d325a17e3f954b191c4fe192e77fe",
+    "ecd49da4fb30e04194aafa67d96dbe0fcb97ee08ed84105e3dc33d3e61b6adb6"
+   ],
+   "article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "주택임대차보호법",
+      "article": "제3조의3",
+      "status": "source"
+     },
+     {
+      "law": "주택임대차보호법",
+      "article": "제8조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "주택임대차보호법",
+      "article": "제3조의3",
+      "status": "source"
+     },
+     {
+      "law": "주택임대차보호법",
+      "article": "제8조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-012",
+   "category": "statute",
+   "question": "회사가 석 달째 월급을 안 줘서 당장 생활비가 없어요. 정부에서 생활비를 빌릴 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6377,
+   "assessment": {
+    "trust_score": 0.6377,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3477,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 1.0,
+    "exact_match": false,
+    "guessed": 0.4203,
+    "supporting": [
+     "562d35cbb50fffb55b41b632fd066f783278a2f1828d51fb8681389d1a5ee76c"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5369,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제833조"
+    },
+    {
+     "similarity": 0.515,
+     "authority": "statute",
+     "title": "5ㆍ18민주화운동 관련자 보상 등에 관한 법률",
+     "article": "제7조"
+    },
+    {
+     "similarity": 0.5059,
+     "authority": "statute",
+     "title": "발명진흥법",
+     "article": "제49조"
+    },
+    {
+     "similarity": 0.4911,
+     "authority": "administrative_rule",
+     "title": "방위산업기술 보호 유공자 포상규정",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4858,
+     "authority": "administrative_rule",
+     "title": "연구개발 장려금 지급규정",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.4841,
+     "authority": "statute",
+     "title": "국가장법",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.4828,
+     "authority": "statute",
+     "title": "연안관리법",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.4718,
+     "authority": "precedent",
+     "title": "농지부속시설보상",
+     "article": ""
+    },
+    {
+     "similarity": 0.4714,
+     "authority": "precedent",
+     "title": "사업비분담금등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4659,
+     "authority": "precedent",
+     "title": "소득세부과처분취소피고사건",
+     "article": ""
+    }
+   ],
+   "graph_count": 33,
+   "interpretation": {
+    "query": "3개월간 임금을 지급받지 못한 근로자가 임금등 체불 근로자의 생활안정 지원 제도에 따라 생계비 융자를 받을 수 있는 요건은 무엇인가?",
+    "articles": [
+     "임금채권보장법 제7조의3",
+     "임금채권보장법 시행령 제8조의3",
+     "근로기준법 제43조"
+    ],
+    "laws": [
+     "임금채권보장법",
+     "임금채권보장법 시행령",
+     "근로기준법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "562d35cbb50fffb55b41b632fd066f783278a2f1828d51fb8681389d1a5ee76c"
+    ],
+    "checked": [
+     "562d35cbb50fffb55b41b632fd066f783278a2f1828d51fb8681389d1a5ee76c",
+     "4139d2eb1318deaf520e6ab39c96be2bb5aae92fadf456bd815b203540247588",
+     "22e49f168309c28ae1b55d0b7d149a785284e54832ae87adddb4e162bfb781db",
+     "fe9a5069a73a82ae863a32bbbc5650c778d1aaeccb02cb3234ba38ecd4ef1955",
+     "393ec018736e8e7f1134a01077b38bb89b4b805e703be057504a67a2901423db",
+     "ea1717dc1999a97c1b0fa3949853df6975da40f9e337ec8872f213708b1ebc9c",
+     "f2ffa3f76549b3fd9a803c468caa92c8473db6d6246bf2cc4d43fc39598b2a4f",
+     "6d813761801265908bcc90f53cf444c639f760bfc02756acf5bbb636d1599047",
+     "355ae664a381b004d2164b38fd4ecdf0e91fa9d0062149b0c2fb01cae0cf2fcd",
+     "e077334e8e436d476fcb1d1c42617116ce11bba59d650102c50f777ffc63f4b2"
+    ],
+    "quotes": {
+     "562d35cbb50fffb55b41b632fd066f783278a2f1828d51fb8681389d1a5ee76c": "고용노동부장관은 사업주로부터 임금등을 지급받지 못한 근로자(퇴직한 근로자를 포함한다)의 생활안정을 위하여 근로자의 신청에 따라 생계비에 필요한 비용을 융자할 수 있다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "임금채권보장법 제7조의3 (0.363)",
+    "근로기준법 제43조 (0.316)"
+   ],
+   "scoped": [
+    "임금채권보장법 시행령 제8조 (0.356)",
+    "임금채권보장법 제7조 (0.333)",
+    "임금채권보장법 제12조 (0.332)",
+    "근로기준법 제43조의4 (0.318)"
+   ],
+   "answer": "**결론** 네. 회사에서 석 달째 월급을 받지 못했다면, 생계비 융자(생활비를 빌리는 제도)를 본인이 신청할 수 있습니다. 세부 기준을 충족하면 생활비를 빌릴 수 있지만, 월급을 못 받았다는 사실만으로 바로 지급되는 것은 아닙니다. [1]\n\n**지금 할 일**\n1. 고용노동부장관에게 생계비 융자를 신청하세요. 융자가 결정되면 고용노동부장관이 신청한 근로자에게 직접 지급합니다. [1]\n\n**내 경우 달라지는 조건** 이미 퇴직했더라도 회사에서 월급을 받지 못했다면 신청할 수 있습니다. [1]\n\n**근거** 임금채권보장법 제7조의3 제2항: “고용노동부장관은 사업주로부터 임금등을 지급받지 못한 근로자(퇴직한 근로자를 포함한다)의 생활안정을 위하여 근로자의 신청에 따라 생계비에 필요한 비용을 융자할 수 있다.” [1]\n\n임금채권보장법 제7조의3 제3항: “제1항 및 제2항에 따른 융자금액은 고용노동부장관이 해당 근로자에게 직접 지급하여야 한다.” [1]\n\n임금채권보장법 제7조의3 제4항: “제1항 및 제2항에 따른 체불 임금등 및 생계비 비용 융자의 구체적인 기준, 금액, 기간 및 절차 등은 고용노동부령으로 정한다.” [1]\n\n**확인하지 못한 부분** 제공된 근거에는 융자의 세부 자격, 금액, 기간, 실제 접수 방법이 나와 있지 않아 받을 수 있는지와 언제 받을 수 있는지는 확인할 수 없습니다. 근로복지공단에 생계비 융자의 신청 자격과 접수 방법, 지급까지 걸리는 시간을 문의해 보세요. (근거 자료로 확인하지 못한 일반 안내입니다. 해당 기관에 확인하세요.)\n\n이 답변은 법률 자문이 아닙니다.",
+   "answer_source_ids": [
+    "562d35cbb50fffb55b41b632fd066f783278a2f1828d51fb8681389d1a5ee76c",
+    "ea1717dc1999a97c1b0fa3949853df6975da40f9e337ec8872f213708b1ebc9c",
+    "4139d2eb1318deaf520e6ab39c96be2bb5aae92fadf456bd815b203540247588",
+    "22e49f168309c28ae1b55d0b7d149a785284e54832ae87adddb4e162bfb781db",
+    "fe9a5069a73a82ae863a32bbbc5650c778d1aaeccb02cb3234ba38ecd4ef1955"
+   ],
+   "article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "임금채권보장법",
+      "article": "제7조의3",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "임금채권보장법",
+      "article": "제7조의3",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-045",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:10c33f381591740c]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.4998,
+    "distinctiveness": 0.4892,
+    "agreement": 0.5,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.7098,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "not_verified",
+      "checked": 10
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "검토한 자료 10건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.575,
+     "authority": "precedent",
+     "title": "이혼및위자료등",
+     "article": ""
+    },
+    {
+     "similarity": 0.5389,
+     "authority": "precedent",
+     "title": "이혼및위자료등",
+     "article": ""
+    },
+    {
+     "similarity": 0.526,
+     "authority": "precedent",
+     "title": "유아인도",
+     "article": ""
+    },
+    {
+     "similarity": 0.4648,
+     "authority": "statute",
+     "title": "양육비 이행확보 및 지원에 관한 법률",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4432,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제836조의2"
+    },
+    {
+     "similarity": 0.428,
+     "authority": "statute",
+     "title": "국내입양에 관한 특별법 시행규칙",
+     "article": "제10조"
+    },
+    {
+     "similarity": 0.4276,
+     "authority": "statute",
+     "title": "한부모가족지원법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4209,
+     "authority": "administrative_rule",
+     "title": "국세청 국세외수입 체납관리단 기간제 근로자 인사관리규정",
+     "article": "제37조"
+    },
+    {
+     "similarity": 0.4203,
+     "authority": "administrative_rule",
+     "title": "육아휴직 결원보충 활성화를 위한 중소벤처기업부와 그 소속기관에 두는 별도정원 운영규정",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4164,
+     "authority": "statute",
+     "title": "국내입양에 관한 특별법",
+     "article": "제16조"
+    }
+   ],
+   "graph_count": 14,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:0dc007c101212a0f]",
+    "articles": [
+     "가사소송법 제62조",
+     "민법 제837조",
+     "민법 제843조",
+     "민법 제826조",
+     "민법 제833조"
+    ],
+    "laws": [
+     "민법",
+     "가사소송법"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "ef7d37ecacf27a868195e9e1f0811a2469b154a812a2220eb01b9e1532e0a509",
+     "87792036cca4d23aa1883210cb36436de02e69992e4bef2a330d227f004995ea",
+     "1bf45d210473866751775ea1872ac5f78226358e36508b8e099705b9eb6f24c7",
+     "da97fa24616e795db80a67081c5007af198a11b21df6aa492ac2969fc00f3723",
+     "49871f6e23e039942163097c89dcdaef14525cacdef5ec5dbb82831faca198ae",
+     "e077334e8e436d476fcb1d1c42617116ce11bba59d650102c50f777ffc63f4b2",
+     "faaf428ea7fdfe16a17d37428611c527d0db50f693de166ea83fe8e801e8cfc9",
+     "fab5f772baa5ed1a31c7872b128363518d88ae0c0bf6047941882955aef244e2",
+     "0dd6f1e06483cfb20b3217b56785df83dfbb92a894312c1847d03ec37afb2e1c",
+     "713a94ac6e8902c2da850db0f6a9e121ed6cb2e725349aa40d022a313a6691cf"
+    ],
+    "quotes": {},
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "민법 제837조 (0.406)",
+    "민법 제843조 (0.373)",
+    "민법 제826조 (0.279)",
+    "민법 제833조 (0.274)",
+    "가사소송법 제62조 (0.271)"
+   ],
+   "scoped": [
+    "민법 제854조의2 (0.403)",
+    "가사소송법 제25조 (0.387)",
+    "민법 제824조의2 (0.268)",
+    "민법 제864조의2 (0.233)"
+   ],
+   "answer": null,
+   "answer_source_ids": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-026",
+   "category": "statute",
+   "question": "수영장 사물함에 넣어둔 지갑이 없어졌는데, 가입할 때 '분실물은 어떤 경우에도 책임지지 않는다'는 약관이 있었대요. 정말 보상을 못 받나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6797,
+   "assessment": {
+    "trust_score": 0.6797,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.3052,
+    "distinctiveness": 0.2431,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "a271babb3b550e9d9accf8365ed4e854545d35d123e8895c9725657b587bb53b",
+     "a42797e6a6b6d3d181868a5a4328ea5b95261147bf61714cf066a897bfefd98c"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5263,
+     "authority": "precedent",
+     "title": "보상금",
+     "article": ""
+    },
+    {
+     "similarity": 0.5247,
+     "authority": "precedent",
+     "title": "손해배상청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.5028,
+     "authority": "statute",
+     "title": "상법",
+     "article": "제153조"
+    },
+    {
+     "similarity": 0.502,
+     "authority": "precedent",
+     "title": "특정범죄가중처벌등에관한법률위반,절도,장물보관",
+     "article": ""
+    },
+    {
+     "similarity": 0.5012,
+     "authority": "administrative_rule",
+     "title": "평택·당진항 항만시설운영세칙",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.4984,
+     "authority": "administrative_rule",
+     "title": "남해어업관리단 직원숙소 운영 규정",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.4921,
+     "authority": "statute",
+     "title": "상법",
+     "article": "제150조"
+    },
+    {
+     "similarity": 0.4861,
+     "authority": "statute",
+     "title": "국립박물관 소장유물 대여 규칙",
+     "article": "제8조"
+    },
+    {
+     "similarity": 0.4854,
+     "authority": "statute",
+     "title": "해상교통안전법 시행령",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.4732,
+     "authority": "statute",
+     "title": "형사소송법",
+     "article": "제110조"
+    }
+   ],
+   "graph_count": 9,
+   "interpretation": {
+    "query": "수영장 사물함에 보관한 지갑이 분실된 경우, 일체의 분실 책임을 배제하는 면책조항의 효력과 공중접객업자의 책임에 따른 손해배상 청구 가능성은 어떠한가?",
+    "articles": [
+     "상법 제152조",
+     "약관의 규제에 관한 법률 제7조",
+     "약관의 규제에 관한 법률 제6조",
+     "약관의 규제에 관한 법률 제3조",
+     "민법 제390조"
+    ],
+    "laws": [
+     "상법",
+     "약관의 규제에 관한 법률",
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "a271babb3b550e9d9accf8365ed4e854545d35d123e8895c9725657b587bb53b",
+     "a42797e6a6b6d3d181868a5a4328ea5b95261147bf61714cf066a897bfefd98c"
+    ],
+    "checked": [
+     "a271babb3b550e9d9accf8365ed4e854545d35d123e8895c9725657b587bb53b",
+     "f42deb065ba0e495954413abe385e219bdec38cb1ab62304aab083a2b7d73e0e",
+     "cde7f9e5acebb8bdbf1f2b5d85a6f50ca97b89774c737aeda5d92218ee6b57a2",
+     "4cb903f97b6a2f4ed762ea99ff5cf11351cfb7de86eec5002b5575afb851be4d",
+     "7b32e2183ce138505dded6c2c2a2846a28d7bae468c90440f44965a0f84883bb",
+     "a42797e6a6b6d3d181868a5a4328ea5b95261147bf61714cf066a897bfefd98c",
+     "e4c6521f69d2bf50125d8ecb3ef4d307ba56611f7c292cf24521845bdea34c57",
+     "d1d970f98db4c6a3303cf853f75dba6beca8501e884c88578b44fdfee3a18dbe",
+     "b40e5ad10cf112a84189926b049135bed69804ee498310a64956cda8c7272670",
+     "c6648590782581b6eb71fcdf4af61da6b21967f67c756d68bbac426554af061a"
+    ],
+    "quotes": {
+     "a271babb3b550e9d9accf8365ed4e854545d35d123e8895c9725657b587bb53b": "공중접객업자는 자기 또는 그 사용인이 고객으로부터 임치(任置)받은 물건의 보관에 관하여 주의를 게을리하지 아니하였음을 증명하지 아니하면 그 물건의 멸실 또는 훼손으로 인한 손해를 배상할 책임이 있다. **②** 공중접객업자는 고객으로부터 임치받지 아니한 경우에도 그 시설 내에 휴대한 물건이 자기 또는 그 사용인의 과실로 인하여 멸실 또는 훼손되었을 때에는 그 손해를 배상할 책임이 있다. **③** 고객의 휴대물에 대하여 책임이 없음을 알린 경우에도 공중접객업자는 제1항과 제2항의 책임을 면하지 못한다.",
+     "a42797e6a6b6d3d181868a5a4328ea5b95261147bf61714cf066a897bfefd98c": "계약 당사자의 책임에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당하는 내용을 정하고 있는 조항은 무효로 한다. 1\\. 사업자, 이행 보조자 또는 피고용자의 고의 또는 중대한 과실로 인한 법률상의 책임을 배제하는 조항 2\\. 상당한 이유 없이 사업자의 손해배상 범위를 제한하거나 사업자가 부담하여야 할 위험을 고객에게 떠넘기는 조항"
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "상법 제152조 (0.467)",
+    "약관의 규제에 관한 법률 제7조 (0.374)",
+    "약관의 규제에 관한 법률 제6조 (0.373)",
+    "약관의 규제에 관한 법률 제3조 (0.354)",
+    "민법 제390조 (0.339)"
+   ],
+   "scoped": [
+    "상법 제154조 (0.452)",
+    "민법 제213조 (0.442)",
+    "상법 제769조 (0.431)",
+    "상법 제899조 (0.394)"
+   ],
+   "answer": "**결론** 가입할 때 ‘분실물은 어떤 경우에도 책임지지 않는다’는 약관이 있었더라도, 그 이유만으로 지갑 분실에 대한 보상을 못 받는 것은 아닙니다. 수영장 운영자가 공중접객업자(고객이 이용하는 시설을 운영하는 영업자)에 해당하고 지갑을 맡아 보관했다면, 운영자 측이 보관에 주의를 게을리하지 않았음을 증명하지 못할 경우 손해배상을 받을 수 있습니다. 직접 사물함에 넣어 운영자에게 맡긴 것이 아니라면, 운영자나 직원의 과실(주의를 게을리한 잘못)로 지갑이 없어졌을 때 배상을 받을 수 있습니다. [1][2]\n\n**지금 할 일**\n1. 위 배상 요건에 해당한다면 수영장 운영자에게 지갑 분실로 인한 손해배상을 청구하세요. [1]\n2. 지갑이 완전히 없어졌다면 수영장에서 나온 날부터 6개월이 지나면 소멸시효(권리를 행사할 수 있는 법정 기간)가 완성되므로, 그 전에 청구를 서두르세요. [6]\n\n**내 경우 달라지는 조건** 운영자 측이 맡은 지갑을 보관하는 데 주의를 게을리하지 않았음을 증명하면, 맡은 물건에 대한 배상책임은 지지 않습니다. [1] 약관이 사업자나 직원 등의 고의·중대한 과실로 인한 법적 책임까지 없애거나, 상당한 이유 없이 배상 범위를 줄이거나 사업자가 부담할 위험을 고객에게 떠넘긴다면 그 조항은 무효입니다. [2] 공중접객업자나 그 직원이 악의인 경우에는 위 6개월 시효 규정이 적용되지 않습니다. [6]\n\n**근거**\n- 상법 제152조 제1항: “공중접객업자는 자기 또는 그 사용인이 고객으로부터 임치(任置)받은 물건의 보관에 관하여 주의를 게을리하지 아니하였음을 증명하지 아니하면 그 물건의 멸실 또는 훼손으로 인한 손해를 배상할 책임이 있다.” [1]\n- 상법 제152조 제2항: “공중접객업자는 고객으로부터 임치받지 아니한 경우에도 그 시설 내에 휴대한 물건이 자기 또는 그 사용인의 과실로 인하여 멸실 또는 훼손되었을 때에는 그 손해를 배상할 책임이 있다.” [1]\n- 상법 제152조 제3항: “고객의 휴대물에 대하여 책임이 없음을 알린 경우에도 공중접객업자는 제1항과 제2항의 책임을 면하지 못한다.” [1]\n- 약관의 규제에 관한 법률 제7조 본문: “계약 당사자의 책임에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당하는 내용을 정하고 있는 조항은 무효로 한다.” 같은 조 제1호: “사업자, 이행 보조자 또는 피고용자의 고의 또는 중대한 과실로 인한 법률상의 책임을 배제하는 조항” 같은 조 제2호: “상당한 이유 없이 사업자의 손해배상 범위를 제한하거나 사업자가 부담하여야 할 위험을 고객에게 떠넘기는 조항” [2]\n- 상법 제154조 제1항: “제152조와 제153조의 책임은 공중접객업자가 임치물을 반환하거나 고객이 휴대물을 가져간 후 6개월이 지나면 소멸시효가 완성된다.” 같은 조 제2항: “물건이 전부 멸실된 경우에는 제1항의 기간은 고객이 그 시설에서 퇴거한 날부터 기산한다.” 같은 조 제3항: “제1항과 제2항은 공중접객업자나 그 사용인이 악의인 경우에는 적용하지 아니한다.” [6]\n\n**확인하지 못한 부분** 사물함에 넣어둔 사실만으로는 운영자가 지갑을 맡아 보관한 것인지, 맡지 않았다면 운영자나 직원의 과실로 지갑이 없어진 것인지 확인할 수 없습니다.\n\n제공된 자료에 근거한 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "a271babb3b550e9d9accf8365ed4e854545d35d123e8895c9725657b587bb53b",
+    "a42797e6a6b6d3d181868a5a4328ea5b95261147bf61714cf066a897bfefd98c",
+    "71b9f1dc4e999956afab8bf10eb32379c8c9b28c45992f90804d33f6782c4adc",
+    "4b7da2bb4936cb4ff754f8160d3d80fdfc54cb302575b847e59e69aea1e931fd",
+    "1b834d44d944c92b70bd9f16842beaed5553172a461597f5923869415c972cc0",
+    "f42deb065ba0e495954413abe385e219bdec38cb1ab62304aab083a2b7d73e0e"
+   ],
+   "article_check": {
+    "checked": 4,
+    "mentions": [
+     {
+      "law": "상법",
+      "article": "제152조",
+      "status": "source"
+     },
+     {
+      "law": "약관의 규제에 관한 법률",
+      "article": "제7조",
+      "status": "source"
+     },
+     {
+      "law": "상법",
+      "article": "제154조",
+      "status": "source"
+     },
+     {
+      "law": "상법",
+      "article": "제153조",
+      "status": "mentioned"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 4,
+    "mentions": [
+     {
+      "law": "상법",
+      "article": "제152조",
+      "status": "source"
+     },
+     {
+      "law": "약관의 규제에 관한 법률",
+      "article": "제7조",
+      "status": "source"
+     },
+     {
+      "law": "상법",
+      "article": "제154조",
+      "status": "source"
+     },
+     {
+      "law": "상법",
+      "article": "제153조",
+      "status": "mentioned"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-026",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:b132e6bf39509f32]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 1.0,
+   "assessment": {
+    "trust_score": 1.0,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 1.0,
+    "distinctiveness": 1.0,
+    "agreement": 1.0,
+    "authority": 1.0,
+    "exact_match": true,
+    "guessed": 1.0,
+    "supporting": [
+     "82c1a06eec54bab5cf6d1f20254adc6c681f4ef8857b9f9dbf0bac6acb3e80ff"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6414,
+     "authority": "precedent",
+     "title": "부당이득금반환",
+     "article": ""
+    },
+    {
+     "similarity": 0.6407,
+     "authority": "precedent",
+     "title": "양도소득세부과처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.6391,
+     "authority": "precedent",
+     "title": "가옥명도청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.5964,
+     "authority": "administrative_rule",
+     "title": "건축물의 설계표준계약서",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.57,
+     "authority": "administrative_rule",
+     "title": "건축공사 표준계약서",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.4947,
+     "authority": "statute",
+     "title": "유료도로관리권등록령",
+     "article": "제56조"
+    },
+    {
+     "similarity": 0.4946,
+     "authority": "statute",
+     "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 시행령",
+     "article": "제53조"
+    },
+    {
+     "similarity": 0.4786,
+     "authority": "statute",
+     "title": "유료도로관리권등록령",
+     "article": "제55조"
+    },
+    {
+     "similarity": 0.4715,
+     "authority": "statute",
+     "title": "증권관련 집단소송법",
+     "article": "제55조"
+    },
+    {
+     "similarity": 0.4712,
+     "authority": "statute",
+     "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 시행규칙",
+     "article": "제75조의2"
+    }
+   ],
+   "graph_count": 7,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:f8dbc0c8177ff4e0]",
+    "articles": [
+     "민법 제565조",
+     "민법 제543조",
+     "민법 제568조"
+    ],
+    "laws": [
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "82c1a06eec54bab5cf6d1f20254adc6c681f4ef8857b9f9dbf0bac6acb3e80ff"
+    ],
+    "checked": [
+     "82c1a06eec54bab5cf6d1f20254adc6c681f4ef8857b9f9dbf0bac6acb3e80ff",
+     "10b0615efc7a79120a8adfe06f8750537c9615b4714a588aabc6eabf4c9be07f",
+     "964b7d74058f600b8701945b69c975abce1b908c5ca6166e532a8fd4b7951027",
+     "ee209f30ccaa03ad4a2dad46d3a6e3c7860e30781996ff7a2d9916818c82b853",
+     "66685969d976d9d4b795ec678f6e2183cb3a97da3370aebb956c24e435b2943e",
+     "df12591c05eab5b0117d0c3b38007645577b74e4b396a6bb9a2701c77ea46e5b",
+     "5a13212a2aa5c791993ab17912ee7e10dc47a9240ea8a297e50c8f0e87f67ff2",
+     "980fb46df4cb9e9c0b7ad6810d814f5fd95e0aaf30738f635048ab8f55938078",
+     "8baa6932eae38aa51e89027d90c24725f89e8e1cf1acebe4ad1255d3edd3a4dd",
+     "fa35a1198c917f4d1b304f34b979c23b944c7878395a0b2a2e9581b405b4e0e7"
+    ],
+    "quotes": {
+     "82c1a06eec54bab5cf6d1f20254adc6c681f4ef8857b9f9dbf0bac6acb3e80ff": "매매의 당사자 일방이 계약당시에 금전 기타 물건을 계약금, 보증금등의 명목으로 상대방에게 교부한 때에는 당사자간에 다른 약정이 없는 한 당사자의 일방이 이행에 착수할 때까지 교부자는 이를 포기하고 수령자는 그 배액을 상환하여 매매계약을 해제할 수 있다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "민법 제568조 (0.370)",
+    "민법 제543조 (0.368)"
+   ],
+   "scoped": [
+    "민법 제570조 (0.452)",
+    "민법 제572조 (0.411)",
+    "민법 제590조 (0.389)",
+    "민법 제588조 (0.345)"
+   ],
+   "answer": "**결론** 갑은 민법 제565조 제1항에 따라 계약금을 포기하고 계약을 해제(계약을 없던 상태로 되돌리는 것)할 수 없습니다. 중도금 지급으로 갑 자신이 이미 이행에 착수(계약에서 정한 의무를 실제로 이행하기 시작)했으므로, 을이 아직 이행에 착수하지 않았고 잔금 지급일이 오지 않았더라도 마찬가지입니다. [1][2]\n\n**내 경우 달라지는 조건** 계약금 포기에 의한 해제에 관해 당사자 사이에 다른 약정이 있다면 그 약정에 따라 판단해야 합니다. [1]\n\n**근거**\n- 민법 제565조 제1항: “매매의 당사자 일방이 계약당시에 금전 기타 물건을 계약금, 보증금등의 명목으로 상대방에게 교부한 때에는 당사자간에 다른 약정이 없는 한 당사자의 일방이 이행에 착수할 때까지 교부자는 이를 포기하고 수령자는 그 배액을 상환하여 매매계약을 해제할 수 있다.” [1]\n- 민법 제568조 제1항: “매도인은 매수인에 대하여 매매의 목적이 된 권리를 이전하여야 하며 매수인은 매도인에게 그 대금을 지급하여야 한다.” [2]\n\n제공된 자료에 근거한 설명이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "82c1a06eec54bab5cf6d1f20254adc6c681f4ef8857b9f9dbf0bac6acb3e80ff",
+    "66685969d976d9d4b795ec678f6e2183cb3a97da3370aebb956c24e435b2943e",
+    "df12591c05eab5b0117d0c3b38007645577b74e4b396a6bb9a2701c77ea46e5b",
+    "10b0615efc7a79120a8adfe06f8750537c9615b4714a588aabc6eabf4c9be07f",
+    "964b7d74058f600b8701945b69c975abce1b908c5ca6166e532a8fd4b7951027"
+   ],
+   "article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제565조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제568조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제565조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제568조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": [
+    "민법 제565조"
+   ]
+  },
+  {
+   "id": "H2-AI-034",
+   "category": "statute",
+   "question": "인터넷 카페에 제 실명을 들어 사실이 아닌 험담을 늘어놓은 글이 올라왔어요. 카페를 운영하는 포털에 글을 지워 달라고 할 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6406,
+   "assessment": {
+    "trust_score": 0.6406,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5567,
+    "distinctiveness": 1.0,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.3982,
+    "supporting": [
+     "51b83e05bb2616b9b90bd8350d04986ca05737875d0b07a44adc12873a915068"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5892,
+     "authority": "precedent",
+     "title": "사전자기록등위작·위작사전자기록등행사",
+     "article": ""
+    },
+    {
+     "similarity": 0.47,
+     "authority": "administrative_rule",
+     "title": "국방부 웹사이트 운영예규",
+     "article": "제15조"
+    },
+    {
+     "similarity": 0.4681,
+     "authority": "precedent",
+     "title": "모욕",
+     "article": ""
+    },
+    {
+     "similarity": 0.4661,
+     "authority": "precedent",
+     "title": "정보통신망이용촉진및정보보호등에관한법률위반(명예훼손)",
+     "article": ""
+    },
+    {
+     "similarity": 0.444,
+     "authority": "administrative_rule",
+     "title": "농식품인재개발원 인터넷 홈페이지 운영 지침",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4145,
+     "authority": "statute",
+     "title": "신문 등의 진흥에 관한 법률",
+     "article": "제2조"
+    },
+    {
+     "similarity": 0.4101,
+     "authority": "statute",
+     "title": "신문 등의 진흥에 관한 법률 시행령",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4053,
+     "authority": "statute",
+     "title": "신문 등의 진흥에 관한 법률",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.4004,
+     "authority": "statute",
+     "title": "도시철도법",
+     "article": "제41조의2"
+    },
+    {
+     "similarity": 0.3923,
+     "authority": "statute",
+     "title": "인터넷선거보도심의위원회의 구성 및 운영에 관한 규칙",
+     "article": "제2조"
+    }
+   ],
+   "graph_count": 20,
+   "interpretation": {
+    "query": "인터넷 카페에 실명을 적시한 허위사실로 명예가 훼손된 경우, 정보통신서비스 제공자인 포털에 해당 게시물의 삭제를 요청할 수 있는가?",
+    "articles": [
+     "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의2",
+     "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의3",
+     "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조"
+    ],
+    "laws": [
+     "정보통신망 이용촉진 및 정보보호 등에 관한 법률"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "51b83e05bb2616b9b90bd8350d04986ca05737875d0b07a44adc12873a915068"
+    ],
+    "checked": [
+     "51b83e05bb2616b9b90bd8350d04986ca05737875d0b07a44adc12873a915068",
+     "f73a1131d3a05dcc08fff36f73b274df6033725958aeea43ef983c7fe543b135",
+     "86e0850ffda3a2369d5f30ad919a19d1a47caffde12c49f2f1cc1cb187e53a31",
+     "ae20459cab750a282a4cbd309ab3ca61c3f21ae21fe7778af0308c73a84fbda9",
+     "ea38ecca17364a9793fe94ccec616ff4b57bf017fbcc43ea45b8d6b9ea14c244",
+     "2c8ba75a981ae014182c37d55a3e21fcaaca12438785037fc34afdfd54d51720",
+     "df33655a4beb1086e96b050e9a0d863ff8dd2d1947cad6459b35a1290c8983d2",
+     "66eb7d29d4ed0bae862c92cba4e832dbd971b44e57b1d81135044568b00e609a",
+     "d48d6a14b54c14a3bb58120e51adc4719a9765b6d68556f4fda1ee9731bbae29",
+     "c4073bb3ac7c0a675f49e81db7c6e4c7d12a382c4082de86b8bcfd00ed28793f"
+    ],
+    "quotes": {
+     "51b83e05bb2616b9b90bd8350d04986ca05737875d0b07a44adc12873a915068": "정보통신망을 통하여 일반에게 공개를 목적으로 제공된 정보로 사생활 침해나 명예훼손 등 타인의 권리가 침해된 경우 그 침해를 받은 자는 해당 정보를 처리한 정보통신서비스 제공자에게 침해사실을 소명하여 그 정보의 삭제 또는 반박내용의 게재(이하 \"삭제등\"이라 한다)를 요청할 수 있다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의2 (0.360)",
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조 (0.349)",
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의3 (0.327)"
+   ],
+   "scoped": [
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의12 (0.337)",
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제50조의7 (0.332)",
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의16 (0.317)",
+    "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제64조의4 (0.256)"
+   ],
+   "answer": "**결론** 네. 실명을 언급한 허위 험담 글이 일반에 공개할 목적으로 올라왔고 그 글로 명예훼손(사회적 평판이 침해되는 일) 등 권리 침해를 입었다면, 피해 사실을 설명해 카페를 운영하는 포털에 글을 지워 달라고 요청할 수 있습니다. 다만 요청한다고 해서 반드시 글이 삭제되는 것은 아닙니다. [1]\n\n**지금 할 일**\n1. 포털 약관에서 게시글 삭제 요청 절차를 확인하세요. 포털은 필요한 조치의 내용과 절차를 약관에 미리 밝혀야 합니다. [1]\n2. 포털에 어떤 글로 어떤 피해를 입었는지 설명하고 삭제를 요청하세요. 처리 경과와 결과를 받을 수단으로 문자메시지나 전자우편 등을 지정할 수 있습니다. 제공된 근거에는 삭제 요청 기한이 명시되어 있지 않습니다. [1]\n\n**내 경우 달라지는 조건** 포털은 요건을 갖춘 요청을 받으면 지체 없이 필요한 조치를 하고 요청한 사람과 글을 올린 사람에게 즉시 알려야 합니다. 다만 권리 침해 여부를 판단하기 어렵거나 당사자 사이에 다툼이 예상된다면, 삭제 대신 최대 30일 동안 글을 볼 수 없게 하는 임시조치를 할 수 있습니다. [1]\n\n**근거** 정보통신망 이용촉진 및 정보보호 등에 관한 법률 제44조의2 [1]\n- 제1항: “정보통신망을 통하여 일반에게 공개를 목적으로 제공된 정보로 사생활 침해나 명예훼손 등 타인의 권리가 침해된 경우 그 침해를 받은 자는 해당 정보를 처리한 정보통신서비스 제공자에게 침해사실을 소명하여 그 정보의 삭제 또는 반박내용의 게재(이하 \"삭제등\"이라 한다)를 요청할 수 있다.”\n- 제2항: “정보통신서비스 제공자는 제1항에 따른 해당 정보의 삭제등을 요청받으면 지체 없이 삭제ㆍ임시조치 등의 필요한 조치를 하고 즉시 신청인 및 정보게재자에게 알려야 한다.”\n- 제4항: “정보통신서비스 제공자는 제1항에 따른 정보의 삭제요청에도 불구하고 권리의 침해 여부를 판단하기 어렵거나 이해당사자 간에 다툼이 예상되는 경우에는 해당 정보에 대한 접근을 임시적으로 차단하는 조치(이하 \"임시조치\"라 한다)를 할 수 있다. 이 경우 임시조치의 기간은 30일 이내로 한다.”\n- 제5항: “정보통신서비스 제공자는 필요한 조치에 관한 내용ㆍ절차 등을 미리 약관에 구체적으로 밝혀야 한다.”\n\n이 답변은 제공된 자료에 따른 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "51b83e05bb2616b9b90bd8350d04986ca05737875d0b07a44adc12873a915068",
+    "f73a1131d3a05dcc08fff36f73b274df6033725958aeea43ef983c7fe543b135",
+    "ea38ecca17364a9793fe94ccec616ff4b57bf017fbcc43ea45b8d6b9ea14c244",
+    "86e0850ffda3a2369d5f30ad919a19d1a47caffde12c49f2f1cc1cb187e53a31",
+    "ae20459cab750a282a4cbd309ab3ca61c3f21ae21fe7778af0308c73a84fbda9"
+   ],
+   "article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+      "article": "제44조의2",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+      "article": "제44조의2",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-044",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:d2ecb600db1d6e56]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.5926,
+   "assessment": {
+    "trust_score": 0.5926,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.5637,
+    "distinctiveness": 0.3844,
+    "agreement": 0.5,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.5826,
+    "supporting": [
+     "da5b9ea4ca529b7da43b0c1c68c1e257a9c54b3a4bffa5fb541595379749495a"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5909,
+     "authority": "precedent",
+     "title": "이혼·재산분할등",
+     "article": ""
+    },
+    {
+     "similarity": 0.5893,
+     "authority": "precedent",
+     "title": "이혼·재산분할등",
+     "article": ""
+    },
+    {
+     "similarity": 0.5525,
+     "authority": "precedent",
+     "title": "이혼및위자료등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4539,
+     "authority": "statute",
+     "title": "대기환경보전법 시행규칙",
+     "article": "제50조"
+    },
+    {
+     "similarity": 0.4506,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제854조의2"
+    },
+    {
+     "similarity": 0.4371,
+     "authority": "statute",
+     "title": "공무원연금법",
+     "article": "제48조"
+    },
+    {
+     "similarity": 0.4355,
+     "authority": "statute",
+     "title": "군인연금법",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.4303,
+     "authority": "administrative_rule",
+     "title": "자동차사고 피해자등 지원업무처리에 관한 규정",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.4254,
+     "authority": "statute",
+     "title": "가사소송법",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.4238,
+     "authority": "administrative_rule",
+     "title": "국립축산과학원 취업규칙",
+     "article": "제20조"
+    }
+   ],
+   "graph_count": 8,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:f370e1be447d887c]",
+    "articles": [
+     "민법 제864조의2",
+     "민법 제837조",
+     "민법 제162조",
+     "민법 제166조",
+     "민법 제19조"
+    ],
+    "laws": [
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "da5b9ea4ca529b7da43b0c1c68c1e257a9c54b3a4bffa5fb541595379749495a"
+    ],
+    "checked": [
+     "d050d9c7e98bbf9f841d0fd38ca1300d55925a2eb240e3d1214ae0b1c7b43a25",
+     "ef7d37ecacf27a868195e9e1f0811a2469b154a812a2220eb01b9e1532e0a509",
+     "14aa96262bf813671c0f2a1daf8181dc7748f56b080b4aaca048ff30728bfcc5",
+     "e848ec048a30c74619b3bb830d3a0cbe0c71b570bff9078fe42bb8edac2c20f5",
+     "f3467e5d90677d90809f9a694864f3806d83f58379661fe466191520e711c2f5",
+     "60a51c931d6ef4b094fef4eccb311dd0d2a7c6df21d641b9f9db3d0b0a1de889",
+     "701a1d06198cb079e5c8f26c9a4ee6fcac285ff8ae832ad360296d8346a3488f",
+     "da5b9ea4ca529b7da43b0c1c68c1e257a9c54b3a4bffa5fb541595379749495a",
+     "c8bd378b22c9d73b1bea98506572e11544c1f3acac6bde81e51fa51c817f8e8d",
+     "5c129e0f4d914dba09146f7b0bf7f575698290ddd549f0ce2cb2ce37aaba0e64"
+    ],
+    "quotes": {
+     "da5b9ea4ca529b7da43b0c1c68c1e257a9c54b3a4bffa5fb541595379749495a": "[1] 부모 중 한쪽만이 자녀를 양육하게 된 경우 과거의 양육비 상환을 청구할 수 있는지 여부(원칙적 적극)"
+    },
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "민법 제837조 (0.373)",
+    "민법 제162조 (0.306)",
+    "민법 제166조 (0.277)",
+    "민법 제864조의2 (0.276)"
+   ],
+   "scoped": [
+    "민법 제836조의2 (0.387)",
+    "민법 제1012조 (0.336)",
+    "민법 제824조의2 (0.317)",
+    "민법 제1011조 (0.289)"
+   ],
+   "answer": "**결론** 남편이 별거 당시 아이를 인지했고(법적으로 자신의 자녀로 인정했고), 그 뒤 혼자 아이를 키우셨다면 남편에게 과거에 지출한 양육비의 분담을 원칙적으로 청구할 수 있습니다. 양육비의 구체적인 내용과 범위가 두 분의 합의나 가정법원의 심판(법원의 결정)으로 정해진 적이 없다면, 소멸시효(권리를 일정 기간 행사하지 않으면 그 권리가 소멸하는 제도)는 아직 진행하지 않았으므로 별거 후 20여 년이 지났다는 이유만으로 청구할 수 없게 되는 것은 아닙니다. [1][4][5]\n\n**지금 할 일**\n1. 남편과 과거 양육비를 어떻게 나누어 부담할지 협의하세요. [1][4]\n2. 협의가 이루어지지 않거나 협의할 수 없다면, 가정법원에 과거 양육비의 분담을 정해 달라고 청구하세요. [1][4][5]\n\n**내 경우 달라지는 조건** 과거 양육비의 구체적인 내용과 범위가 이미 정해졌다면, 그 권리를 행사할 수 있는 때부터 10년간 행사하지 않았는지에 따라 소멸시효 완성 여부가 달라집니다. 가정법원이 분담을 정할 때에는 자녀의 의사와 나이, 부모의 재산상황, 그 밖의 사정을 고려하므로, 지출한 양육비 전액을 남편이 부담한다고 단정할 수는 없습니다. [1][2][3][5]\n\n**근거**\n- 서울가법 2008. 5. 16. 선고 2008르543 판결: 부모 중 한쪽만 자녀를 양육한 경우 과거 양육비의 상환을 원칙적으로 청구할 수 있고, 당사자의 협의나 가정법원의 심판으로 양육비의 구체적인 내용과 범위가 확정되기 전에는 소멸시효가 진행하지 않는다고 보았습니다. [5]\n- 민법 제864조의2: “제837조 및 제837조의2의 규정은 자가 인지된 경우에 자의 양육책임과 면접교섭권에 관하여 이를 준용한다.” [4]\n- 민법 제837조 제2항 제2호: “양육비용의 부담” [1]\n- 민법 제837조 제4항: “양육에 관한 사항의 협의가 이루어지지 아니하거나 협의할 수 없는 때에는 가정법원은 직권으로 또는 당사자의 청구에 따라 이에 관하여 결정한다. 이 경우 가정법원은 제3항의 사정을 참작하여야 한다.” [1]\n- 민법 제162조 제1항: “채권은 10년간 행사하지 아니하면 소멸시효가 완성한다.” [2]\n- 민법 제166조 제1항: “소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.” [3]\n\n**확인하지 못한 부분** 과거 양육비의 구체적인 내용과 범위를 이미 합의했거나 가정법원이 정한 적이 있는지, 그렇다면 언제부터 그 권리를 행사할 수 있었는지는 질문에서 확인되지 않습니다.\n\n제공된 자료에 근거한 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "ef7d37ecacf27a868195e9e1f0811a2469b154a812a2220eb01b9e1532e0a509",
+    "f3467e5d90677d90809f9a694864f3806d83f58379661fe466191520e711c2f5",
+    "1812d549050aa2490668fadb12c92a44efc301c7589119ad9719b98c44a0e935",
+    "0fd5aa578c99ba135c61f964be14180c573ee6f0d407de520d762db8c1b5df58",
+    "da5b9ea4ca529b7da43b0c1c68c1e257a9c54b3a4bffa5fb541595379749495a"
+   ],
+   "article_check": {
+    "checked": 5,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제864조의2",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제837조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제837조의2",
+      "status": "mentioned"
+     },
+     {
+      "law": "민법",
+      "article": "제162조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제166조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 5,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제864조의2",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제837조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제837조의2",
+      "status": "mentioned"
+     },
+     {
+      "law": "민법",
+      "article": "제162조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제166조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-003",
+   "category": "statute",
+   "question": "그만둔 회사에 경력증명서를 떼 달라고 했더니 이미 퇴사한 사람이라 안 된대요. 회사가 거절해도 되나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.4458,
+    "distinctiveness": 0.3581,
+    "agreement": 1.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.5359,
+    "supporting": [
+     "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722",
+     "34387915e3c32df1103ddc47ead1306e695d58c8fa8e401cfdbe6e2490386d7e"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5615,
+     "authority": "precedent",
+     "title": "침사자격존재확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.5428,
+     "authority": "precedent",
+     "title": "침사자격존재확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.5323,
+     "authority": "statute",
+     "title": "선거관리위원회 공무원 인사기록 및 인사사무 처리 규칙",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.528,
+     "authority": "statute",
+     "title": "지방공무원 인사기록ㆍ통계 및 인사사무 처리 규칙",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.5256,
+     "authority": "precedent",
+     "title": "침사자격존재확인",
+     "article": ""
+    },
+    {
+     "similarity": 0.5231,
+     "authority": "statute",
+     "title": "헌법재판소 인사사무 규칙",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.5203,
+     "authority": "statute",
+     "title": "교육감 소속 지방공무원 인사기록ㆍ통계 및 인사사무 처리 규칙",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.5159,
+     "authority": "statute",
+     "title": "공무원 인사기록ㆍ통계 및 인사사무 처리 규정",
+     "article": "제32조"
+    },
+    {
+     "similarity": 0.5127,
+     "authority": "administrative_rule",
+     "title": "(국립마산병원) 전문연구원 운영 규정",
+     "article": "제35조"
+    },
+    {
+     "similarity": 0.5122,
+     "authority": "administrative_rule",
+     "title": "국세청 체납관리단 기간제 근로자 인사관리규정",
+     "article": "제13조"
+    }
+   ],
+   "graph_count": 23,
+   "interpretation": {
+    "query": "퇴직한 근로자가 경력증명서에 해당하는 사용증명서를 청구한 경우, 사용자가 퇴직을 이유로 발급을 거절할 수 있는가?",
+    "articles": [
+     "근로기준법 제39조",
+     "근로기준법 시행령 제19조",
+     "근로기준법 제116조"
+    ],
+    "laws": [
+     "근로기준법",
+     "근로기준법 시행령"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722",
+     "34387915e3c32df1103ddc47ead1306e695d58c8fa8e401cfdbe6e2490386d7e"
+    ],
+    "checked": [
+     "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722",
+     "34387915e3c32df1103ddc47ead1306e695d58c8fa8e401cfdbe6e2490386d7e",
+     "7a3ed30028a836fe06d34a10f00be794af5e4040035d0f3f738b9bf29676803f",
+     "74b8fca8756d28209207391096bde66b1d6e6652fab43ef68296b19231a423eb",
+     "29384c4a24aea81537d1578477ef87122ffcdc7e39cf72561d5a62def55177eb",
+     "64f02840aa1b4d4b83a7cc0029761b3af0fa6683c88e956b326fa1f0cb8be07c",
+     "aa4257465847fc1db64ae8650e132d07464a76a968c5b165741911cf37f12d58",
+     "898cf1d2bb9acaf8f69f89612e03af1e6b7e317023c62e0d69e370abf71fb6a0",
+     "9d03bb82d8452ebcda83bf5e843cffa3eeeb30828c61a09034fa9ba73d86fd16",
+     "1481386e7e14ae131f502d3d30c51a4e21554a633b89f4e2678f946118498fad"
+    ],
+    "quotes": {
+     "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722": "법 제39조제1항에 따라 사용증명서를 청구할 수 있는 자는 계속하여 30일 이상 근무한 근로자로 하되, 청구할 수 있는 기한은 퇴직 후 3년 이내로 한다.",
+     "34387915e3c32df1103ddc47ead1306e695d58c8fa8e401cfdbe6e2490386d7e": "사용자는 근로자가 퇴직한 후라도 사용 기간, 업무 종류, 지위와 임금, 그 밖에 필요한 사항에 관한 증명서를 청구하면 사실대로 적은 증명서를 즉시 내주어야 한다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "근로기준법 시행령 제19조 (0.380)",
+    "근로기준법 제39조 (0.366)",
+    "근로기준법 제116조 (0.249)"
+   ],
+   "scoped": [
+    "근로기준법 시행령 제36조 (0.361)",
+    "근로기준법 제66조 (0.358)",
+    "근로기준법 시행령 제39조 (0.348)",
+    "근로기준법 제34조 (0.325)"
+   ],
+   "answer": "**결론** 그 회사에서 계속해서 30일 이상 근무했고 퇴직 후 3년 이내에 요청했다면, 회사는 이미 퇴사했다는 이유로 경력증명서 발급을 거절할 수 없습니다. 회사는 사용증명서(근무 기간이나 맡았던 업무 등을 증명하는 서류)에 요청한 사항만 사실대로 적어 즉시 내주어야 합니다. [1][2]\n\n**지금 할 일**\n1. 퇴직 후 3년 이내라면, 이전 회사에 근무 기간이나 맡았던 업무 등 증명서에 넣을 항목을 지정해 발급을 요청하세요. [1][2]\n\n**내 경우 달라지는 조건** 계속 근무한 기간이 30일 미만이거나 퇴직 후 3년이 지나 요청했다면, 위 발급 의무의 요건을 충족하지 않습니다. [1][2]\n\n**근거**\n- 근로기준법 시행령 제19조: “법 제39조제1항에 따라 사용증명서를 청구할 수 있는 자는 계속하여 30일 이상 근무한 근로자로 하되, 청구할 수 있는 기한은 퇴직 후 3년 이내로 한다.” [1]\n- 근로기준법 제39조 제1항: “사용자는 근로자가 퇴직한 후라도 사용 기간, 업무 종류, 지위와 임금, 그 밖에 필요한 사항에 관한 증명서를 청구하면 사실대로 적은 증명서를 즉시 내주어야 한다.” [2]\n- 근로기준법 제39조 제2항: “제1항의 증명서에는 근로자가 요구한 사항만을 적어야 한다.” [2]\n\n이 답변은 법률 자문이 아닙니다.",
+   "answer_source_ids": [
+    "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722",
+    "34387915e3c32df1103ddc47ead1306e695d58c8fa8e401cfdbe6e2490386d7e",
+    "63c19a26ab64bb3680180a0e6284152d9534f71c641feee5159947b5edd71e03",
+    "7a3ed30028a836fe06d34a10f00be794af5e4040035d0f3f738b9bf29676803f",
+    "74b8fca8756d28209207391096bde66b1d6e6652fab43ef68296b19231a423eb",
+    "29384c4a24aea81537d1578477ef87122ffcdc7e39cf72561d5a62def55177eb"
+   ],
+   "article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "근로기준법 시행령",
+      "article": "제19조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법 시행령",
+      "article": "제39조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법",
+      "article": "제39조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "근로기준법 시행령",
+      "article": "제19조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법 시행령",
+      "article": "제39조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법",
+      "article": "제39조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-035",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:2e6ac0221956c348]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.5499,
+    "distinctiveness": 0.293,
+    "agreement": 0.5,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "not_verified",
+      "checked": 10
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "검토한 자료 10건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.5875,
+     "authority": "precedent",
+     "title": "유언효력확인의소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5589,
+     "authority": "precedent",
+     "title": "유언효력확인의소",
+     "article": ""
+    },
+    {
+     "similarity": 0.5582,
+     "authority": "precedent",
+     "title": "소유권이전등기",
+     "article": ""
+    },
+    {
+     "similarity": 0.5269,
+     "authority": "administrative_rule",
+     "title": "금융투자상품 거래금지 및 재산등록내역 제출에 관한 지침",
+     "article": "제5조"
+    },
+    {
+     "similarity": 0.5182,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제1066조"
+    },
+    {
+     "similarity": 0.478,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제1100조"
+    },
+    {
+     "similarity": 0.4638,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제850조"
+    },
+    {
+     "similarity": 0.4619,
+     "authority": "statute",
+     "title": "가사소송규칙",
+     "article": "제88조"
+    },
+    {
+     "similarity": 0.453,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제1087조"
+    },
+    {
+     "similarity": 0.4347,
+     "authority": "administrative_rule",
+     "title": "국토교통부 공무원의 부동산 신규취득 제한에 관한 지침",
+     "article": "제10조"
+    }
+   ],
+   "graph_count": 6,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:812cc64becbb976b]",
+    "articles": [
+     "민법 제1066조",
+     "민법 제1060조",
+     "민법 제1065조",
+     "민법 제1073조"
+    ],
+    "laws": [
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "137eada7eb999258f25601c8e82af57fa70cda8c537fd793bd4a7096b0bd661b",
+     "039b1f5e8ccca1404c60b8506d2ad6f3040537da42e5416a657953df454ac432",
+     "67ac63b9c179c73836e8563f5818d8f55813bab29a47612eef0324243471559f",
+     "1a43f370ca60e884908f9b067b9c3909381070f40f82bded0436d16c42a1aa43",
+     "0d686a05d12d2a8527ba4b178948b40681417e41b63ba6feb31d726502e896df",
+     "1f88f5331cc40656da5a6820dc746a8f6433ee998421673e6b752ebdc04a220d",
+     "6cdf5a15b51c781665833627fc7c0390142e9bdfd79f817c7b4add91ee7299db",
+     "0f8608bde67299f476be3f59a294f2a55c402eff05843f6c95f2c1a94bd4ef24",
+     "a375e71d765f5a8e417fe23055098670481df68fe487581fc47c5681f1d10d86",
+     "05ea28d5e5fc2fba9b65b677b08010c55e7d40bb21b2a45d8eabe6fd19b0ff14"
+    ],
+    "quotes": {},
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "민법 제1066조 (0.518)",
+    "민법 제1060조 (0.437)",
+    "민법 제1073조 (0.394)",
+    "민법 제1065조 (0.311)"
+   ],
+   "scoped": [
+    "민법 제1068조 (0.450)",
+    "민법 제931조 (0.447)",
+    "민법 제1069조 (0.401)",
+    "민법 제1071조 (0.398)"
+   ],
+   "answer": null,
+   "answer_source_ids": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-016",
+   "category": "statute",
+   "question": "실업급여를 신청했는데 처음 일주일은 돈이 안 나온대요. 왜 그런가요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.2068,
+    "distinctiveness": 0.135,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "0ea22401191f69667db4c703bfd54e264586440b74d9b92d41e78a574c937a05"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5017,
+     "authority": "administrative_rule",
+     "title": "장애인고용장려금 지급기준",
+     "article": "제4조"
+    },
+    {
+     "similarity": 0.5011,
+     "authority": "statute",
+     "title": "군인연금법 시행령",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.4921,
+     "authority": "statute",
+     "title": "군인 재해보상법 시행령",
+     "article": "제14조"
+    },
+    {
+     "similarity": 0.4886,
+     "authority": "precedent",
+     "title": "연장근로임금청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4882,
+     "authority": "administrative_rule",
+     "title": "산사태현장예방단의 구성 및 운영에 관한 지침",
+     "article": "제20조"
+    },
+    {
+     "similarity": 0.485,
+     "authority": "statute",
+     "title": "공무원 재해보상법 시행령",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.4849,
+     "authority": "statute",
+     "title": "공무원연금법 시행령",
+     "article": "제31조"
+    },
+    {
+     "similarity": 0.4842,
+     "authority": "statute",
+     "title": "공무원연금법",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4818,
+     "authority": "precedent",
+     "title": "수당등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4792,
+     "authority": "precedent",
+     "title": "근로기준법위반",
+     "article": ""
+    }
+   ],
+   "graph_count": 24,
+   "interpretation": {
+    "query": "실업급여 중 구직급여를 신청한 경우 실업의 신고일부터 처음 7일간 구직급여가 지급되지 않는 대기기간의 법적 근거는 무엇인가?",
+    "articles": [
+     "고용보험법 제49조",
+     "고용보험법 제42조",
+     "고용보험법 제44조"
+    ],
+    "laws": [
+     "고용보험법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "0ea22401191f69667db4c703bfd54e264586440b74d9b92d41e78a574c937a05"
+    ],
+    "checked": [
+     "c87a550c5dc5a759666866ed719d1445898ad1f72efca8d63520a42c47f0c7a9",
+     "d61401fa021cffa64459f0bb030ff391ec84edf73ad15fc56d9ac24c386b7031",
+     "0ea22401191f69667db4c703bfd54e264586440b74d9b92d41e78a574c937a05",
+     "695b2bccc9c8e8c958adb71c7fbf4f6a0767e61cb9ad83bb9b1d63dbd44cde19",
+     "3d5bc64256ae6f8bb7e2eb8b36408ef56e5b22568cfbd2fda8f0f1759f5b9534",
+     "2312531bf3858cc685986f04b0e53ca4f12ae6915525e69e22a8250ab7a96770",
+     "a2f1bf41a8b7ff4c158c136493a49249a8d02d3a2a06d3594522d291b912d22a",
+     "675efb2871992257db1f958b5cf221cc412fcb5bfb721f6cb9fecfd9cc805168",
+     "c4d8bf117351a699ed9df4f03caed01b9ffcab1de74a1a3ae524dde2c4a2bf34",
+     "c38e17240f29a717ad823b04205f28ee9fe66f3be586306251dafa581e3c645a"
+    ],
+    "quotes": {
+     "0ea22401191f69667db4c703bfd54e264586440b74d9b92d41e78a574c937a05": "제44조에도 불구하고 제42조에 따른 실업의 신고일부터 계산하기 시작하여 7일간은 대기기간으로 보아 구직급여를 지급하지 아니한다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "고용보험법 제49조 (0.428)",
+    "고용보험법 제44조 (0.375)",
+    "고용보험법 제42조 (0.341)"
+   ],
+   "scoped": [
+    "고용보험법 제37조 (0.458)",
+    "고용보험법 제48조 (0.439)",
+    "고용보험법 제61조 (0.420)",
+    "고용보험법 제68조 (0.394)"
+   ],
+   "answer": "**결론** 처음 일주일에 돈이 나오지 않는 이유는, 법에서 실업을 신고한 날부터 7일간을 대기기간(구직급여를 지급하지 않는 기간)으로 정하기 때문입니다. 이 기간에는 실업급여 중 구직급여(실업 상태에서 다시 일자리를 찾는 사람에게 지급하는 급여)가 원칙적으로 지급되지 않습니다. [1] [4]\n\n**지금 할 일**\n1. 실업인정일(실업 상태와 재취업 노력을 확인받는 날)을 확인하세요. 직업안정기관의 장은 실업을 신고한 날부터 계산해 1주부터 4주 사이의 날을 지정합니다. 원칙적으로 그날 출석해 다시 일자리를 찾기 위해 한 일을 신고해야 합니다. [2]\n\n**내 경우 달라지는 조건**\n- 마지막으로 일을 그만둘 당시 건설일용근로자였다면, 7일을 기다리지 않고 실업을 신고한 날부터 계산해 구직급여를 지급합니다. [1]\n- 법에서 정한 두 규정에 따라 급여를 받을 자격을 인정해 달라고 신청했고, 가장 최근에 고용보험 가입 자격을 잃은 일자리의 퇴직 사유가 법에서 정한 예외에 해당한다면, 7일 대신 실업 신고일부터 4주 범위에서 대통령령으로 정한 기간 동안 지급하지 않습니다. [1]\n\n**근거**\n- 고용보험법 제49조 제1항: “제44조에도 불구하고 제42조에 따른 실업의 신고일부터 계산하기 시작하여 7일간은 대기기간으로 보아 구직급여를 지급하지 아니한다. 다만, 최종 이직 당시 건설일용근로자였던 사람에 대해서는 제42조에 따른 실업의 신고일부터 계산하여 구직급여를 지급한다.” [1]\n- 고용보험법 제49조 제2항: “제1항 본문에도 불구하고 제43조제1항 및 제43조의2제1항에 따라 수급자격의 인정신청을 한 경우로서 가장 나중에 상실한 피보험자격과 관련된 이직사유가 제43조의2제2항 단서에 해당하는 경우에는 제42조에 따른 실업의 신고일부터 계산하기 시작하여 4주의 범위에서 대통령령으로 정하는 기간을 대기기간으로 보아 구직급여를 지급하지 아니한다.” [1]\n- 고용보험법 제44조 제2항: “실업의 인정을 받으려는 수급자격자는 제42조에 따라 실업의 신고를 한 날부터 계산하기 시작하여 1주부터 4주의 범위에서 직업안정기관의 장이 지정한 날(이하 \"실업인정일\"이라 한다)에 출석하여 재취업을 위한 노력을 하였음을 신고하여야 하고, 직업안정기관의 장은 직전 실업인정일의 다음 날부터 그 실업인정일까지의 각각의 날에 대하여 실업의 인정을 한다.” [2]\n\n**확인하지 못한 부분** 별도 대기기간이 적용되는 구체적인 퇴직 사유와 그 경우의 정확한 대기기간은 제공된 근거에 나와 있지 않습니다. [1]\n\n제공된 자료에 근거한 일반 설명이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "0ea22401191f69667db4c703bfd54e264586440b74d9b92d41e78a574c937a05",
+    "2312531bf3858cc685986f04b0e53ca4f12ae6915525e69e22a8250ab7a96770",
+    "2cd385294eb7172e815d9e3f2283b6605dcd996ac2ffd74138cbfe0dfb24d0ae",
+    "c87a550c5dc5a759666866ed719d1445898ad1f72efca8d63520a42c47f0c7a9",
+    "d61401fa021cffa64459f0bb030ff391ec84edf73ad15fc56d9ac24c386b7031"
+   ],
+   "article_check": {
+    "checked": 5,
+    "mentions": [
+     {
+      "law": "고용보험법",
+      "article": "제49조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제44조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제42조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제43조",
+      "status": "mentioned"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제43조의2",
+      "status": "mentioned"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 5,
+    "mentions": [
+     {
+      "law": "고용보험법",
+      "article": "제49조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제44조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제42조",
+      "status": "source"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제43조",
+      "status": "mentioned"
+     },
+     {
+      "law": "고용보험법",
+      "article": "제43조의2",
+      "status": "mentioned"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-047",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:52047ed8f994cf43]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8096,
+   "assessment": {
+    "trust_score": 0.8096,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.9627,
+    "distinctiveness": 0.2351,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "169f5fdb86402dd97b7571369941f29113ec3d3acf4c2f63dd1f5c405056a8b1"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "scattered",
+      "documents": 9
+     }
+    ],
+    "reasons": [
+     "상위 문서 9건이 모두 다른 문서라 한 근거로 모이지 않습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.6907,
+     "authority": "precedent",
+     "title": "소송비용액확정결정에대한항고",
+     "article": ""
+    },
+    {
+     "similarity": 0.6757,
+     "authority": "precedent",
+     "title": "손해배상(기)·손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.6672,
+     "authority": "precedent",
+     "title": "손해배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.5826,
+     "authority": "statute",
+     "title": "민사소송법",
+     "article": "제111조"
+    },
+    {
+     "similarity": 0.582,
+     "authority": "administrative_rule",
+     "title": "질병관리청 소송사무 처리지침",
+     "article": "제19조"
+    },
+    {
+     "similarity": 0.5811,
+     "authority": "administrative_rule",
+     "title": "외교부 소송 등 사무 처리지침",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.5631,
+     "authority": "statute",
+     "title": "민사소송법",
+     "article": "제110조"
+    },
+    {
+     "similarity": 0.5605,
+     "authority": "statute",
+     "title": "민사소송법",
+     "article": "제212조"
+    },
+    {
+     "similarity": 0.5603,
+     "authority": "statute",
+     "title": "민사소송비용법",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.5562,
+     "authority": "statute",
+     "title": "민사소송법",
+     "article": "제109조"
+    }
+   ],
+   "graph_count": 8,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:72f9ba4b5e295318]",
+    "articles": [
+     "민사소송법 제109조",
+     "변호사보수의 소송비용 산입에 관한 규칙 제3조",
+     "민사소송법 제110조",
+     "민사소송법 제105조",
+     "부가가치세법 제38조"
+    ],
+    "laws": [
+     "민사소송법",
+     "변호사보수의 소송비용 산입에 관한 규칙",
+     "부가가치세법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "169f5fdb86402dd97b7571369941f29113ec3d3acf4c2f63dd1f5c405056a8b1"
+    ],
+    "checked": [
+     "ea99c9b036f5f6e36f0b2b55e205949059cfddf9598db2c6ec89a1d0b74b4526",
+     "85c7350ef26f8fdb9b9daff860697f899191587f408db12d7e222d5820de08b6",
+     "57fb5c3c40bcc91d3ee5bea39afaf9be121b692414210e712096eb6052abef08",
+     "5c0b6ecfaccdc23fb4479ff871e6c44bdd987835c08c2105794231bbb0d4e4c4",
+     "50291e109e04b19c48664bd30634bfb1f52504e919906011818f15e79a7a1f58",
+     "e54904a7fd12b827a99b73a804325fecedbcd6aaa0a42d7f64998375a30456b2",
+     "1d5fa14ad1d5f56707ca483bd3c4cc7111d5b360ff8b2366b355bfa56a3a9eed",
+     "169f5fdb86402dd97b7571369941f29113ec3d3acf4c2f63dd1f5c405056a8b1",
+     "33ebfdbca9c08d2ace722223eabda36bcab2a304c7b12a870b0cbeaeecfa9183",
+     "542e4ead4a21a8626ec111ac77e36c495583f06c0b3d668a45793c10600c1f10"
+    ],
+    "quotes": {
+     "169f5fdb86402dd97b7571369941f29113ec3d3acf4c2f63dd1f5c405056a8b1": "[2] 소송당사자가 약정에 따라 부가가치세를 포함하여 변호사보수를 지출하였고 그 금액이 변호사보수의 소송비용 산입에 관한 규칙에서 정한 금액 범위 안에 있는 경우, 부가가치세를 포함한 위 금액 전부가 상대방에게 상환을 구할 수 있는 소송비용에 포함되는 변호사보수에 해당하는지 여부(원칙적 적극)"
+    },
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "민사소송법 제110조 (0.563)",
+    "민사소송법 제109조 (0.556)",
+    "민사소송법 제105조 (0.508)",
+    "변호사보수의 소송비용 산입에 관한 규칙 제3조 (0.486)",
+    "부가가치세법 제38조 (0.273)"
+   ],
+   "scoped": [
+    "민사소송법 제390조 (0.554)",
+    "민사소송법 제102조 (0.533)",
+    "민사소송법 제418조 (0.511)",
+    "변호사보수의 소송비용 산입에 관한 규칙 제2조 (0.479)"
+   ],
+   "answer": "**결론** 상대방이 약정에 따라 부가가치세를 포함한 변호사 보수를 지급했고, 세금을 포함한 보수액이 각 재판 단계에서 규칙이 정한 한도 안에 있다면, 부가가치세 부분도 원칙적으로 귀하가 부담할 소송비용에 포함됩니다. 1심과 항소심의 변호사 보수는 각각 따로 계산합니다. [2][4][5]\n\n**지금 할 일**\n1. 확정된 재판에서 부담할 소송비용의 액수까지 정하지 않았다면, 상대방은 제1심 법원에 소송비용액 확정결정(부담할 소송비용의 액수를 정하는 결정)을 신청할 수 있습니다. 신청할 때에는 비용계산서, 그 등본과 비용액을 뒷받침하는 서면을 제출해야 합니다. [1]\n2. 그 결정에 불복하려면 즉시항고(결정에 대한 불복 절차)를 할 수 있습니다. 제공된 조문에는 그 기한이 나와 있지 않습니다. [1]\n\n**내 경우 달라지는 조건** 부가가치세를 포함한 보수가 해당 재판 단계의 규칙상 한도를 넘는다면, 초과분까지 귀하가 부담하는 것은 아닙니다. [2][4]\n\n**근거**\n- 민사소송법 제109조 제1항: “소송을 대리한 변호사에게 당사자가 지급하였거나 지급할 보수는 대법원규칙이 정하는 금액의 범위안에서 소송비용으로 인정한다.” [2]\n- 변호사보수의 소송비용 산입에 관한 규칙 제3조 제1항: “소송비용에 산입되는 변호사의 보수는 당사자가 보수계약에 의하여 지급한 또는 지급할 보수액(다음부터 ‘지급보수액’이라 한다)의 범위 내에서 각 심급단위로 소송목적의 값에 따라 별표의 기준에 의하여 산정한다.” [4]\n- 대법원 2022. 1. 27. 선고 2021마6871 판결: 약정에 따라 부가가치세를 포함한 변호사 보수를 지급했고 그 금액이 규칙상 한도 안에 있다면, 세금을 포함한 금액 전부가 원칙적으로 상대방에게 돌려달라고 청구할 수 있는 소송비용에 해당한다고 보았습니다. [5]\n\n**확인하지 못한 부분** 각 재판 단계에서 부가가치세를 포함한 실제 지급액이 한도 안에 드는지는 제공된 자료만으로 확인할 수 없습니다. 구체적인 한도 기준은 국가법령정보센터에서 해당 규칙의 별표를 확인하세요. [4]\n\n이 답변은 제공된 자료에 따른 안내이며, 법률 자문이 아닙니다.",
+   "answer_source_ids": [
+    "ea99c9b036f5f6e36f0b2b55e205949059cfddf9598db2c6ec89a1d0b74b4526",
+    "85c7350ef26f8fdb9b9daff860697f899191587f408db12d7e222d5820de08b6",
+    "e54904a7fd12b827a99b73a804325fecedbcd6aaa0a42d7f64998375a30456b2",
+    "a1127027df5f3f866f9eaabb02865fcbae625c07cd79a4a5cc85147f4e5eda30",
+    "169f5fdb86402dd97b7571369941f29113ec3d3acf4c2f63dd1f5c405056a8b1"
+   ],
+   "article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "민사소송법",
+      "article": "제109조",
+      "status": "source"
+     },
+     {
+      "law": "변호사보수의 소송비용 산입에 관한 규칙",
+      "article": "제3조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "민사소송법",
+      "article": "제109조",
+      "status": "source"
+     },
+     {
+      "law": "변호사보수의 소송비용 산입에 관한 규칙",
+      "article": "제3조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-036",
+   "category": "statute",
+   "question": "2년 전 길에서 모르는 사람에게 폭행을 당해 크게 다쳤는데, 가해자가 돈이 없어서 배상을 한 푼도 못 받았어요. 나라에서 주는 구조금은 언제까지 신청할 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8489,
+   "assessment": {
+    "trust_score": 0.8489,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 0.2445,
+    "distinctiveness": 1.0,
+    "agreement": 1.0,
+    "authority": 1.0,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [
+     "29dba79846630835a00c0b4dedf373d304a2e517b7098d38e77bf9a0eba5fb8f"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.5111,
+     "authority": "statute",
+     "title": "범죄피해자 보호법",
+     "article": "제25조"
+    },
+    {
+     "similarity": 0.4791,
+     "authority": "statute",
+     "title": "범죄피해자 보호법 시행령",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.4699,
+     "authority": "statute",
+     "title": "범죄피해자 보호법",
+     "article": "제22조"
+    },
+    {
+     "similarity": 0.4595,
+     "authority": "precedent",
+     "title": "절도미수",
+     "article": ""
+    },
+    {
+     "similarity": 0.4501,
+     "authority": "statute",
+     "title": "범죄피해자 보호법 시행규칙",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4499,
+     "authority": "statute",
+     "title": "수상에서의 수색ㆍ구조 등에 관한 법률",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.4471,
+     "authority": "precedent",
+     "title": "절도",
+     "article": ""
+    },
+    {
+     "similarity": 0.4402,
+     "authority": "precedent",
+     "title": "횡령",
+     "article": ""
+    },
+    {
+     "similarity": 0.4211,
+     "authority": "administrative_rule",
+     "title": "중소벤처기업부 공적심사규정",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4194,
+     "authority": "administrative_rule",
+     "title": "행정중심복합도시건설청 공익신고 처리 및 신고자 보호 등에 관한 규정",
+     "article": "제20조의3"
+    }
+   ],
+   "graph_count": 2,
+   "interpretation": {
+    "query": "2년 전 폭행으로 크게 다치고 가해자로부터 손해배상을 받지 못한 경우 범죄피해 구조금의 지급신청 기간과 그 기산점은 어떻게 되는가?",
+    "articles": [
+     "범죄피해자 보호법 제25조",
+     "범죄피해자 보호법 제16조",
+     "범죄피해자 보호법 제17조",
+     "범죄피해자 보호법 제21조"
+    ],
+    "laws": [
+     "범죄피해자 보호법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "29dba79846630835a00c0b4dedf373d304a2e517b7098d38e77bf9a0eba5fb8f"
+    ],
+    "checked": [
+     "29dba79846630835a00c0b4dedf373d304a2e517b7098d38e77bf9a0eba5fb8f",
+     "1f2b2563b39b457bea65c7481dc4179c142cf53b9005b35bbea1c10557f4249e",
+     "b00314df95a6028365b573aa87d8dbb5951829451ce228606db7383d31203871",
+     "deacc9c6a432e3674ad3db0a8438796fc2dd8392f4f4b05165e0c7599f082b25",
+     "0bc922699d82dbdbbaca70d76376cb3ebe95383486a4276edc1ff18504ab000d",
+     "e8dc9a7a0a5eaa13489bba3a6931e1b70742b88049088893c5ee27024ce55082",
+     "7d9d312f9c48021c230824d7b6296fe353dbbd9f7f51d7a6199990c21f7eda7f",
+     "2524244e05acf7d99a4e62e30ac01546c967aa8533b7c7bf9ba05a4df44aaa82",
+     "1ebad5f1415e34ef62f8eb00645714e83bdb6e269bcf2763a9c7ed67ea108f50",
+     "7cfbd70f64ee21d4c5412ebb6ffa7598e9132572c22c51d5ee6a68f887a756c7"
+    ],
+    "quotes": {
+     "29dba79846630835a00c0b4dedf373d304a2e517b7098d38e77bf9a0eba5fb8f": "제1항에 따른 신청은 해당 구조대상 범죄피해의 발생을 안 날부터 3년이 지나거나 해당 구조대상 범죄피해가 발생한 날부터 10년이 지나면 할 수 없다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "범죄피해자 보호법 제25조 (0.511)",
+    "범죄피해자 보호법 제16조 (0.431)",
+    "범죄피해자 보호법 제21조 (0.402)",
+    "범죄피해자 보호법 제17조 (0.378)"
+   ],
+   "scoped": [
+    "범죄피해자 보호법 제19조 (0.437)",
+    "범죄피해자 보호법 제20조 (0.373)",
+    "범죄피해자 보호법 제40조 (0.361)",
+    "범죄피해자 보호법 제2조 (0.246)"
+   ],
+   "answer": "**결론** 2년 전 폭행을 당한 날 피해 사실을 알았다면, 그 피해가 법에서 정한 지원 대상에 해당하는 경우 아직 구조금(국가가 범죄피해자에게 지급하는 돈)을 신청할 수 있습니다. 피해 발생을 안 날부터 3년이 지나거나 피해가 발생한 날부터 10년이 지나면 신청할 수 없으므로, 두 기한 중 먼저 오는 기한이 지나기 전에 신청해야 합니다. [1]\n\n**지금 할 일**\n1. 주소지, 거주지 또는 범죄 발생지를 관할하는 지구심의회(구조금 신청을 받는 기관)에 신청하세요. [1]\n\n**내 경우 달라지는 조건** 배상을 전혀 받지 못했으므로, 이번 폭행 피해가 법에서 정한 지원 대상에 해당한다면 배상을 받지 못했다는 지급 요건은 충족합니다. 반대로 같은 피해에 대해 배상을 받았다면, 받은 범위에서는 구조금이 지급되지 않습니다. [2][3]\n\n**근거**\n- 범죄피해자 보호법 제25조 제1항: “구조금을 받으려는 사람은 법무부령으로 정하는 바에 따라 그 주소지, 거주지 또는 범죄 발생지를 관할하는 지구심의회에 신청하여야 한다.” [1]\n- 범죄피해자 보호법 제25조 제2항: “제1항에 따른 신청은 해당 구조대상 범죄피해의 발생을 안 날부터 3년이 지나거나 해당 구조대상 범죄피해가 발생한 날부터 10년이 지나면 할 수 없다.” [1]\n- 범죄피해자 보호법 제16조 제1호: “구조피해자가 피해의 전부 또는 일부를 배상받지 못하는 경우” [2]\n- 범죄피해자 보호법 제21조 제1항: “국가는 구조피해자나 유족이 해당 구조대상 범죄피해를 원인으로 하여 손해배상을 받았으면 그 범위에서 구조금을 지급하지 아니한다.” [3]\n\n**확인하지 못한 부분** 크게 다쳤다는 사정만으로는 이번 피해가 법에서 정한 구조금 지원 대상에 해당하는지 확인할 수 없습니다. 제공된 자료에는 그 판단에 필요한 구체적인 기준이 없습니다.\n\n이 답변은 제공된 자료에 따른 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "29dba79846630835a00c0b4dedf373d304a2e517b7098d38e77bf9a0eba5fb8f",
+    "b00314df95a6028365b573aa87d8dbb5951829451ce228606db7383d31203871",
+    "deacc9c6a432e3674ad3db0a8438796fc2dd8392f4f4b05165e0c7599f082b25",
+    "0bc922699d82dbdbbaca70d76376cb3ebe95383486a4276edc1ff18504ab000d",
+    "1f2b2563b39b457bea65c7481dc4179c142cf53b9005b35bbea1c10557f4249e"
+   ],
+   "article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제25조",
+      "status": "source"
+     },
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제16조",
+      "status": "source"
+     },
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제21조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제25조",
+      "status": "source"
+     },
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제16조",
+      "status": "source"
+     },
+     {
+      "law": "범죄피해자 보호법",
+      "article": "제21조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-008",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:bcf7189ec1fbf74c]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 1.0,
+    "distinctiveness": 0.2905,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "scattered",
+      "documents": 10
+     },
+     {
+      "code": "not_verified",
+      "checked": 10
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "상위 문서 10건이 모두 다른 문서라 한 근거로 모이지 않습니다.",
+     "검토한 자료 10건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.7296,
+     "authority": "precedent",
+     "title": "배당이의의소",
+     "article": ""
+    },
+    {
+     "similarity": 0.7117,
+     "authority": "precedent",
+     "title": "배당이의",
+     "article": ""
+    },
+    {
+     "similarity": 0.7005,
+     "authority": "precedent",
+     "title": "건물명도등",
+     "article": ""
+    },
+    {
+     "similarity": 0.625,
+     "authority": "statute",
+     "title": "주택임대차보호법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.6076,
+     "authority": "statute",
+     "title": "공공주택 특별법 시행규칙",
+     "article": "제41조의2"
+    },
+    {
+     "similarity": 0.5408,
+     "authority": "statute",
+     "title": "도시재정비 촉진을 위한 특별법 시행령",
+     "article": "제36조"
+    },
+    {
+     "similarity": 0.5407,
+     "authority": "statute",
+     "title": "상가건물 임대차보호법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.5404,
+     "authority": "statute",
+     "title": "공공주택 특별법 시행령",
+     "article": "제48조"
+    },
+    {
+     "similarity": 0.5319,
+     "authority": "administrative_rule",
+     "title": "산림청 국외파견공무원 복무관리 및 경비지급 규정",
+     "article": "제24조"
+    },
+    {
+     "similarity": 0.5249,
+     "authority": "administrative_rule",
+     "title": "부도공공건설임대주택 임차인 보호를 위한 특별법 시행지침",
+     "article": "제8조"
+    }
+   ],
+   "graph_count": 27,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:797165b4b31b0c12]",
+    "articles": [
+     "주택임대차보호법 제3조",
+     "주택임대차보호법 제3조의5",
+     "주택임대차보호법 제3조의2"
+    ],
+    "laws": [
+     "주택임대차보호법"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "7e7e55006b3d174200d084f1be695dc7218e25c3dcf4c58279bc4c512be473cb",
+     "3bb8185bca1d1f0baaf24a55e82f3926ffcd0d2187658b315e5f451a0a8f7253",
+     "cf3dd990a77c117616cc65129a8c3d9cde1a11895c235d9ab768e2a2fa185658",
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3",
+     "fe109233542947c26925a993555b27ca9edfc546064b510ef97f3d6e7cf9195b",
+     "90725c24d30c6eebd75706c8af23bcf4fb14b93ef33d73e01f4742717d2deaef",
+     "80ca5acdd66b362924840fb4173228ca5c3a6bab551121845a5b322f6299194b",
+     "106789005cb89040dc561c065a72e269d07b12e47010fe409afaa60ed5e8a176",
+     "16ded4eff634b09bf0500014ec0cc272dda4af268b788d00956e990a9e946eb5",
+     "27cec9ff1411000bd9f6e7a8eeac3d67ebe1e2f8ceb32c7f2e455d133de03e29"
+    ],
+    "quotes": {},
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "주택임대차보호법 제3조 (0.625)",
+    "주택임대차보호법 제3조의5 (0.506)",
+    "주택임대차보호법 제3조의2 (0.470)"
+   ],
+   "scoped": [
+    "주택임대차보호법 제9조 (0.527)",
+    "주택임대차보호법 제3조의4 (0.525)",
+    "주택임대차보호법 제3조의3 (0.508)",
+    "주택임대차보호법 제8조 (0.474)"
+   ],
+   "answer": null,
+   "answer_source_ids": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-029",
+   "category": "statute",
+   "question": "2년 전에 산 전동킥보드 배터리가 지난달 터져서 다쳤어요. 제조사에 배상을 언제까지 청구할 수 있나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.1009,
+    "distinctiveness": 0.2635,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.3777,
+    "supporting": [
+     "e9640a165ffa9af348e8993582585541a652de1baa3496b5e7a4cf8a48fb5e26"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.4752,
+     "authority": "administrative_rule",
+     "title": "전기자동차 배터리 반납 등에 관한 고시",
+     "article": "제11조"
+    },
+    {
+     "similarity": 0.4711,
+     "authority": "statute",
+     "title": "전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법",
+     "article": "제38조의2"
+    },
+    {
+     "similarity": 0.4489,
+     "authority": "administrative_rule",
+     "title": "자동차연료ㆍ첨가제 또는 촉매제의 검사방법 및 절차 등에 관한 규정",
+     "article": "제27조"
+    },
+    {
+     "similarity": 0.4325,
+     "authority": "statute",
+     "title": "대기환경보전법 시행규칙",
+     "article": "제70조의2"
+    },
+    {
+     "similarity": 0.4196,
+     "authority": "statute",
+     "title": "금강수계 물관리 및 주민지원 등에 관한 법률 시행규칙",
+     "article": "제34조"
+    },
+    {
+     "similarity": 0.4146,
+     "authority": "statute",
+     "title": "영산강ㆍ섬진강수계 물관리 및 주민지원 등에 관한 법률 시행규칙",
+     "article": "제36조"
+    },
+    {
+     "similarity": 0.4144,
+     "authority": "statute",
+     "title": "석유광산안전규칙",
+     "article": "제181조"
+    },
+    {
+     "similarity": 0.4044,
+     "authority": "precedent",
+     "title": "가옥명도청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.3913,
+     "authority": "precedent",
+     "title": "항소기각결정에대한재항고",
+     "article": ""
+    },
+    {
+     "similarity": 0.3891,
+     "authority": "precedent",
+     "title": "택지초과소유부담금부과처분취소",
+     "article": ""
+    }
+   ],
+   "graph_count": 8,
+   "interpretation": {
+    "query": "2년 전에 구입한 전동킥보드의 배터리가 지난달 폭발해 부상을 입은 경우, 제조업자에 대한 제조물책임에 따른 손해배상청구권의 소멸시효와 권리행사기간은 언제부터 계산하며 언제 만료되는가?",
+    "articles": [
+     "제조물 책임법 제7조",
+     "제조물 책임법 제3조",
+     "민법 제766조",
+     "제조물 책임법 제8조"
+    ],
+    "laws": [
+     "제조물 책임법",
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "e9640a165ffa9af348e8993582585541a652de1baa3496b5e7a4cf8a48fb5e26"
+    ],
+    "checked": [
+     "ff3a9b9ed3fd2194502570dcec49803536a123d181478b417e5957e6ff7b16da",
+     "bd5dbb5c1137962a393e4c9bcb8809d52bc551e2d41f21f017c48831ade50170",
+     "d1f4e4e25887e6d984b331ef0ed0553784a19164f63bf2d9d62fdc39ef66ba62",
+     "e9640a165ffa9af348e8993582585541a652de1baa3496b5e7a4cf8a48fb5e26",
+     "12862b08281f33e68b9294323ef5f2a3cebebeabb9f0bd1de2afd80be6ea6f6d",
+     "43472de9346b61212b178d733dbb9fd3b869f4290c310449b4e09253abb5098f",
+     "8f8b4d7d672019e5cf6c4302b93703ebc462476899ccc9bb646cb3d0e143280e",
+     "1609baec46699a8f267d5d97d7e26da17045301fa54bf5be78b953194a1b0e2f",
+     "6485ef54b9815388d8d93720f03bea640f839de091b57dcc6787575b8adeaefc",
+     "814aa8cda3ab65b6bf5c5dd9b4a20c2697d07441c0e453eed690cd6e8cb74524"
+    ],
+    "quotes": {
+     "e9640a165ffa9af348e8993582585541a652de1baa3496b5e7a4cf8a48fb5e26": "**①** 이 법에 따른 손해배상의 청구권은 피해자 또는 그 법정대리인이 다음 각 호의 사항을 모두 알게 된 날부터 3년간 행사하지 아니하면 시효의 완성으로 소멸한다. 1\\. 손해 2\\. 제3조에 따라 손해배상책임을 지는 자 **②** 이 법에 따른 손해배상의 청구권은 제조업자가 손해를 발생시킨 제조물을 공급한 날부터 10년 이내에 행사하여야 한다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "제조물 책임법 제7조 (0.264)",
+    "제조물 책임법 제3조 (0.236)",
+    "민법 제766조 (0.227)",
+    "제조물 책임법 제8조 (0.151)"
+   ],
+   "scoped": [
+    "민법 제250조 (0.357)",
+    "민법 제671조 (0.351)",
+    "민법 제287조 (0.295)",
+    "민법 제670조 (0.259)"
+   ],
+   "answer": "**결론** 배터리 결함으로 다쳤고 지난달에 다친 사실과 배상 책임이 있는 제조사를 모두 알았다면, 두 가지를 모두 알게 된 날부터 3년 안에 배상을 청구해야 합니다. 다만 제조사가 사고를 일으킨 제품을 공급한 날부터 10년이 되는 기한이 더 먼저라면 그 기한 안에 청구해야 합니다. 2년 전 구매일이 아니라 제조사의 공급일이 10년의 기준입니다. [1][2]\n\n**내 경우 달라지는 조건** 지난달에 다친 사실은 알았지만 배상 책임이 있는 제조사를 나중에 알았다면, 3년은 두 가지를 모두 알게 된 날부터 계산합니다. 건강을 해치는 물질이 몸에 쌓여 생긴 손해이거나 일정한 잠복기간이 지난 뒤에 증상이 나타난 손해라면, 10년은 공급일이 아니라 손해가 발생한 날부터 계산합니다. [1]\n\n**근거**\n- 제조물 책임법 제7조 제1항 제1호·제2호: “이 법에 따른 손해배상의 청구권은 피해자 또는 그 법정대리인이 다음 각 호의 사항을 모두 알게 된 날부터 3년간 행사하지 아니하면 시효의 완성으로 소멸한다.”  \n  “1. 손해”  \n  “2. 제3조에 따라 손해배상책임을 지는 자” [1]\n- 제조물 책임법 제7조 제2항: “이 법에 따른 손해배상의 청구권은 제조업자가 손해를 발생시킨 제조물을 공급한 날부터 10년 이내에 행사하여야 한다. 다만, 신체에 누적되어 사람의 건강을 해치는 물질에 의하여 발생한 손해 또는 일정한 잠복기간(潛伏期間)이 지난 후에 증상이 나타나는 손해에 대하여는 그 손해가 발생한 날부터 기산(起算)한다.” [1]\n- 제조물 책임법 제3조 제1항: “제조업자는 제조물의 결함으로 생명ㆍ신체 또는 재산에 손해(그 제조물에 대하여만 발생한 손해는 제외한다)를 입은 자에게 그 손해를 배상하여야 한다.” [2]\n\n**확인하지 못한 부분** 배상 책임이 있는 제조사를 정확히 언제 알았는지와 제조사가 사고를 일으킨 제품을 언제 공급했는지가 확인되지 않아, 정확한 청구 마감일은 특정할 수 없습니다.\n\n제공된 자료에 따른 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "e9640a165ffa9af348e8993582585541a652de1baa3496b5e7a4cf8a48fb5e26",
+    "43472de9346b61212b178d733dbb9fd3b869f4290c310449b4e09253abb5098f",
+    "7dd913b49179f08789008628427d72fbbc8fd7cafa07ea43921737b90da2f4d6",
+    "f7726be7e34b311cf2900554972dd492621d8d9148ddbfb8659ebbce8eac027d",
+    "ff3a9b9ed3fd2194502570dcec49803536a123d181478b417e5957e6ff7b16da"
+   ],
+   "article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "제조물 책임법",
+      "article": "제7조",
+      "status": "source"
+     },
+     {
+      "law": "제조물 책임법",
+      "article": "제3조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "제조물 책임법",
+      "article": "제7조",
+      "status": "source"
+     },
+     {
+      "law": "제조물 책임법",
+      "article": "제3조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-005",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:53da0ef98e599496]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.3,
+   "assessment": {
+    "trust_score": 0.3,
+    "threshold": 0.45,
+    "label": "insufficient",
+    "relevance": 0.8337,
+    "distinctiveness": 0.0654,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 1.0,
+    "supporting": [],
+    "confirmed_article": false,
+    "reason_codes": [
+     {
+      "code": "scattered",
+      "documents": 11
+     },
+     {
+      "code": "not_verified",
+      "checked": 10
+     },
+     {
+      "code": "below_threshold",
+      "score": 0.3,
+      "threshold": 0.45
+     }
+    ],
+    "reasons": [
+     "상위 문서 11건이 모두 다른 문서라 한 근거로 모이지 않습니다.",
+     "검토한 자료 10건 중 질문에 직접 답하는 것이 없습니다.",
+     "통합 신뢰도 0.30가 기준값 0.45보다 낮습니다."
+    ]
+   },
+   "vector": [
+    {
+     "similarity": 0.6584,
+     "authority": "precedent",
+     "title": "임대차보증금반환[주택 임차인의 점유 상실 후 마쳐진 임차권등기의 대항력이 문제된 사건]",
+     "article": ""
+    },
+    {
+     "similarity": 0.655,
+     "authority": "precedent",
+     "title": "임대차보증금",
+     "article": ""
+    },
+    {
+     "similarity": 0.6519,
+     "authority": "precedent",
+     "title": "배당이의",
+     "article": ""
+    },
+    {
+     "similarity": 0.5055,
+     "authority": "statute",
+     "title": "주택임대차보호법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4756,
+     "authority": "statute",
+     "title": "상가건물 임대차보호법",
+     "article": "제3조"
+    },
+    {
+     "similarity": 0.4514,
+     "authority": "statute",
+     "title": "민사집행법",
+     "article": "제136조"
+    },
+    {
+     "similarity": 0.4383,
+     "authority": "administrative_rule",
+     "title": "(경찰청) 범죄수사규칙",
+     "article": "제59조"
+    },
+    {
+     "similarity": 0.4371,
+     "authority": "statute",
+     "title": "공공주택 특별법 시행규칙",
+     "article": "제41조의2"
+    },
+    {
+     "similarity": 0.4292,
+     "authority": "statute",
+     "title": "민법",
+     "article": "제188조"
+    },
+    {
+     "similarity": 0.4285,
+     "authority": "administrative_rule",
+     "title": "부도공공건설임대주택 임차인 보호를 위한 특별법 시행지침",
+     "article": "제10조"
+    }
+   ],
+   "graph_count": 30,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:30835fb3c436e11e]",
+    "articles": [
+     "주택임대차보호법 제3조",
+     "주민등록법 제20조",
+     "주민등록법 제21조",
+     "주택임대차보호법 제3조의5",
+     "민사집행법 제135조"
+    ],
+    "laws": [
+     "주택임대차보호법",
+     "주민등록법",
+     "민사집행법"
+    ]
+   },
+   "verification": {
+    "supporting": [],
+    "checked": [
+     "7e7e55006b3d174200d084f1be695dc7218e25c3dcf4c58279bc4c512be473cb",
+     "3bb8185bca1d1f0baaf24a55e82f3926ffcd0d2187658b315e5f451a0a8f7253",
+     "3bbcd9df58896b5cc922a33873befb95c0b26966e33bafc3f54426a31f70cc00",
+     "7ba0e98c5f47badb49e81aca9e2b0fa4bd9ef021092b2b51ca21087bd1d5abf3",
+     "fe109233542947c26925a993555b27ca9edfc546064b510ef97f3d6e7cf9195b",
+     "55134d1fe41f987df1eddd6769c70a0314f92dd5b3e8f8be915e5080a42ac731",
+     "61626ec1842b83406216a4d8d6a3379b0f0120297bd271643cf11b53873e1ea5",
+     "131caffd94f0d7ddd12b915cd96a6239f6b681f03536e15e34d8c196666059ea",
+     "80ca5acdd66b362924840fb4173228ca5c3a6bab551121845a5b322f6299194b",
+     "4842ed1cabd5df7aabed1af65abacd99770a8a1f38160f28afcfb7343392b882"
+    ],
+    "quotes": {},
+    "failed": false
+   },
+   "verified_found": false,
+   "guessed": [
+    "주택임대차보호법 제3조 (0.506)",
+    "주민등록법 제21조 (0.379)",
+    "주택임대차보호법 제3조의5 (0.360)",
+    "주민등록법 제20조 (0.320)",
+    "민사집행법 제135조 (0.284)"
+   ],
+   "scoped": [
+    "주택임대차보호법 제9조 (0.384)",
+    "주택임대차보호법 제3조의3 (0.364)",
+    "주택임대차보호법 제6조의3 (0.323)",
+    "주택임대차보호법 제13조 (0.280)"
+   ],
+   "answer": null,
+   "answer_source_ids": null,
+   "article_check": null,
+   "first_article_check": null,
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-021",
+   "category": "statute",
+   "question": "인터넷으로 산 운동화가 마음에 안 들어서 반품했어요. 반품 택배비는 누가 내고, 환불은 언제 받나요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.0,
+    "distinctiveness": 0.0109,
+    "agreement": 0.0,
+    "authority": 0.6,
+    "exact_match": false,
+    "guessed": 0.0421,
+    "supporting": [
+     "46f60b8cb7e580f169a36bfc57ac34886218d5984c4441544d8b57ac1e264fbb"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.4414,
+     "authority": "administrative_rule",
+     "title": "국립식량과학원 정보공개운영 규정",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.4403,
+     "authority": "administrative_rule",
+     "title": "농촌진흥청 정보공개운영 규정",
+     "article": "제17조"
+    },
+    {
+     "similarity": 0.438,
+     "authority": "precedent",
+     "title": "개인택시사업면허취소처분취소",
+     "article": ""
+    },
+    {
+     "similarity": 0.4223,
+     "authority": "precedent",
+     "title": "손해배상(자)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4127,
+     "authority": "precedent",
+     "title": "손해배상(자)",
+     "article": ""
+    },
+    {
+     "similarity": 0.4086,
+     "authority": "statute",
+     "title": "건설산업기본법 시행규칙",
+     "article": "제27조의5"
+    },
+    {
+     "similarity": 0.4081,
+     "authority": "statute",
+     "title": "항공사업법 시행규칙",
+     "article": "제23조의2"
+    },
+    {
+     "similarity": 0.4079,
+     "authority": "statute",
+     "title": "모자보건법",
+     "article": "제15조의16"
+    },
+    {
+     "similarity": 0.3981,
+     "authority": "statute",
+     "title": "전자정부법",
+     "article": "제13조"
+    },
+    {
+     "similarity": 0.3896,
+     "authority": "statute",
+     "title": "철도산업발전기본법시행령",
+     "article": "제41조"
+    }
+   ],
+   "graph_count": 12,
+   "interpretation": {
+    "query": "통신판매로 구매한 운동화를 단순 변심으로 반품한 경우, 청약철회등의 효과에 따라 재화의 반환에 필요한 비용은 누가 부담하며 대금 환급 기한은 언제인가?",
+    "articles": [
+     "전자상거래 등에서의 소비자보호에 관한 법률 제18조",
+     "전자상거래 등에서의 소비자보호에 관한 법률 제17조",
+     "전자상거래 등에서의 소비자보호에 관한 법률 시행령 제21조"
+    ],
+    "laws": [
+     "전자상거래 등에서의 소비자보호에 관한 법률",
+     "전자상거래 등에서의 소비자보호에 관한 법률 시행령"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "46f60b8cb7e580f169a36bfc57ac34886218d5984c4441544d8b57ac1e264fbb"
+    ],
+    "checked": [
+     "d02e70ed30bb4a59da014fd3062557e802356971dd673275851ce075f8fec0e7",
+     "a138fbd3034a896bc2ecc64fa425d066c2ba1a82b6259dad74ace716713a653c",
+     "46f60b8cb7e580f169a36bfc57ac34886218d5984c4441544d8b57ac1e264fbb",
+     "0ed08c882cd4b3e91d0388fbaa861c36a24dbb2a55abcf79681246dcf0ad84af",
+     "667b520ce427be382ec8149791d07053fb5ab6287a60afece48e681f1d1c4b28",
+     "1beffeff4c757429d6e8d695f1fd30289736020a61ca8e47e8d85740abf05d4b",
+     "802108e980d48fc8bed19ff31dee38cc66ca5827dd88db2b82ae2f24fdf1abab",
+     "de360dfede69976d1461ae117fdac4444fb6aed1929462b9c033aabba8869553",
+     "07cd554a3c680e427b1bc5fe001518898c0926dba4c888833ded160b7068e0b8",
+     "363a115b0a504f344e70708deb42038001708edc65eb917bacd7ff573f1c8556"
+    ],
+    "quotes": {
+     "46f60b8cb7e580f169a36bfc57ac34886218d5984c4441544d8b57ac1e264fbb": "통신판매업자(소비자로부터 재화등의 대금을 받은 자 또는 소비자와 통신판매에 관한 계약을 체결한 자를 포함한다. 이하 제2항부터 제10항까지의 규정에서 같다)는 다음 각 호의 어느 하나에 해당하는 날부터 3영업일 이내에 이미 지급받은 재화등의 대금을 환급하여야 한다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "전자상거래 등에서의 소비자보호에 관한 법률 제18조 (0.291)",
+    "전자상거래 등에서의 소비자보호에 관한 법률 제17조 (0.234)",
+    "전자상거래 등에서의 소비자보호에 관한 법률 시행령 제21조 (0.223)"
+   ],
+   "scoped": [
+    "전자상거래 등에서의 소비자보호에 관한 법률 제22조 (0.306)",
+    "전자상거래 등에서의 소비자보호에 관한 법률 제13조 (0.295)",
+    "전자상거래 등에서의 소비자보호에 관한 법률 제19조 (0.290)",
+    "전자상거래 등에서의 소비자보호에 관한 법률 제14조 (0.214)"
+   ],
+   "answer": "**결론** 운동화가 단순히 마음에 들지 않아 청약철회(구매를 취소하는 것)를 한 경우라면, 반품 택배비는 본인이 냅니다. 판매자는 반품을 **보낸 날이 아니라 돌려받은 날부터 3영업일 이내**에 운동화 값을 환불해야 합니다. [1]\n\n**지금 할 일**\n1. 구매할 때 받은 계약 안내에서 반품비와 환불 절차를 확인하세요. 제공된 근거에는 구체적인 택배비 금액이 나와 있지 않습니다. [5]\n2. 판매자가 운동화를 받은 날을 확인하세요. 그날부터 3영업일 이내에 환불하지 않았다면, 판매자에게 운동화 값과 지연배상금(환불이 늦어진 기간에 대한 이자)을 요청할 수 있습니다. [1]\n\n**내 경우 달라지는 조건** 단순히 마음에 들지 않은 것이 아니라 운동화가 표시·광고나 계약 내용과 달라 반품한 경우라면, 반품 택배비는 판매자가 냅니다. 신용카드로 결제했다면 판매자는 지체 없이 카드사에 청구 정지나 취소를 요청해야 합니다. 판매자가 카드사에서 이미 대금을 받았다면 지체 없이 카드사에 돌려주고 소비자에게 알려야 하며, 카드사는 지체 없이 환불하거나 환불에 필요한 조치를 해야 합니다. [1][2]\n\n**근거**\n- 전자상거래 등에서의 소비자보호에 관한 법률 제18조 제9항: “제17조제1항에 따른 청약철회등의 경우 공급받은 재화등의 반환에 필요한 비용은 소비자가 부담하며, 통신판매업자는 소비자에게 청약철회등을 이유로 위약금이나 손해배상을 청구할 수 없다.” [1]\n- 같은 법 제18조 제2항 및 같은 항 제1호: “통신판매업자(소비자로부터 재화등의 대금을 받은 자 또는 소비자와 통신판매에 관한 계약을 체결한 자를 포함한다. 이하 제2항부터 제10항까지의 규정에서 같다)는 다음 각 호의 어느 하나에 해당하는 날부터 3영업일 이내에 이미 지급받은 재화등의 대금을 환급하여야 한다.” 제1호는 “통신판매업자가 재화를 공급한 경우에는 제1항 본문에 따라 재화를 반환받은 날”입니다. [1]\n- 같은 법 제18조 제10항: “제17조제3항에 따른 청약철회등의 경우 재화등의 반환에 필요한 비용은 통신판매업자가 부담한다.” [1]\n\n**확인하지 못한 부분** 판매자가 운동화를 실제로 받은 날은 확인되지 않아, 구체적인 환불 기한은 특정할 수 없습니다.\n\n이 답변은 제공된 자료에 근거한 안내이며, 법률 자문이 아닙니다.",
+   "answer_source_ids": [
+    "46f60b8cb7e580f169a36bfc57ac34886218d5984c4441544d8b57ac1e264fbb",
+    "667b520ce427be382ec8149791d07053fb5ab6287a60afece48e681f1d1c4b28",
+    "1beffeff4c757429d6e8d695f1fd30289736020a61ca8e47e8d85740abf05d4b",
+    "d02e70ed30bb4a59da014fd3062557e802356971dd673275851ce075f8fec0e7",
+    "a138fbd3034a896bc2ecc64fa425d066c2ba1a82b6259dad74ace716713a653c"
+   ],
+   "article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+      "article": "제18조",
+      "status": "source"
+     },
+     {
+      "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+      "article": "제17조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 2,
+    "mentions": [
+     {
+      "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+      "article": "제18조",
+      "status": "source"
+     },
+     {
+      "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+      "article": "제17조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-032",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:b2ee0bbb2915ed0f]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.6397,
+    "distinctiveness": 0.4747,
+    "agreement": 0.5,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.3425,
+    "supporting": [
+     "b61260386632ca0d34ce38f92d92f1e07f1593e38b33e718714a27315e6f7872",
+     "542756d7be6417b2f5d396a0bbf51b999b63539b04456ecce7205fc182b37774"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.6099,
+     "authority": "precedent",
+     "title": "손해 배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.586,
+     "authority": "precedent",
+     "title": "손해 배상(기)",
+     "article": ""
+    },
+    {
+     "similarity": 0.5624,
+     "authority": "precedent",
+     "title": "대여금등",
+     "article": ""
+    },
+    {
+     "similarity": 0.4577,
+     "authority": "administrative_rule",
+     "title": "국립부곡병원 안전보건관리규정",
+     "article": "제42조"
+    },
+    {
+     "similarity": 0.4562,
+     "authority": "administrative_rule",
+     "title": "국립공주병원 안전보건관리규정",
+     "article": "제39조"
+    },
+    {
+     "similarity": 0.4417,
+     "authority": "statute",
+     "title": "구강보건법 시행령",
+     "article": "제18조"
+    },
+    {
+     "similarity": 0.437,
+     "authority": "statute",
+     "title": "병역법 시행령",
+     "article": "제160조"
+    },
+    {
+     "similarity": 0.4297,
+     "authority": "statute",
+     "title": "희귀질환관리법 시행규칙",
+     "article": "제9조"
+    },
+    {
+     "similarity": 0.4268,
+     "authority": "statute",
+     "title": "후천성면역결핍증 예방법",
+     "article": "제21조"
+    },
+    {
+     "similarity": 0.4217,
+     "authority": "statute",
+     "title": "병역법",
+     "article": "제81조의2"
+    }
+   ],
+   "graph_count": 10,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:3bb6596decd22d35]",
+    "articles": [
+     "민법 제750조",
+     "민법 제756조",
+     "민법 제751조",
+     "개인정보 보호법 제39조",
+     "개인정보 보호법 제15조"
+    ],
+    "laws": [
+     "민법",
+     "개인정보 보호법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "b61260386632ca0d34ce38f92d92f1e07f1593e38b33e718714a27315e6f7872",
+     "542756d7be6417b2f5d396a0bbf51b999b63539b04456ecce7205fc182b37774"
+    ],
+    "checked": [
+     "f5c3658fd5dfc57378d668e50624db7eed7eefd6a99cb11ad34f8b4d84fb8534",
+     "5be45b940a02b210fc3560f409f847c22922136ad935e4085d6f6703d6178358",
+     "ae329ef6355e6cb3a5f70a7690326cac6d0ab7f4f8debc66b0a3c476f4f51265",
+     "2781cd2d54fe0f0127e8498055887e7e8ce81b650f3eb9331bddac0b9471f06c",
+     "1b834d44d944c92b70bd9f16842beaed5553172a461597f5923869415c972cc0",
+     "b61260386632ca0d34ce38f92d92f1e07f1593e38b33e718714a27315e6f7872",
+     "b93a38811696a6f51b37f3561113450938c4f9a72fbd10f7d45689fb1b7488b4",
+     "f5e8dea41d4d173e2508b5996afd2d634606e6982a2c881433756e92ec76134d",
+     "b4cbd9b32fe889a5346b18f9d630ed51e28073483fbb4a572a4ac7d337594145",
+     "542756d7be6417b2f5d396a0bbf51b999b63539b04456ecce7205fc182b37774"
+    ],
+    "quotes": {
+     "b61260386632ca0d34ce38f92d92f1e07f1593e38b33e718714a27315e6f7872": "타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제삼자에게 가한 손해를 배상할 책임이 있다. 그러나 사용자가 피용자의 선임 및 그 사무감독에 상당한 주의를 한 때 또는 상당한 주의를 하여도 손해가 있을 경우에는 그러하지 아니하다.",
+     "542756d7be6417b2f5d396a0bbf51b999b63539b04456ecce7205fc182b37774": "의사 甲이 운영하는 성형외과에 상담실장으로 근무하던 乙이 병원 홍보 목적으로 위 병원에서 코를 높이는 수술을 받았던 丙의 동의 없이 인터넷 카페에 丙의 사진과 게시글을 올린 사안에서, 乙이 丙의 동의 없이 자신이 丙인 것처럼 丙의 성형 전 외모에 관하여 사회적 가치 내지 평가가 침해될 가능성이 있는 내용의 글을 게시하고, 사회통념상 丙임을 알아볼 수 있을 정도의 성형 전후 얼굴 사진을 수많은 사람이 접속할 수 있는 인터넷 카페에 게시함으로써 丙의 명예와 초상권을 침해하는 불법행위를 하였고 이로 인하여 丙이 상당한 정신적 고통을 입었으므로, 乙은 금전적으로나마 이를 위자할 의무가 있고, 甲도 乙의 사용자로서 乙이 사무집행에 관하여 丙에게 가한 손해를 배상할 책임이 있다고 한 사례."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "개인정보 보호법 제39조 (0.337)",
+    "민법 제756조 (0.281)",
+    "민법 제751조 (0.273)",
+    "개인정보 보호법 제15조 (0.258)",
+    "민법 제750조 (0.224)"
+   ],
+   "scoped": [
+    "민법 제806조 (0.351)",
+    "민법 제392조 (0.332)",
+    "민법 제740조 (0.329)",
+    "민법 제390조 (0.314)"
+   ],
+   "answer": "**결론** 을이 병원 홍보를 위해 동의 없이 공개 인터넷 카페에 본인인 것처럼 글을 쓰고, 본인을 알아볼 수 있는 사진을 올려 명예나 초상권(자신의 얼굴 사진이 함부로 공개되지 않을 권리)을 침해했다면, 을에게 손해배상(입은 피해에 대한 금전 보상)을 청구할 수 있습니다. 게시가 을의 병원 업무와 관련된 것이라면 병원 운영자 갑에게도 청구할 수 있습니다. [2][3][5][6]\n\n**내 경우 달라지는 조건** 갑이 을을 채용하고 업무를 감독하는 데 상당한 주의를 기울였거나, 그렇게 주의를 기울였어도 손해가 발생했을 경우라면 갑은 사용자로서 배상책임을 지지 않습니다. [2]\n\n**근거**\n- 민법 제750조: “고의 또는 과실로 인한 위법행위로 타인에게 손해를 가한 자는 그 손해를 배상할 책임이 있다.” [5]\n- 민법 제751조 제1항: “타인의 신체, 자유 또는 명예를 해하거나 기타 정신상고통을 가한 자는 재산 이외의 손해에 대하여도 배상할 책임이 있다.” [3]\n- 민법 제756조 제1항: “타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제삼자에게 가한 손해를 배상할 책임이 있다. 그러나 사용자가 피용자의 선임 및 그 사무감독에 상당한 주의를 한 때 또는 상당한 주의를 하여도 손해가 있을 경우에는 그러하지 아니하다.” [2]\n- 서울중앙지방법원 2012. 2. 27. 선고 2011가단247776 판결: 상담실장이 병원 홍보를 위해 환자를 사칭해 환자의 사회적 평가를 해칠 수 있는 글과 환자를 알아볼 수 있는 성형 전후 사진을 다수가 접속할 수 있는 인터넷 카페에 올린 사안에서, 법원은 상담실장이 환자의 명예와 초상권을 침해해 정신적 고통을 일으켰으므로 이를 배상해야 하고, 병원 운영자도 그 업무와 관련해 발생한 손해를 배상해야 한다고 판단했습니다. [6]\n\n**확인하지 못한 부분** 실제 사진으로 본인을 알아볼 수 있었는지, 게시글에 본인의 사회적 평가를 해칠 수 있는 내용이 있었는지는 질문만으로 확인되지 않습니다. [6]\n\n제공된 자료에 근거한 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "5be45b940a02b210fc3560f409f847c22922136ad935e4085d6f6703d6178358",
+    "b61260386632ca0d34ce38f92d92f1e07f1593e38b33e718714a27315e6f7872",
+    "a525e41d0193aa03c6c37032e5d6dc296c744ec71983fe32ca692bc9f1edb1f0",
+    "dda153467a0f3f958ead1dfd1892c1255c0cb99751f09a06ba1cff777902e726",
+    "e7a3b8856b0a2b69ea42538dd61aa1bc2a95b1f7ee053e388ce914212916ba8c",
+    "542756d7be6417b2f5d396a0bbf51b999b63539b04456ecce7205fc182b37774"
+   ],
+   "article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제750조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제751조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제756조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 3,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제750조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제751조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제756조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-AI-001",
+   "category": "statute",
+   "question": "공장에 일감이 없다고 사장님이 2주 동안 나오지 말고 쉬래요. 쉬는 동안에는 월급을 못 받는 건가요?",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.6,
+   "assessment": {
+    "trust_score": 0.6,
+    "threshold": 0.45,
+    "label": "moderate",
+    "relevance": 0.0943,
+    "distinctiveness": 0.0967,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.6302,
+    "supporting": [
+     "514ede8d65eb3f2475a2049136c7de5b037b768be1bfc4f3bd3028bcbeada26b"
+    ],
+    "confirmed_article": true,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.4736,
+     "authority": "precedent",
+     "title": "법인세부과처분등취소청구사건",
+     "article": ""
+    },
+    {
+     "similarity": 0.4689,
+     "authority": "administrative_rule",
+     "title": "국유증권 관리·처분 기준",
+     "article": "제23조"
+    },
+    {
+     "similarity": 0.4687,
+     "authority": "precedent",
+     "title": "퇴직금",
+     "article": ""
+    },
+    {
+     "similarity": 0.4639,
+     "authority": "precedent",
+     "title": "퇴직금",
+     "article": ""
+    },
+    {
+     "similarity": 0.4554,
+     "authority": "administrative_rule",
+     "title": "철도특별사법경찰관 근무시간 등에 관한 규정",
+     "article": "제4조의2"
+    },
+    {
+     "similarity": 0.4515,
+     "authority": "statute",
+     "title": "별정우체국법",
+     "article": "제33조의2"
+    },
+    {
+     "similarity": 0.4465,
+     "authority": "statute",
+     "title": "공증인 수수료 규칙",
+     "article": "제29조"
+    },
+    {
+     "similarity": 0.4365,
+     "authority": "statute",
+     "title": "재외공관 공증법 시행령",
+     "article": "제12조"
+    },
+    {
+     "similarity": 0.435,
+     "authority": "statute",
+     "title": "사립학교교직원 연금법",
+     "article": "제48조의3"
+    },
+    {
+     "similarity": 0.4349,
+     "authority": "statute",
+     "title": "국민건강증진법 시행령",
+     "article": "제27조의5"
+    }
+   ],
+   "graph_count": 17,
+   "interpretation": {
+    "query": "공장에 일감이 없어 사용자가 근로자에게 2주간 출근하지 말라고 한 경우, 사용자 귀책사유로 인한 휴업에 해당하여 그 기간의 임금 또는 휴업수당을 받을 수 있는가?",
+    "articles": [
+     "근로기준법 제46조",
+     "근로기준법 제2조",
+     "근로기준법 시행령 제26조",
+     "민법 제538조"
+    ],
+    "laws": [
+     "근로기준법",
+     "근로기준법 시행령",
+     "민법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "514ede8d65eb3f2475a2049136c7de5b037b768be1bfc4f3bd3028bcbeada26b"
+    ],
+    "checked": [
+     "d13f2a6875413557d97df9e59356505c6c8d45f3f0e71217004a177eaca572c7",
+     "24acc8937c808033b970fabd57afe89947b7826d4c62e67623f86d5f182743b2",
+     "514ede8d65eb3f2475a2049136c7de5b037b768be1bfc4f3bd3028bcbeada26b",
+     "9cfcd089a1ebcda77e99f65ff987f5076f01db887ba07de42a1a58a06c16a693",
+     "58e491271779d5e1f0ccdfb05a89f057b89e5a7a41f3ab70fdc9e5eec5d16722",
+     "9a933aa2db1619cc21171c5d297d477d2ac0972d37ff5db4c5438acbb14faf6a",
+     "77beae0bd2efef8071b65b584099186e3cbf8b0fabe08d90fd086d1bce0ffd39",
+     "64b05dfa7309c532bc812ed1ccea8e736bc57bdb63383f21c25882346882f99d",
+     "fc9cfd64a0e16d7b4837aa4a226303be9e8fa7f31762ae878c403d9c89d1d5ed",
+     "5ff64c69f24ae76fad645761e59a76e72471c5bfc781bfb350cc1cd420f33ef9"
+    ],
+    "quotes": {
+     "514ede8d65eb3f2475a2049136c7de5b037b768be1bfc4f3bd3028bcbeada26b": "사용자의 귀책사유로 휴업하는 경우에 사용자는 휴업기간 동안 그 근로자에게 평균임금의 100분의 70 이상의 수당을 지급하여야 한다. 다만, 평균임금의 100분의 70에 해당하는 금액이 통상임금을 초과하는 경우에는 통상임금을 휴업수당으로 지급할 수 있다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "근로기준법 제46조 (0.353)",
+    "근로기준법 시행령 제26조 (0.335)",
+    "근로기준법 제2조 (0.301)",
+    "민법 제538조 (0.252)"
+   ],
+   "scoped": [
+    "근로기준법 시행령 제2조 (0.395)",
+    "근로기준법 제60조 (0.369)",
+    "근로기준법 시행령 제19조 (0.320)",
+    "근로기준법 제56조 (0.316)"
+   ],
+   "answer": "**결론** 일감이 없어 사장님이 나오지 말라고 한 것이 회사 사정으로 일을 쉬게 한 경우라면, 쉬는 동안 아무 돈도 못 받는 것은 아닙니다. 월급 전액이 자동으로 보장되는 것은 아니지만, 회사는 원칙적으로 평균임금(쉬기 전 임금을 기준으로 계산한 하루 평균 금액)의 70% 이상을 휴업수당(회사 사정으로 일하지 못한 기간에 받는 수당)으로 지급해야 합니다. [1][3]\n\n**내 경우 달라지는 조건**\n- 평균임금의 70%가 통상임금보다 높으면, 회사는 통상임금을 휴업수당으로 지급할 수 있습니다. 부득이한 사유로 사업을 계속할 수 없어 노동위원회의 승인을 받았다면, 법에서 정한 기준보다 적은 휴업수당을 지급할 수 있습니다. [1]\n- 쉬는 동안 임금의 일부를 이미 받았다면, 원칙적으로 평균임금에서 받은 임금을 뺀 금액의 70% 이상을 휴업수당으로 받습니다. 통상임금을 기준으로 지급하는 경우에는 통상임금에서 이미 받은 임금을 뺀 금액을 받습니다. [2]\n- 회사의 책임 있는 사유로 근로계약에 따른 일을 하는 것이 불가능해진 경우라면, 휴업수당과 별개로 근로계약에서 정한 임금을 청구할 수 있습니다. [4]\n\n**근거**\n- 근로기준법 제46조 제1항: “사용자의 귀책사유로 휴업하는 경우에 사용자는 휴업기간 동안 그 근로자에게 평균임금의 100분의 70 이상의 수당을 지급하여야 한다. 다만, 평균임금의 100분의 70에 해당하는 금액이 통상임금을 초과하는 경우에는 통상임금을 휴업수당으로 지급할 수 있다.” [1]\n- 근로기준법 제46조 제2항: “제1항에도 불구하고 부득이한 사유로 사업을 계속하는 것이 불가능하여 노동위원회의 승인을 받은 경우에는 제1항의 기준에 못 미치는 휴업수당을 지급할 수 있다.” [1]\n- 근로기준법 시행령 제26조: “사용자의 귀책사유로 휴업한 기간 중에 근로자가 임금의 일부를 지급받은 경우에는 사용자는 법 제46조제1항 본문에 따라 그 근로자에게 평균임금에서 그 지급받은 임금을 뺀 금액을 계산하여 그 금액의 100분의 70 이상에 해당하는 수당을 지급하여야 한다. 다만, 법 제46조제1항 단서에 따라 통상임금을 휴업수당으로 지급하는 경우에는 통상임금에서 휴업한 기간 중에 지급받은 임금을 뺀 금액을 지급하여야 한다.” [2]\n- 민법 제538조 제1항: “쌍무계약의 당사자 일방의 채무가 채권자의 책임있는 사유로 이행할 수 없게 된 때에는 채무자는 상대방의 이행을 청구할 수 있다.” [4]\n\n제공된 자료에 따른 안내이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "514ede8d65eb3f2475a2049136c7de5b037b768be1bfc4f3bd3028bcbeada26b",
+    "9cfcd089a1ebcda77e99f65ff987f5076f01db887ba07de42a1a58a06c16a693",
+    "7e23fe6bf84fbae8d86ef38d2c7d0015072fc4614b25826f4c723b969ecbff55",
+    "739ec4449c2a531b30879100349f1bf3321a6016342fa534fc731e2ad6e03c14",
+    "d13f2a6875413557d97df9e59356505c6c8d45f3f0e71217004a177eaca572c7"
+   ],
+   "article_check": {
+    "checked": 4,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제46조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법 시행령",
+      "article": "제26조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법",
+      "article": "제46조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제538조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 4,
+    "mentions": [
+     {
+      "law": "근로기준법",
+      "article": "제46조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법 시행령",
+      "article": "제26조",
+      "status": "source"
+     },
+     {
+      "law": "근로기준법",
+      "article": "제46조",
+      "status": "source"
+     },
+     {
+      "law": "민법",
+      "article": "제538조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  },
+  {
+   "id": "H2-KL-020",
+   "category": "klac",
+   "question": "[공단 상담 질문 비공개 · sha256:92bf203cd305eebc]",
+   "answerable": true,
+   "ambiguous": false,
+   "found": true,
+   "score": 0.8579,
+   "assessment": {
+    "trust_score": 0.8579,
+    "threshold": 0.45,
+    "label": "sufficient",
+    "relevance": 1.0,
+    "distinctiveness": 0.5344,
+    "agreement": 0.0,
+    "authority": 0.85,
+    "exact_match": false,
+    "guessed": 0.9526,
+    "supporting": [
+     "501beeb20c78df16940cb10f68ae2bb4ab648349ce0ad96fa61a95dbf58cb023"
+    ],
+    "confirmed_article": false,
+    "reason_codes": [],
+    "reasons": []
+   },
+   "vector": [
+    {
+     "similarity": 0.7174,
+     "authority": "precedent",
+     "title": "양수금·임금등",
+     "article": ""
+    },
+    {
+     "similarity": 0.6641,
+     "authority": "precedent",
+     "title": "퇴직금",
+     "article": ""
+    },
+    {
+     "similarity": 0.6639,
+     "authority": "precedent",
+     "title": "퇴직금",
+     "article": ""
+    },
+    {
+     "similarity": 0.5386,
+     "authority": "administrative_rule",
+     "title": "문화체육관광부 공무직 근로자 등 관리규정",
+     "article": "제28조"
+    },
+    {
+     "similarity": 0.488,
+     "authority": "administrative_rule",
+     "title": "건축공사 표준계약서",
+     "article": "제22조"
+    },
+    {
+     "similarity": 0.472,
+     "authority": "statute",
+     "title": "민사집행법",
+     "article": "제166조"
+    },
+    {
+     "similarity": 0.4626,
+     "authority": "statute",
+     "title": "식물방역법",
+     "article": "제49조"
+    },
+    {
+     "similarity": 0.4588,
+     "authority": "statute",
+     "title": "상법",
+     "article": "제99조"
+    },
+    {
+     "similarity": 0.4531,
+     "authority": "statute",
+     "title": "빈집 및 소규모주택 정비에 관한 특례법",
+     "article": "제62조"
+    },
+    {
+     "similarity": 0.4509,
+     "authority": "statute",
+     "title": "환경기술 및 환경산업 지원법",
+     "article": "제37조"
+    }
+   ],
+   "graph_count": 32,
+   "interpretation": {
+    "query": "[공단 상담 질문 비공개 · sha256:c476edbc0f740ce8]",
+    "articles": [
+     "민법 제712조",
+     "민법 제703조",
+     "근로기준법 제43조",
+     "근로자퇴직급여 보장법 제9조",
+     "민법 제441조"
+    ],
+    "laws": [
+     "민법",
+     "근로기준법",
+     "근로자퇴직급여 보장법"
+    ]
+   },
+   "verification": {
+    "supporting": [
+     "501beeb20c78df16940cb10f68ae2bb4ab648349ce0ad96fa61a95dbf58cb023"
+    ],
+    "checked": [
+     "890aa7e821cc90ecf590b1180a7d6ae7903eb4c5031ee44fc1a0f9c8e630b72b",
+     "2b8332b590951f2fb256774df7724c62ee54ad74bfba6ef4732378fb207ee6e8",
+     "cd007a77b86d1aba9a881a544829b816aeee65e6245e3ebe5de2f900338f9f48",
+     "f7177a667fa1d8c2cbe283fb65c1446ff67df47042b2050cebe523932e1cc919",
+     "071476a124f4c9560be4a85bcc9f6d91bb89cd261c1666c0907f603ac1e6ed78",
+     "31bb08dc09f004f8ee55a2710d8d636dc4435e4b6f2cf24cf1e8b58552de0829",
+     "154539e8b868b1cb61d2e80ebddf50b8a5db92b0cefb593a5df551b490e741ea",
+     "9d6d789d3f31ec554db2f032de4ec66a4b48f5278d2393219e85ea97be321cb1",
+     "85342fc1f3403a300333a0de1bbd105a1af48c4e32b8645924a355930d25c0d4",
+     "501beeb20c78df16940cb10f68ae2bb4ab648349ce0ad96fa61a95dbf58cb023"
+    ],
+    "quotes": {
+     "501beeb20c78df16940cb10f68ae2bb4ab648349ce0ad96fa61a95dbf58cb023": "갑과 을이 공장을 동업하기로 하되 갑은 전무라는 직함하에 내부적인 자금 관리만을 수행하고 을은 사장이라는 직함하에 사업자등록증상의 대표자 명의를 가지고 대외적으로 어음 거래를 함에 있어서도 자신의 명의로 약속어음을 발행하는 등 실질적으로 회사를 운영한 경우, 갑과 을 사이의 동업조합은 민법상의 조합과 구별되는 일종의 특수한 조합으로서 대외적으로는 을만이 권리를 취득하고 의무를 부담하는 것이어서 민법 제711조 내지 제713조가 적용될 여지가 없고, 따라서 갑은 공장의 근로자들에 대해 임금 및 퇴직금 지급의무를 부담하지 않는다."
+    },
+    "failed": false
+   },
+   "verified_found": true,
+   "guessed": [
+    "근로자퇴직급여 보장법 제9조 (0.357)",
+    "민법 제703조 (0.325)",
+    "민법 제441조 (0.312)",
+    "민법 제712조 (0.284)",
+    "근로기준법 제43조 (0.282)"
+   ],
+   "scoped": [
+    "근로기준법 제115조 (0.443)",
+    "근로자퇴직급여 보장법 제47조 (0.421)",
+    "근로자퇴직급여 보장법 제33조 (0.360)",
+    "근로자퇴직급여 보장법 제30조 (0.349)"
+   ],
+   "answer": "**결론** 질문자는 전무라는 직함으로 공장 내부의 자금관리만 맡았고, 갑이 대표자 명의로 공장을 운영하며 자기 명의로 어음거래를 했으므로, 근로자들에게 임금과 퇴직금을 지급할 책임이 없습니다. 갑의 채무를 보증한 사람도 질문자가 동업자라는 이유만으로 질문자에게 구상권(보증인이 대신 갚은 돈을 채무자에게 돌려달라고 할 권리)을 행사할 수 없습니다. [3][5]\n\n**내 경우 달라지는 조건** 갑의 부탁으로 보증인이 된 사람이 과실 없이 대신 갚는 등의 방법으로 갑의 채무를 없앴다면, 그 보증인은 원래 채무를 부담한 갑에게 구상권을 행사할 수 있습니다. [3]\n\n**근거**\n- 대법원 1997. 9. 26. 선고 96다14838, 14845 판결: 공장 동업에서 전무가 내부 자금관리만 하고 사장이 대표자 명의로 실질적으로 공장을 운영하며 자기 명의로 어음거래를 한 경우, 외부에 대해서는 사장만 권리를 취득하고 의무를 부담한다고 판단했습니다. 이에 따라 전무는 근로자들에게 임금과 퇴직금을 지급할 의무가 없다고 보았습니다. [5]\n- 민법 제441조 제1항: “주채무자의 부탁으로 보증인이 된 자가 과실없이 변제 기타의 출재로 주채무를 소멸하게 한 때에는 주채무자에 대하여 구상권이 있다.” [3]\n\n제공된 자료에 따른 설명이며, 법률 자문은 아닙니다.",
+   "answer_source_ids": [
+    "f7177a667fa1d8c2cbe283fb65c1446ff67df47042b2050cebe523932e1cc919",
+    "31bb08dc09f004f8ee55a2710d8d636dc4435e4b6f2cf24cf1e8b58552de0829",
+    "9f7e6dbbdc198c588361a4a888be52cd631229f4a4b8747595567ca2463f8db0",
+    "f602ea1b14a899cf2e2bc4f00dac43e1a6c56bcd60be5baf7fad1a69a4372239",
+    "501beeb20c78df16940cb10f68ae2bb4ab648349ce0ad96fa61a95dbf58cb023"
+   ],
+   "article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제441조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "first_article_check": {
+    "checked": 1,
+    "mentions": [
+     {
+      "law": "민법",
+      "article": "제441조",
+      "status": "source"
+     }
+    ],
+    "unsupported": []
+   },
+   "article_matches": []
+  }
+ ]
+}

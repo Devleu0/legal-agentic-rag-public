@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img" aria-labelledby="title desc">
+<title id="title">새 잠금셋 heldout_v2로 세 모델을 다시 잰 결과</title>
+<desc id="desc">heldout_v2 앞 80문항(공단 상담 사례 40, AI가 쓴 조문 질문 40)에서 GPT-6.2 Sol, Gemini 4 Neon, Claude Sonnet 5.5 각각으로 진흥과 모델 단독을 비교. 근거로 확인된 주장 비율은 진흥 93.2, 92.5, 91.1퍼센트, 단독 77.7, 67.1, 54.1퍼센트. 답변당 오답은 진흥 0.04, 0.17, 0.08, 단독 0.19, 0.29, 0.67.</desc>
+<defs><style>text{font-family:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#183126}.head{font-size:19px;font-weight:700}.sub{font-size:13px;fill:#57665d}.ptitle{font-size:15px;font-weight:700}.val{font-size:13px;font-weight:700}.valm{font-size:13px;font-weight:700;fill:#57665d}.axis{font-size:11px;fill:#758279}.model{font-size:13px;font-weight:700}.small{font-size:11.5px;fill:#34473d}.note{font-size:12px;fill:#57665d}.legend{font-size:13px}</style></defs>
+<rect width="980" height="470" rx="18" fill="#f7faf7"/>
+<text x="28" y="36" class="head">새 잠금셋 heldout_v2로 세 모델을 다시 잰 결과</text>
+<text x="28" y="58" class="sub">2026-11-25 · 모델마다 진흥(검색·근거 확인 + 그 모델)과 같은 모델 단독을 비교</text>
+<rect x="640" y="24" width="14" height="14" rx="3" fill="#2f7d4a"/><text x="660" y="36" class="legend">진흥 + 모델</text>
+<rect x="770" y="24" width="14" height="14" rx="3" fill="#b9c7bc"/><text x="790" y="36" class="legend">모델 단독</text>
+
+<!-- Left panel: share of claims the sources confirm -->
+<rect x="24" y="74" width="458" height="320" rx="13" fill="#fff" stroke="#c8ddca"/>
+<text x="40" y="100" class="ptitle">답변: 근거 원문으로 확인된 주장 비율</text>
+<g stroke="#e3ece4" stroke-width="1"><line x1="64" y1="120" x2="464" y2="120"/><line x1="64" y1="225" x2="464" y2="225"/></g>
+<line x1="64" y1="330" x2="464" y2="330" stroke="#9fb2a4" stroke-width="1.2"/>
+<text x="58" y="124" text-anchor="end" class="axis">100%</text><text x="58" y="229" text-anchor="end" class="axis">50%</text><text x="58" y="334" text-anchor="end" class="axis">0%</text>
+<rect x="86.7" y="134.3" width="40" height="195.7" rx="3" fill="#2f7d4a"/><text x="106.7" y="128.3" text-anchor="middle" class="val">93.2</text>
+<rect x="134.7" y="166.8" width="40" height="163.2" rx="3" fill="#b9c7bc"/><text x="154.7" y="160.8" text-anchor="middle" class="valm">77.7</text>
+<text x="106.7" y="347" text-anchor="middle" class="small">오답 3</text><text x="154.7" y="347" text-anchor="middle" class="small">오답 15</text>
+<text x="130.7" y="368" text-anchor="middle" class="model">GPT-6.2 Sol</text>
+<rect x="220.0" y="135.8" width="40" height="194.2" rx="3" fill="#2f7d4a"/><text x="240.0" y="129.8" text-anchor="middle" class="val">92.5</text>
+<rect x="268.0" y="189.1" width="40" height="140.9" rx="3" fill="#b9c7bc"/><text x="288.0" y="183.1" text-anchor="middle" class="valm">67.1</text>
+<text x="240.0" y="347" text-anchor="middle" class="small">오답 12</text><text x="288.0" y="347" text-anchor="middle" class="small">오답 23</text>
+<text x="264.0" y="368" text-anchor="middle" class="model">Gemini 4 Neon</text>
+<rect x="353.3" y="138.7" width="40" height="191.3" rx="3" fill="#2f7d4a"/><text x="373.3" y="132.7" text-anchor="middle" class="val">91.1</text>
+<rect x="401.3" y="216.4" width="40" height="113.6" rx="3" fill="#b9c7bc"/><text x="421.3" y="210.4" text-anchor="middle" class="valm">54.1</text>
+<text x="373.3" y="347" text-anchor="middle" class="small">오답 6</text><text x="421.3" y="347" text-anchor="middle" class="small">오답 52</text>
+<text x="397.3" y="368" text-anchor="middle" class="model">Claude Sonnet 5.5</text>
+<text x="40" y="386" class="axis">80문항(공단 상담 40 + AI 질문 40) · 주장 정답 수 ÷ 주장 수</text>
+
+<!-- Right panel: wrong claims per answer -->
+<rect x="498" y="74" width="458" height="320" rx="13" fill="#fff" stroke="#c8ddca"/>
+<text x="514" y="100" class="ptitle">답변당 오답 수 (낮을수록 좋음)</text>
+<g stroke="#e3ece4" stroke-width="1"><line x1="538" y1="120" x2="938" y2="120"/><line x1="538" y1="225" x2="938" y2="225"/></g>
+<line x1="538" y1="330" x2="938" y2="330" stroke="#9fb2a4" stroke-width="1.2"/>
+<text x="532" y="124" text-anchor="end" class="axis">0.8</text><text x="532" y="229" text-anchor="end" class="axis">0.4</text><text x="532" y="334" text-anchor="end" class="axis">0</text>
+<rect x="560.7" y="319.4" width="40" height="10.6" rx="3" fill="#2f7d4a"/><text x="580.7" y="313.4" text-anchor="middle" class="val">0.04</text>
+<rect x="608.7" y="280.8" width="40" height="49.2" rx="3" fill="#b9c7bc"/><text x="628.7" y="274.8" text-anchor="middle" class="valm">0.19</text>
+<text x="580.7" y="347" text-anchor="middle" class="small">보류 6</text><text x="628.7" y="347" text-anchor="middle" class="small">보류 0</text>
+<text x="604.7" y="368" text-anchor="middle" class="model">GPT-6.2 Sol</text>
+<rect x="694.0" y="284.3" width="40" height="45.7" rx="3" fill="#2f7d4a"/><text x="714.0" y="278.3" text-anchor="middle" class="val">0.17</text>
+<rect x="742.0" y="252.6" width="40" height="77.4" rx="3" fill="#b9c7bc"/><text x="762.0" y="246.6" text-anchor="middle" class="valm">0.29</text>
+<text x="714.0" y="347" text-anchor="middle" class="small">보류 11</text><text x="762.0" y="347" text-anchor="middle" class="small">보류 2</text>
+<text x="738.0" y="368" text-anchor="middle" class="model">Gemini 4 Neon</text>
+<rect x="827.3" y="308.4" width="40" height="21.6" rx="3" fill="#2f7d4a"/><text x="847.3" y="302.4" text-anchor="middle" class="val">0.08</text>
+<rect x="875.3" y="155.0" width="40" height="175.0" rx="3" fill="#b9c7bc"/><text x="895.3" y="149.0" text-anchor="middle" class="valm">0.67</text>
+<text x="847.3" y="347" text-anchor="middle" class="small">보류 7</text><text x="895.3" y="347" text-anchor="middle" class="small">보류 2</text>
+<text x="871.3" y="368" text-anchor="middle" class="model">Claude Sonnet 5.5</text>
+<text x="514" y="386" class="axis">오답 주장 수 ÷ 답한 답변 수 · 보류 = 80문항 중 답하지 않은 수</text>
+
+<text x="28" y="420" class="note">· 채점: solar-pro4가 주장마다 법령·판례 원문과 대조. 사람 검수 없음, 모델마다 1회 실행. 100문항 중 Timely 크레딧이 끝나 80문항까지만 잼.</text>
+<text x="28" y="440" class="note">· 진흥이 답한 질문만 남겨도 차이는 거의 같음(GPT 93.2 대 78.4, Gemini 92.5 대 68.5, Claude 91.1 대 54.4).</text>
+<text x="28" y="460" class="note">· 자세한 표와 한계: docs/updates/2026-11-25-heldout-v2-cross-model.md</text>
+</svg>

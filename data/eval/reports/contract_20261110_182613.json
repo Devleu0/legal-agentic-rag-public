@@ -1,0 +1,289 @@
+{
+  "created_at": "2026-11-10T18:26:13",
+  "eval_set": "data\\eval\\contract_official_v1.jsonl",
+  "model": "claude-sonnet-5-5",
+  "runs": 2,
+  "summary": {
+    "contracts_checked": 18,
+    "expected_findings": 14,
+    "found": 14,
+    "missed": 0,
+    "false_findings": 0,
+    "false_by_rule": {},
+    "clean_contracts": 4,
+    "clean_contracts_with_a_finding": 0,
+    "input_tokens": 33976,
+    "output_tokens": 1159,
+    "estimated_cost_krw": 111,
+    "stopped_at_cost_cap": false
+  },
+  "per_rule": {
+    "renewal_waiver": {
+      "expected": 0,
+      "found": 0,
+      "false": 0
+    },
+    "landlord_early_end": {
+      "expected": 0,
+      "found": 0,
+      "false": 0
+    },
+    "short_term": {
+      "expected": 2,
+      "found": 2,
+      "false": 0
+    },
+    "rent_increase": {
+      "expected": 4,
+      "found": 4,
+      "false": 0
+    },
+    "one_missed_rent": {
+      "expected": 0,
+      "found": 0,
+      "false": 0
+    },
+    "no_move_in_report": {
+      "expected": 2,
+      "found": 2,
+      "false": 0
+    },
+    "deposit_after_new_tenant": {
+      "expected": 0,
+      "found": 0,
+      "false": 0
+    },
+    "all_repairs_tenant": {
+      "expected": 2,
+      "found": 2,
+      "false": 0
+    },
+    "restoration_excess": {
+      "expected": 0,
+      "found": 0,
+      "false": 0
+    },
+    "heavy_penalty": {
+      "expected": 2,
+      "found": 2,
+      "false": 0
+    },
+    "implied_renewal_no_exit": {
+      "expected": 2,
+      "found": 2,
+      "false": 0
+    }
+  },
+  "results": [
+    {
+      "id": "KC-01",
+      "run": 1,
+      "note": "공단 상담 1차 1330행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "all_repairs_tenant",
+          "contains": "수선의무는 면제",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-02",
+      "run": 1,
+      "note": "공단 상담 1차 1120행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "short_term",
+          "contains": "인도일로부터 1년",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-03",
+      "run": 1,
+      "note": "공단 상담 1차 1304행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "rent_increase",
+          "contains": "언제든지 보증금의 증액",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-04",
+      "run": 1,
+      "note": "공단 상담 1차 1303행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "rent_increase",
+          "contains": "20% 증액",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-05",
+      "run": 1,
+      "note": "공단 상담 1차 1133행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "implied_renewal_no_exit",
+          "contains": "중개수수료를 부담",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-06",
+      "run": 1,
+      "note": "공단 상담 1차 1183행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "no_move_in_report",
+          "contains": "전입신고를 하지 않기로",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-07",
+      "run": 1,
+      "note": "공단 상담 2차 56행, 특약 문구: quoted",
+      "expected": [
+        {
+          "rule": "heavy_penalty",
+          "contains": "10%를 위약금",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-08",
+      "run": 1,
+      "note": "공단 상담 1차 1336행, 특약 문구: quoted",
+      "expected": [],
+      "false": []
+    },
+    {
+      "id": "KC-09",
+      "run": 1,
+      "note": "공단 상담 1차 1321행, 특약 문구: described",
+      "expected": [],
+      "false": []
+    },
+    {
+      "id": "KC-01",
+      "run": 2,
+      "note": "공단 상담 1차 1330행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "all_repairs_tenant",
+          "contains": "수선의무는 면제",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-02",
+      "run": 2,
+      "note": "공단 상담 1차 1120행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "short_term",
+          "contains": "인도일로부터 1년",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-03",
+      "run": 2,
+      "note": "공단 상담 1차 1304행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "rent_increase",
+          "contains": "언제든지 보증금의 증액",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-04",
+      "run": 2,
+      "note": "공단 상담 1차 1303행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "rent_increase",
+          "contains": "20% 증액",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-05",
+      "run": 2,
+      "note": "공단 상담 1차 1133행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "implied_renewal_no_exit",
+          "contains": "중개수수료를 부담",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-06",
+      "run": 2,
+      "note": "공단 상담 1차 1183행, 특약 문구: described",
+      "expected": [
+        {
+          "rule": "no_move_in_report",
+          "contains": "전입신고를 하지 않기로",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-07",
+      "run": 2,
+      "note": "공단 상담 2차 56행, 특약 문구: quoted",
+      "expected": [
+        {
+          "rule": "heavy_penalty",
+          "contains": "10%를 위약금",
+          "found": true
+        }
+      ],
+      "false": []
+    },
+    {
+      "id": "KC-08",
+      "run": 2,
+      "note": "공단 상담 1차 1336행, 특약 문구: quoted",
+      "expected": [],
+      "false": []
+    },
+    {
+      "id": "KC-09",
+      "run": 2,
+      "note": "공단 상담 1차 1321행, 특약 문구: described",
+      "expected": [],
+      "false": []
+    }
+  ]
+}
